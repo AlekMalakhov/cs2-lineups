@@ -58,7 +58,8 @@ async function route() {
   scroller().scrollTop = back ? listScroll : (matchMedia('(max-width:860px)').matches && prev.map === S.map && !S.id ? scroller().scrollTop : 0);
   if (S.mode === 'lineups' && S.id !== prev.id && prev.map) $('#panel').focus({ preventScroll: true });
 }
-const scroller = () => matchMedia('(max-width:860px)').matches ? document.scrollingElement : $('#panel');
+const narrow = () => matchMedia('(max-width:860px)').matches;
+const scroller = () => narrow() ? document.scrollingElement : $('#panel');
 
 /* ---------- shared pieces ---------- */
 const live = ls => ls.filter(l => !isStale(l));
@@ -218,12 +219,13 @@ function renderDetail() {
   const vid = $('#vid'), last = vid.querySelector('source:last-of-type');
   const fail = () => { if (!vid.parentNode.querySelector('.fail')) vid.insertAdjacentHTML('afterend', `<div class="fail"><p>The video did not load.</p><a href="${esc(l.source.url)}" target="_blank" rel="noopener">Watch it on ${esc(l.source.name)}</a></div>`); };
   last?.addEventListener('error', fail);
-  level = l.to.level; showPath(l);
+  around = list; level = l.to.level; showPath(l);
 }
-const LINE = 'The line only joins the two spots. It is not the real flight path.';
+let around = []; // the lineups that stay on the map next to the open one
+const LINE = 'The line only joins the two spots. It is not the real flight path. Select an empty spot on the map to go back.';
 function showPath(l) {
   const other = l.start.level !== l.to.level;
-  paint({ paths: [{ from: l.start, to: l.to, type: l.type }], callouts: M.callouts, quiet: true }, (other ? `Thrown from the ${l.start.level} level, lands on the ${l.to.level} level. ` : '') + LINE, `${l.id}`);
+  paint({ paths: [{ id: l.id, from: l.start, to: l.to, type: l.type }], lineups: around, callouts: M.callouts, quiet: true }, (other ? `Thrown from the ${l.start.level} level, lands on the ${l.to.level} level. ` : '') + LINE, narrow() ? l.id : '');
 }
 
 /* ---------- executes ---------- */
@@ -368,10 +370,23 @@ function onMapPick(ids) {
   if (S.mode === 'callouts') { location.hash = href(M.id, 'callouts', ids === S.id ? '' : ids, S.f); return; }
   const list = ids.split(' ');
   if (list.length === 1) { location.hash = href(M.id, 'lineups', list[0], S.f); return; }
+  if (S.id) { picked = new Set(list); location.hash = href(M.id, 'lineups', '', { ...S.f, exec: '' }); return; }
   const same = picked && list.every(i => picked.has(i)) && picked.size === list.length;
   picked = same ? null : new Set(list); updateList();
   if (picked && matchMedia('(max-width:860px)').matches) $('#results').scrollIntoView({ block: 'start', behavior: 'smooth' });
   else if (picked) $('#panel').scrollTop = 0;
+}
+/** Close what is open and go back to its list, with the filters and scroll position kept. */
+function closeOpen() {
+  if (!M || S.map === 'about' || S.mode === 'quiz') return;
+  if (!S.id) { if (picked) { picked = null; updateList(); } return; }
+  if (S.mode === 'lineups' && S.f.exec) location.hash = href(M.id, 'executes', S.f.exec);
+  else location.hash = href(M.id, S.mode, '', S.f);
+}
+function onKey(e) {
+  if (e.key !== 'Escape' || e.defaultPrevented || document.fullscreenElement || e.target.matches?.('input')) return;
+  if ($('#app').classList.contains('big')) $('[data-act=big]').click();
+  else closeOpen();
 }
 function onStore() {
   renderNav();
@@ -387,7 +402,8 @@ const loadAll = () => Promise.all(site.maps.map(async m => { all[m.id] = await l
 
 async function start() {
   try { [site, executes] = await Promise.all([loadMaps(), loadExecutes()]); } catch { $('#panel').innerHTML = '<p class="empty">The map list did not load. Reload the page to try again.</p>'; return; }
-  radar = new Radar($('#map'), $('#viewport'), onMapPick);
+  radar = new Radar($('#map'), $('#viewport'), onMapPick, closeOpen);
+  addEventListener('keydown', onKey);
   $('#panel').addEventListener('click', onPanelClick);
   // A missing picture should leave the plain tile, not the browser's broken image mark.
   $('#panel').addEventListener('error', e => { if (e.target.matches?.('.thumb img')) e.target.remove(); else if (e.target.matches?.('.aimimg img')) e.target.closest('figure').remove(); }, true);

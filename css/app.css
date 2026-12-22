@@ -75,6 +75,7 @@ main.wide{display:block;overflow:auto}
 .pin:hover .bg,.pin.on .bg,.pin:focus-visible .bg{fill:var(--k)}
 .pin:hover .g,.pin.on .g,.pin:focus-visible .g{stroke:#0c0f0d}
 .pin.dimmed{opacity:.28}
+.pin.faint{opacity:.55}.pin.faint:hover,.pin.faint:focus-visible{opacity:1}
 .path{fill:none;stroke-width:2;vector-effect:non-scaling-stroke;stroke-dasharray:6 5;pointer-events:none}
 .start{fill:#0c0f0d;stroke-width:2.5;vector-effect:non-scaling-stroke;cursor:pointer}
 .spot{fill:none;stroke:var(--accent);stroke-width:2.5;vector-effect:non-scaling-stroke;pointer-events:none}

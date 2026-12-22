@@ -94,12 +94,13 @@ Done on 22 December 2026 by walking through player tasks in Chrome at 1440, 1280
 | A map note covered part of the radar on a phone | The note sits below the map |
 | The next quiz question could be below the screen | The page moves to the button |
 | Selecting the active video source switched it off | It stays on |
+| An open lineup could only be closed with the back button (found by a user) | An empty spot on the map or Esc closes it, and another grenade on the map opens at once |
 
 An automated accessibility check (axe-core, WCAG 2.2 AA rules) found a heading order problem and a table that could not be scrolled by keyboard. Both were fixed, and the repeated check found no problems on the seven screens checked.
 
 ## App tests
 
-247 automated tests passed in Chrome. They cover:
+247 automated tests passed in Chrome, plus 28 checks of opening and closing lineups on a computer and a phone-sized screen. They cover:
 
 - each type, side, area, difficulty and source filter, and Essential, on every map, compared with the data
 - search by position and by community name

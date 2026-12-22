@@ -9,8 +9,8 @@ const reach = { min: 1, max: 7 };
  * keep one readable size while the radar underneath scales.
  */
 export class Radar {
-  constructor(svg, box, onPick) {
-    this.svg = svg; this.box = box; this.onPick = onPick;
+  constructor(svg, box, onPick, onEmpty) {
+    this.svg = svg; this.box = box; this.onPick = onPick; this.onEmpty = onEmpty;
     svg.innerHTML = '<g class="img"></g><g class="marks"></g>';
     this.img = svg.firstChild; this.marks = svg.lastChild;
     this.zoom = 1; this.dx = 0; this.dy = 0; this.scene = null;
@@ -113,7 +113,7 @@ export class Radar {
     b.addEventListener('click', e => {
       if (this.moved >= 6) return;
       const m = e.target.closest('[data-pick]');
-      if (!m) return;
+      if (!m) { if (!e.target.closest('.pin, .zoom')) this.onEmpty(); return; }
       // Dots can overlap on a small map: take the closest one, and a second tap takes the one behind it.
       if (e.target.matches('circle') && !m.matches('.pin')) return this.onPick(this.closest(...at(e)) || m.dataset.pick);
       this.onPick(m.dataset.pick);
@@ -143,17 +143,28 @@ export class Radar {
     const focus = document.activeElement?.closest?.('.marks [data-pick]')?.dataset.pick;
     let out = '', pins = '';
 
+    // Next to one open lineup, other grenades that land on the same spot share its pin.
+    const landing = solo && P(s.paths[0].to), here = [];
+    const others = (s.lineups || []).filter(l => {
+      if (!solo || l.id === s.paths[0].id) return !solo;
+      const [x, y] = P(l.to), same = l.to.level === s.paths[0].to.level && Math.hypot(x - landing[0], y - landing[1]) < 25;
+      if (same) here.push(l.id);
+      return !same;
+    });
+    let top = '';
+
     for (const { from, to, type, id, step, label } of s.paths || []) {
       const [ax, ay] = P(from), [bx, by] = P(to), fade = p => p.level === s.level ? 1 : .55;
       // A straight line on purpose: it joins the two spots and does not claim to be the flight path.
       out += `<g class="pin ${type}"><path class="path" style="stroke:var(--k);opacity:${solo ? 1 : .6}" d="M${ax} ${ay}L${bx} ${by}"/>
         <circle class="start" style="stroke:var(--k);opacity:${fade(from)}" cx="${ax}" cy="${ay}" r="${solo ? 7 : 5}"/><circle cx="${ax}" cy="${ay}" r="${solo ? 2.5 : 1.5}" style="fill:var(--k)"/></g>`;
-      pins += pin(bx, by, type, step || 1, id && id === s.active ? 'on' : solo ? 'on' : '', id || '', label || 'Landing spot', !!step);
+      top += solo ? pin(bx, by, type, here.length + 1, 'on', here.length ? [id, ...here].join(' ') : '', here.length ? `${here.length + 1} lineups land here` : 'Landing spot')
+        : pin(bx, by, type, step, '', id, label, true);
       taken.push([ax - 10, ay - 10, ax + 10, ay + 10], [bx - 15, by - 15, bx + 17, by + 15]);
       if (!solo) continue;
       for (const [t, x, y, low] of [['Throw', ax, ay, ay > by], ['Lands', bx, by, by >= ay]]) {
         const ty = y + (low ? 28 : -18);
-        pins += `<g class="lab"><text x="${x}" y="${ty}" font-size="15" stroke-width="4">${t}</text></g>`;
+        top += `<g class="lab" style="pointer-events:none"><text x="${x}" y="${ty}" font-size="15" stroke-width="4">${t}</text></g>`;
         taken.push([x - 20, ty - 13, x + 20, ty + 4]);
       }
     }
@@ -167,7 +178,7 @@ export class Radar {
 
     if (s.lineups) {
       const groups = [];
-      for (const l of s.lineups) {
+      for (const l of others) {
         if (l.to.level !== s.level) continue;
         const [x, y] = P(l.to), c = groups.find(q => Math.hypot(q.x - x, q.y - y) < 25);
         c ? c.items.push(l) : groups.push({ x, y, items: [l] });
@@ -176,7 +187,7 @@ export class Radar {
         const n = c.items.length, types = new Set(c.items.map(l => l.type));
         const label = n === 1 ? `${c.items[0].target} from ${c.items[0].from}` : `${n} lineups at ${[...new Set(c.items.map(l => l.target))].slice(0, 2).join(', ')}`;
         const on = s.picked && c.items.some(l => s.picked.has(l.id));
-        pins += pin(c.x, c.y, types.size === 1 ? c.items[0].type : 'mixed', n, on ? 'on' : s.picked ? 'dimmed' : '', c.items.map(l => l.id).join(' '), label);
+        pins += pin(c.x, c.y, types.size === 1 ? c.items[0].type : 'mixed', n, on ? 'on' : solo ? 'faint' : s.picked ? 'dimmed' : '', c.items.map(l => l.id).join(' '), label);
         taken.push([c.x - 15, c.y - 15, c.x + 17, c.y + 15]);
       }
     }
@@ -205,7 +216,7 @@ export class Radar {
       }
     }
     if (s.ring) { const [x, y] = P(s.ring); pins += `<circle class="spot" cx="${x}" cy="${y}" r="17"/>`; }
-    this.marks.innerHTML = out + pins;
+    this.marks.innerHTML = out + pins + top;
     if (focus) this.marks.querySelector(`[data-pick="${CSS.escape(focus)}"]`)?.focus({ preventScroll: true });
   }
 }
