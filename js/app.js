@@ -190,7 +190,7 @@ function renderDetail() {
       ${checkRow('', 'check', 'Source', 'Checked.', `The original page was opened on ${day(V.source.date)}.`)}
       ${checkRow('', 'check', 'Video', 'Checked.', V.video.method)}
       ${checkRow(inGame[0], inGame[2], 'In game', inGame[1], V.inGame.note.replace(/^Not tested\.?\s*/, ''))}
-      ${checkRow({ current: '', 'no-change-found': 'part', recheck: 'part' }[l.currency.status], l.currency.status === 'current' ? 'check' : 'part', 'Map version', { current: 'Still used.', 'no-change-found': 'No change found.', recheck: 'May be outdated.' }[l.currency.status], l.currency.note)}
+      ${checkRow({ current: '', 'no-change-found': 'part', recheck: 'part' }[l.currency.status], l.currency.status === 'current' ? 'check' : 'part', 'Map version', { current: 'Looks current.', 'no-change-found': 'No change found.', recheck: 'May be outdated.' }[l.currency.status], l.currency.note)}
     </dl>
     ${l.proUse.length ? `<h2>Use in pro matches</h2>${l.proUse.map(p => `<p>${esc(p.text)} <a href="${esc(p.url)}" target="_blank" rel="noopener">See it there</a></p>`).join('')}` : ''}
     <h2>Source</h2>

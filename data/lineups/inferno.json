@@ -639,7 +639,7 @@
   },
   "currency": {
    "status": "current",
-   "note": "Published after the last large change to this area that I found."
+   "note": "Published after the last large change found for this area."
   }
  },
  {
@@ -1001,7 +1001,7 @@
   },
   "currency": {
    "status": "current",
-   "note": "Published after the last large change to this area that I found."
+   "note": "Published after the last large change found for this area."
   }
  },
  {
@@ -2272,7 +2272,7 @@
    "start": 0.5,
    "aim": 2.9,
    "throw": 11.8,
-   "result": 11.5
+   "result": 13.0
   },
   "airTime": 1.8,
   "setpos": "setpos 479.274414 2017.968750 200.031311;setang -10.588449 123.033058 0.000000",
