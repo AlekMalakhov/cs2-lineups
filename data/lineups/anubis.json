@@ -75,7 +75,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": true
  },
  {
   "id": "anubis-smoke-heaven-from-water",
@@ -144,7 +146,9 @@
   "currency": {
    "status": "recheck",
    "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "anubis-smoke-heaven-from-water-b",
@@ -222,7 +226,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "anubis-smoke-heaven-from-water-pro",
@@ -295,7 +301,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-smoke-platform-from-water",
@@ -364,7 +372,9 @@
   "currency": {
    "status": "recheck",
    "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-smoke-b-site-from-ruins-b",
@@ -433,7 +443,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "The patch notes for the January 2026 rework do not list this area. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "anubis-smoke-b-site-from-ruins",
@@ -511,7 +523,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-smoke-b-site-from-t-spawn",
@@ -589,7 +603,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-smoke-ct-from-ruins",
@@ -667,7 +683,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "anubis-smoke-ebox-from-ruins",
@@ -736,7 +754,9 @@
   "currency": {
    "status": "recheck",
    "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "anubis-smoke-temple-from-ruins",
@@ -805,7 +825,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "The patch notes for the January 2026 rework do not list this area. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "anubis-smoke-temple-from-ruins-b",
@@ -883,7 +905,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14197 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": true
  },
  {
   "id": "anubis-smoke-e-box-from-alley-pro",
@@ -956,7 +980,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "anubis-smoke-canals-from-t-spawn",
@@ -1025,7 +1051,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-smoke-mid-b-door-from-street",
@@ -1094,7 +1122,9 @@
   "currency": {
    "status": "recheck",
    "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-smoke-top-mid-from-outside-mid",
@@ -1172,7 +1202,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-smoke-top-mid-from-t-spawn",
@@ -1241,7 +1273,9 @@
   "currency": {
    "status": "recheck",
    "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-smoke-top-mid-from-t-spawn-3",
@@ -1316,7 +1350,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-smoke-top-mid-from-t-spawn-6",
@@ -1399,7 +1435,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14176 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-smoke-window-from-t-spawn",
@@ -1477,7 +1515,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-smoke-a-main-from-ct-spawn",
@@ -1546,7 +1586,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "The patch notes for the January 2026 rework do not list this area. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-smoke-a-main-from-fountain-pro",
@@ -1619,7 +1661,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-smoke-t-stairs-from-ct-spawn-pro",
@@ -1692,7 +1736,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "anubis-smoke-b-main-from-b-site-pro",
@@ -1765,7 +1811,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "anubis-smoke-b-main-from-ct-spawn",
@@ -1834,7 +1882,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "The patch notes for the January 2026 rework do not list this area. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-smoke-bridge-from-a-connector-pro",
@@ -1907,7 +1957,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-smoke-bridge-from-ct-spawn",
@@ -1976,7 +2028,9 @@
   "currency": {
    "status": "recheck",
    "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-smoke-bridge-from-e-box-pro",
@@ -2049,7 +2103,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": true
  },
  {
   "id": "anubis-smoke-canals-from-ct-spawn",
@@ -2118,7 +2174,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-molotov-heaven-from-water",
@@ -2187,7 +2245,9 @@
   "currency": {
    "status": "recheck",
    "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "anubis-molotov-heaven-from-water-pro",
@@ -2260,7 +2320,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-molotov-plat-from-a-main",
@@ -2329,7 +2391,9 @@
   "currency": {
    "status": "recheck",
    "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "anubis-molotov-b-pillar-from-ruins",
@@ -2398,7 +2462,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "The patch notes for the January 2026 rework do not list this area. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-molotov-backsite-from-ebox-b",
@@ -2476,7 +2542,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-molotov-pillar-from-b-long-pro",
@@ -2549,7 +2617,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-molotov-e-box-from-bridge-pro",
@@ -2622,7 +2692,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-molotov-mid-doors-from-ruins-pro",
@@ -2695,7 +2767,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "anubis-molotov-top-mid-from-bridge",
@@ -2764,7 +2838,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "anubis-molotov-window-from-alley",
@@ -2833,7 +2909,9 @@
   "currency": {
    "status": "current",
    "note": "Published after the last large change found for this area."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "anubis-molotov-window-from-ruins",
@@ -2902,7 +2980,9 @@
   "currency": {
    "status": "current",
    "note": "Published after the last large change found for this area."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "anubis-molotov-a-main-from-fountain-pro",
@@ -2975,7 +3055,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-molotov-pillar-from-back-heaven",
@@ -3044,7 +3126,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "anubis-molotov-water-from-a-connector-pro",
@@ -3117,7 +3201,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-molotov-b-default-from-sniper",
@@ -3186,7 +3272,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "The patch notes for the January 2026 rework do not list this area. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "anubis-molotov-backsite-from-temple",
@@ -3255,7 +3343,9 @@
   "currency": {
    "status": "recheck",
    "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-molotov-bridge-from-a-connector-pro",
@@ -3328,7 +3418,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-flash-a-main-from-t-stairs-pro",
@@ -3401,7 +3493,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-flash-a-main-from-water",
@@ -3484,7 +3578,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "anubis-flash-a-site-from-water",
@@ -3553,7 +3649,9 @@
   "currency": {
    "status": "recheck",
    "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-flash-b-site-from-ruins",
@@ -3622,7 +3720,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "The patch notes for the January 2026 rework do not list this area. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "anubis-flash-bridge-from-top-mid-pro",
@@ -3695,7 +3795,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "anubis-flash-canals-from-t-mid",
@@ -3764,7 +3866,9 @@
   "currency": {
    "status": "recheck",
    "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "anubis-flash-water-from-heaven",
@@ -3833,7 +3937,9 @@
   "currency": {
    "status": "recheck",
    "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "anubis-flash-water-from-heaven-pro",
@@ -3906,7 +4012,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-flash-b-main-from-ct-pro",
@@ -3979,7 +4087,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-flash-bridge-from-b-site-pro",
@@ -4052,7 +4162,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-flash-bridge-from-connector",
@@ -4121,7 +4233,9 @@
   "currency": {
    "status": "recheck",
    "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-flash-window-from-a-connector-pro",
@@ -4194,7 +4308,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "anubis-he-a-connector-from-water-pro",
@@ -4267,7 +4383,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-he-b-pillar-from-ruins",
@@ -4336,7 +4454,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "The patch notes for the January 2026 rework do not list this area. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-he-canals-from-ruins-pro",
@@ -4409,7 +4529,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-he-a-main-from-fountain-pro",
@@ -4482,7 +4604,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-he-a-main-from-plat",
@@ -4551,7 +4675,9 @@
   "currency": {
    "status": "recheck",
    "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-he-water-from-plat-pro",
@@ -4624,7 +4750,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "anubis-he-water-corner-from-plat",
@@ -4693,7 +4821,9 @@
   "currency": {
    "status": "recheck",
    "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "anubis-he-bridge-from-b-site-pro",
@@ -4766,6 +4896,8 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  }
 ]

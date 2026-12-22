@@ -70,7 +70,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "cache-smoke-back-a-site-from-outside-squeaky",
@@ -148,7 +150,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "cache-smoke-forklift-from-squeaky",
@@ -217,7 +221,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "Small fixes followed until December 2026. None of the notes found names this spot. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "cache-smoke-highway-from-truck",
@@ -286,7 +292,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "Small fixes followed until December 2026. None of the notes found names this spot. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "cache-smoke-nbk-from-outside-a-main",
@@ -364,7 +372,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "cache-smoke-b-main-from-b-halls",
@@ -433,7 +443,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "Small fixes followed until December 2026. None of the notes found names this spot. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "cache-smoke-ct-from-b-main",
@@ -502,7 +514,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "Small fixes followed until December 2026. None of the notes found names this spot. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "cache-smoke-front-b-site-from-sun-room",
@@ -571,7 +585,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "Small fixes followed until December 2026. None of the notes found names this spot. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "cache-smoke-heaven-from-b-main",
@@ -640,7 +656,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "Small fixes followed until December 2026. None of the notes found names this spot. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": true
  },
  {
   "id": "cache-smoke-heaven-from-sun-room-pro",
@@ -648,7 +666,7 @@
   "type": "smoke",
   "side": "t",
   "area": "B",
-  "target": "Heaven",
+  "target": "Heaven / Hell",
   "from": "Sun Room",
   "to": {
    "x": 257.1,
@@ -669,7 +687,7 @@
   "chapters": null,
   "airTime": null,
   "setpos": "setpos 822.84 -1435.55 1622.23;setang -2.56 159.46 0",
-  "purpose": "Blocks Heaven for a B execute from Sun Room.",
+  "purpose": "Lands on the ground under Heaven and covers the way out of Hell, so B anchors and rotations lose sight of the site.",
   "kind": "pro-reconstruction",
   "video": {
    "webm": null,
@@ -713,7 +731,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "cache-smoke-connector-from-t-spawn",
@@ -782,7 +802,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "Small fixes followed until December 2026. None of the notes found names this spot. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "cache-smoke-highway-from-outside-a-pro",
@@ -855,7 +877,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "cache-smoke-left-mid-from-garage",
@@ -933,7 +957,9 @@
   "currency": {
    "status": "recheck",
    "note": "Cache got clip and geometry fixes here in August and September 2026, after this video was published."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "cache-smoke-right-mid-from-garage",
@@ -1011,7 +1037,9 @@
   "currency": {
    "status": "recheck",
    "note": "Cache got clip and geometry fixes here in August and September 2026, after this video was published."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "cache-smoke-a-main-from-ct-spawn",
@@ -1080,7 +1108,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "Small fixes followed until December 2026. None of the notes found names this spot. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "cache-smoke-a-main-from-ct-truck-pro",
@@ -1153,7 +1183,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": true
  },
  {
   "id": "cache-smoke-a-main-from-e-box-pro",
@@ -1226,7 +1258,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "cache-smoke-b-main-from-heaven-pro",
@@ -1299,7 +1333,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "cache-smoke-garage-from-ct-spawn-1",
@@ -1368,7 +1404,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "Small fixes followed until December 2026. None of the notes found names this spot. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "cache-smoke-garage-from-connector-pro",
@@ -1441,7 +1479,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "cache-molotov-forklift-from-a-main",
@@ -1510,7 +1550,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "Small fixes followed until December 2026. None of the notes found names this spot. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "cache-molotov-backsite-from-sun-room",
@@ -1579,7 +1621,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "Small fixes followed until December 2026. None of the notes found names this spot. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "cache-molotov-headshot-from-sun-room",
@@ -1648,7 +1692,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "Small fixes followed until December 2026. None of the notes found names this spot. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "cache-molotov-headshot-from-sun-room-pro",
@@ -1721,7 +1767,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "cache-molotov-newbox-from-sun-room",
@@ -1799,7 +1847,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14191 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "cache-molotov-sandbags-from-garage",
@@ -1868,7 +1918,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "Small fixes followed until December 2026. None of the notes found names this spot. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "cache-molotov-vents-from-outside-a-pro",
@@ -1941,7 +1993,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "cache-molotov-white-box-from-outside-a-pro",
@@ -2014,7 +2068,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": true
  },
  {
   "id": "cache-molotov-b-main-from-headshot-pro",
@@ -2087,7 +2143,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "cache-molotov-boost-from-connector",
@@ -2156,7 +2214,9 @@
   "currency": {
    "status": "recheck",
    "note": "Cache got clip and geometry fixes here in August and September 2026, after this video was published."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "cache-molotov-boost-from-connector-pro",
@@ -2229,7 +2289,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "cache-flash-a-main-from-a-main",
@@ -2298,7 +2360,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "Small fixes followed until December 2026. None of the notes found names this spot. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": true
  },
  {
   "id": "cache-flash-forklift-from-outside-a-pro",
@@ -2371,7 +2435,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "cache-flash-b-main-from-b-halls-pro",
@@ -2444,7 +2510,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "cache-flash-headshot-from-sun-room-pro",
@@ -2517,7 +2585,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "cache-flash-garage-from-t-spawn-pro",
@@ -2590,7 +2660,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "cache-flash-a-main-from-new-box-a-pro",
@@ -2663,7 +2735,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "cache-flash-b-halls-from-heaven-pro",
@@ -2736,7 +2810,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "cache-flash-b-main-from-tree-room-pro",
@@ -2809,7 +2885,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "cache-flash-garage-from-connector-pro",
@@ -2882,7 +2960,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "cache-he-a-main-from-cubby-pro",
@@ -2955,7 +3035,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "cache-he-backsite-from-sun-room",
@@ -3024,7 +3106,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "Small fixes followed until December 2026. None of the notes found names this spot. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "cache-he-garage-from-t-spawn-pro",
@@ -3097,7 +3181,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "cache-he-white-box-from-outside-a-pro",
@@ -3170,7 +3256,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": true
  },
  {
   "id": "cache-he-b-halls-from-heaven-pro",
@@ -3243,7 +3331,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "cache-he-b-main-from-headshot-pro",
@@ -3316,7 +3406,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "cache-he-boost-from-white-box-pro",
@@ -3389,6 +3481,8 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  }
 ]

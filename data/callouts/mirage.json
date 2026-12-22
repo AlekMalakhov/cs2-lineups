@@ -9,7 +9,13 @@
   "level": "upper",
   "x": 207,
   "y": 204,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Машина",
+    "Тачка"
+   ]
+  }
  },
  {
   "id": "plat",
@@ -36,7 +42,12 @@
   "level": "upper",
   "x": 367,
   "y": 193,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Апсы"
+   ]
+  }
  },
  {
   "id": "t-apartments",
@@ -83,7 +94,12 @@
   "level": "upper",
   "x": 142,
   "y": 238,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Джейл"
+   ]
+  }
  },
  {
   "id": "bench-b",
@@ -93,7 +109,12 @@
   "level": "upper",
   "x": 160,
   "y": 279,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Лавка"
+   ]
+  }
  },
  {
   "id": "b-default",
@@ -118,7 +139,12 @@
   "level": "upper",
   "x": 347,
   "y": 274,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Арки"
+   ]
+  }
  },
  {
   "id": "b-short",
@@ -153,7 +179,12 @@
   "level": "upper",
   "x": 182,
   "y": 363,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Мусор"
+   ]
+  }
  },
  {
   "id": "e-box",
@@ -177,7 +208,13 @@
   "level": "upper",
   "x": 197,
   "y": 400,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Дверь",
+    "Выход"
+   ]
+  }
  },
  {
   "id": "market-window",
@@ -189,7 +226,12 @@
   "level": "upper",
   "x": 275,
   "y": 403,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Окно кухни"
+   ]
+  }
  },
  {
   "id": "market",
@@ -202,7 +244,12 @@
   "level": "upper",
   "x": 245,
   "y": 450,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Кухня"
+   ]
+  }
  },
  {
   "id": "ladder-room",
@@ -214,7 +261,12 @@
   "level": "upper",
   "x": 428,
   "y": 370,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Ладдер рум"
+   ]
+  }
  },
  {
   "id": "underpass",
@@ -227,7 +279,13 @@
   "level": "upper",
   "x": 456,
   "y": 370,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Андер",
+    "Подвал"
+   ]
+  }
  },
  {
   "id": "window",
@@ -241,7 +299,12 @@
   "level": "upper",
   "x": 425,
   "y": 468,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Окно"
+   ]
+  }
  },
  {
   "id": "catwalk",
@@ -254,7 +317,13 @@
   "level": "upper",
   "x": 551,
   "y": 423,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Шорт",
+    "Зига"
+   ]
+  }
  },
  {
   "id": "top-mid",
@@ -288,7 +357,13 @@
   "level": "upper",
   "x": 708,
   "y": 473,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Ящики",
+    "Белый"
+   ]
+  }
  },
  {
   "id": "bench-mid",
@@ -298,7 +373,12 @@
   "level": "upper",
   "x": 486,
   "y": 493,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Лавка"
+   ]
+  }
  },
  {
   "id": "chair",
@@ -308,7 +388,12 @@
   "level": "upper",
   "x": 593,
   "y": 515,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Стул"
+   ]
+  }
  },
  {
   "id": "rat-hole",
@@ -331,7 +416,12 @@
   "level": "upper",
   "x": 523,
   "y": 547,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Кон"
+   ]
+  }
  },
  {
   "id": "jungle",
@@ -341,7 +431,12 @@
   "level": "upper",
   "x": 433,
   "y": 615,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Джангл"
+   ]
+  }
  },
  {
   "id": "stairs",
@@ -351,7 +446,13 @@
   "level": "upper",
   "x": 555,
   "y": 637,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Лестница",
+    "Голова"
+   ]
+  }
  },
  {
   "id": "sandwich",
@@ -361,7 +462,12 @@
   "level": "upper",
   "x": 591,
   "y": 644,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Между"
+   ]
+  }
  },
  {
   "id": "tetris",
@@ -371,7 +477,12 @@
   "level": "upper",
   "x": 636,
   "y": 625,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Тетрис"
+   ]
+  }
  },
  {
   "id": "a-ramp",
@@ -406,8 +517,15 @@
   "area": "A",
   "level": "upper",
   "x": 665,
-  "y": 735,
-  "major": false
+  "y": 728,
+  "major": false,
+  "height": "On top, reached from Palace",
+  "pair": "dark",
+  "regional": {
+   "ru": [
+    "Балкон"
+   ]
+  }
  },
  {
   "id": "palace",
@@ -417,7 +535,13 @@
   "level": "upper",
   "x": 691,
   "y": 797,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Палас",
+    "Ковры"
+   ]
+  }
  },
  {
   "id": "palace-pillars",
@@ -429,7 +553,12 @@
   "level": "upper",
   "x": 771,
   "y": 755,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Колонны"
+   ]
+  }
  },
  {
   "id": "bench-a",
@@ -439,7 +568,12 @@
   "level": "upper",
   "x": 496,
   "y": 699,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Лавка"
+   ]
+  }
  },
  {
   "id": "triple",
@@ -485,7 +619,13 @@
   "level": "upper",
   "x": 566,
   "y": 799,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Крыса",
+    "Ниндзя"
+   ]
+  }
  },
  {
   "id": "firebox",
@@ -497,7 +637,13 @@
   "level": "upper",
   "x": 610,
   "y": 804,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Искра",
+    "Сигарета"
+   ]
+  }
  },
  {
   "id": "ticket-booth",
@@ -509,7 +655,12 @@
   "level": "upper",
   "x": 466,
   "y": 837,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Тикет"
+   ]
+  }
  },
  {
   "id": "t-spawn",
@@ -530,5 +681,27 @@
   "x": 327,
   "y": 714,
   "major": true
+ },
+ {
+  "id": "dark",
+  "name": "Dark",
+  "aliases": [
+   "Shadow",
+   "Under Palace",
+   "Under Balcony"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 657,
+  "y": 751,
+  "major": true,
+  "height": "Ground level, under Balcony",
+  "pair": "balcony",
+  "regional": {
+   "ru": [
+    "Под балконом",
+    "Под паласом"
+   ]
+  }
  }
 ]

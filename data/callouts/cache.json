@@ -7,7 +7,13 @@
   "level": "upper",
   "x": 313,
   "y": 187,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Тройка",
+    "Квад"
+   ]
+  }
  },
  {
   "id": "nbk",
@@ -17,7 +23,12 @@
   "level": "upper",
   "x": 376,
   "y": 193,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "90"
+   ]
+  }
  },
  {
   "id": "squeaky",
@@ -27,7 +38,12 @@
   "level": "upper",
   "x": 438,
   "y": 197,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Сквики"
+   ]
+  }
  },
  {
   "id": "a-long",
@@ -59,7 +75,12 @@
   "level": "upper",
   "x": 405,
   "y": 329,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Погрузчик"
+   ]
+  }
  },
  {
   "id": "balcony",
@@ -71,7 +92,12 @@
   "level": "upper",
   "x": 395,
   "y": 353,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Балкон"
+   ]
+  }
  },
  {
   "id": "a-main",
@@ -83,7 +109,12 @@
   "level": "upper",
   "x": 485,
   "y": 303,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Мейн"
+   ]
+  }
  },
  {
   "id": "lockers",
@@ -93,7 +124,12 @@
   "level": "upper",
   "x": 524,
   "y": 327,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Шкафы"
+   ]
+  }
  },
  {
   "id": "e-box",
@@ -103,7 +139,13 @@
   "level": "upper",
   "x": 286,
   "y": 389,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Электро",
+    "Хелпа"
+   ]
+  }
  },
  {
   "id": "ct-truck",
@@ -115,7 +157,12 @@
   "level": "upper",
   "x": 209,
   "y": 415,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Машина"
+   ]
+  }
  },
  {
   "id": "highway",
@@ -125,7 +172,12 @@
   "level": "upper",
   "x": 327,
   "y": 461,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Зига"
+   ]
+  }
  },
  {
   "id": "white-box",
@@ -135,7 +187,12 @@
   "level": "upper",
   "x": 368,
   "y": 517,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Белый"
+   ]
+  }
  },
  {
   "id": "cubby",
@@ -145,7 +202,12 @@
   "level": "upper",
   "x": 464,
   "y": 463,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Будка"
+   ]
+  }
  },
  {
   "id": "outside-a",
@@ -167,7 +229,12 @@
   "level": "upper",
   "x": 526,
   "y": 497,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Буст"
+   ]
+  }
  },
  {
   "id": "t-truck",
@@ -189,7 +256,12 @@
   "level": "upper",
   "x": 577,
   "y": 543,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Красный"
+   ]
+  }
  },
  {
   "id": "mid",
@@ -224,7 +296,12 @@
   "level": "upper",
   "x": 270,
   "y": 583,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Коннектор"
+   ]
+  }
  },
  {
   "id": "sandbags",
@@ -234,7 +311,12 @@
   "level": "upper",
   "x": 374,
   "y": 611,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Цемент"
+   ]
+  }
  },
  {
   "id": "roof",
@@ -244,7 +326,12 @@
   "level": "upper",
   "x": 419,
   "y": 609,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Крыша"
+   ]
+  }
  },
  {
   "id": "garage",
@@ -254,7 +341,12 @@
   "level": "upper",
   "x": 575,
   "y": 601,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Гараж"
+   ]
+  }
  },
  {
   "id": "checkers",
@@ -264,7 +356,12 @@
   "level": "upper",
   "x": 362,
   "y": 663,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Вентрум"
+   ]
+  }
  },
  {
   "id": "vents",
@@ -276,7 +373,12 @@
   "level": "upper",
   "x": 452,
   "y": 651,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Венты"
+   ]
+  }
  },
  {
   "id": "dumpster",
@@ -296,20 +398,13 @@
   "level": "upper",
   "x": 315,
   "y": 707,
-  "major": false
- },
- {
-  "id": "heaven-hell",
-  "name": "Heaven / Hell",
-  "aliases": [
-   "Heaven",
-   "Hell"
-  ],
-  "area": "B",
-  "level": "upper",
-  "x": 278,
-  "y": 731,
-  "major": true
+  "major": false,
+  "regional": {
+   "ru": [
+    "Железо",
+    "Балки"
+   ]
+  }
  },
  {
   "id": "b-main",
@@ -347,14 +442,18 @@
   "id": "tree-room",
   "name": "Tree Room",
   "aliases": [
-   "Tree",
-   "Hell"
+   "Tree"
   ],
   "area": "CT",
   "level": "upper",
   "x": 209,
   "y": 765,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Дерево"
+   ]
+  }
  },
  {
   "id": "pit",
@@ -364,7 +463,12 @@
   "level": "upper",
   "x": 393,
   "y": 781,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Яма"
+   ]
+  }
  },
  {
   "id": "new-box-b",
@@ -384,7 +488,12 @@
   "level": "upper",
   "x": 297,
   "y": 819,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Хедшот"
+   ]
+  }
  },
  {
   "id": "toxic",
@@ -394,7 +503,12 @@
   "level": "upper",
   "x": 524,
   "y": 813,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Токсик"
+   ]
+  }
  },
  {
   "id": "sun-room",
@@ -406,7 +520,12 @@
   "level": "upper",
   "x": 511,
   "y": 841,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Санрум"
+   ]
+  }
  },
  {
   "id": "t-boxes",
@@ -437,5 +556,43 @@
   "x": 90,
   "y": 455,
   "major": true
+ },
+ {
+  "id": "heaven",
+  "name": "Heaven",
+  "aliases": [],
+  "area": "B",
+  "level": "upper",
+  "x": 270,
+  "y": 718,
+  "major": true,
+  "height": "Raised platform over B site",
+  "pair": "hell",
+  "regional": {
+   "ru": [
+    "Девятка",
+    "Небо"
+   ]
+  }
+ },
+ {
+  "id": "hell",
+  "name": "Hell",
+  "aliases": [
+   "Under Heaven"
+  ],
+  "area": "B",
+  "level": "upper",
+  "x": 252,
+  "y": 760,
+  "major": true,
+  "height": "Ground level, under Heaven",
+  "pair": "heaven",
+  "regional": {
+   "ru": [
+    "Хелл",
+    "Нижний B"
+   ]
+  }
  }
 ]

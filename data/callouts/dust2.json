@@ -17,7 +17,12 @@
   "level": "upper",
   "x": 196,
   "y": 90,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Бек сайт"
+   ]
+  }
  },
  {
   "id": "b-plat",
@@ -29,7 +34,12 @@
   "level": "upper",
   "x": 125,
   "y": 136,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Платформа"
+   ]
+  }
  },
  {
   "id": "b-window",
@@ -41,7 +51,15 @@
   "level": "upper",
   "x": 264,
   "y": 132,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Вікно"
+   ],
+   "ru": [
+    "Окно"
+   ]
+  }
  },
  {
   "id": "scaffolding",
@@ -51,7 +69,12 @@
   "level": "upper",
   "x": 317,
   "y": 130,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Ліси"
+   ]
+  }
  },
  {
   "id": "big-box",
@@ -61,7 +84,12 @@
   "level": "upper",
   "x": 153,
   "y": 198,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Бокс"
+   ]
+  }
  },
  {
   "id": "b-doors",
@@ -71,7 +99,12 @@
   "level": "upper",
   "x": 264,
   "y": 235,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Двері"
+   ]
+  }
  },
  {
   "id": "ct-mid",
@@ -91,7 +124,16 @@
   "level": "upper",
   "x": 74,
   "y": 239,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Хаммер"
+   ],
+   "ru": [
+    "Забор",
+    "Хаммер"
+   ]
+  }
  },
  {
   "id": "b-car",
@@ -103,7 +145,12 @@
   "level": "upper",
   "x": 200,
   "y": 310,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Машина"
+   ]
+  }
  },
  {
   "id": "closet",
@@ -113,7 +160,12 @@
   "level": "upper",
   "x": 187,
   "y": 365,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Шафа"
+   ]
+  }
  },
  {
   "id": "goose",
@@ -123,7 +175,15 @@
   "level": "upper",
   "x": 815,
   "y": 53,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Гусак"
+   ],
+   "ru": [
+    "Гусь"
+   ]
+  }
  },
  {
   "id": "barrels",
@@ -133,7 +193,15 @@
   "level": "upper",
   "x": 860,
   "y": 87,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Бочки"
+   ],
+   "ru": [
+    "Бочки"
+   ]
+  }
  },
  {
   "id": "ninja",
@@ -143,7 +211,15 @@
   "level": "upper",
   "x": 680,
   "y": 111,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Ніндзя"
+   ],
+   "ru": [
+    "Корзины"
+   ]
+  }
  },
  {
   "id": "a-plat",
@@ -156,7 +232,12 @@
   "level": "upper",
   "x": 732,
   "y": 149,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Платформа"
+   ]
+  }
  },
  {
   "id": "a-ramp",
@@ -168,7 +249,15 @@
   "level": "upper",
   "x": 892,
   "y": 160,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Рампа"
+   ],
+   "ru": [
+    "Подъем"
+   ]
+  }
  },
  {
   "id": "elevator",
@@ -178,7 +267,16 @@
   "level": "upper",
   "x": 770,
   "y": 201,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Елеватор",
+    "Ліфт"
+   ],
+   "ru": [
+    "Лифт"
+   ]
+  }
  },
  {
   "id": "cross",
@@ -190,7 +288,15 @@
   "level": "upper",
   "x": 836,
   "y": 245,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Просвіт"
+   ],
+   "ru": [
+    "Просвет"
+   ]
+  }
  },
  {
   "id": "a-car",
@@ -202,7 +308,15 @@
   "level": "upper",
   "x": 943,
   "y": 277,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Машина"
+   ],
+   "ru": [
+    "Машина"
+   ]
+  }
  },
  {
   "id": "a-short",
@@ -214,7 +328,17 @@
   "level": "upper",
   "x": 644,
   "y": 278,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Шорт",
+    "Зіга"
+   ],
+   "ru": [
+    "Шорт",
+    "Зига"
+   ]
+  }
  },
  {
   "id": "stairs",
@@ -226,7 +350,12 @@
   "level": "upper",
   "x": 636,
   "y": 356,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Шорт лестница"
+   ]
+  }
  },
  {
   "id": "mid-doors",
@@ -238,7 +367,12 @@
   "level": "upper",
   "x": 467,
   "y": 369,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Подвійні двері"
+   ]
+  }
  },
  {
   "id": "xbox",
@@ -250,7 +384,15 @@
   "level": "upper",
   "x": 493,
   "y": 410,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Іксбокс"
+   ],
+   "ru": [
+    "Мид бокс"
+   ]
+  }
  },
  {
   "id": "lower-tunnels",
@@ -263,7 +405,15 @@
   "level": "upper",
   "x": 377,
   "y": 412,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Нижня темка"
+   ],
+   "ru": [
+    "Нижняя темка"
+   ]
+  }
  },
  {
   "id": "upper-tunnels",
@@ -276,7 +426,15 @@
   "level": "upper",
   "x": 172,
   "y": 474,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Верхня темка"
+   ],
+   "ru": [
+    "Верхняя темка"
+   ]
+  }
  },
  {
   "id": "catwalk",
@@ -311,7 +469,13 @@
   "level": "upper",
   "x": 883,
   "y": 361,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Лонг",
+    "Длина"
+   ]
+  }
  },
  {
   "id": "long-corner",
@@ -323,7 +487,12 @@
   "level": "upper",
   "x": 851,
   "y": 465,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Старт"
+   ]
+  }
  },
  {
   "id": "blue",
@@ -335,7 +504,15 @@
   "level": "upper",
   "x": 743,
   "y": 474,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Синій"
+   ],
+   "ru": [
+    "Синий"
+   ]
+  }
  },
  {
   "id": "long-doors",
@@ -355,7 +532,12 @@
   "level": "upper",
   "x": 804,
   "y": 628,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Бічна яма"
+   ]
+  }
  },
  {
   "id": "pit",
@@ -365,7 +547,15 @@
   "level": "upper",
   "x": 883,
   "y": 619,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Яма"
+   ],
+   "ru": [
+    "Яма"
+   ]
+  }
  },
  {
   "id": "pit-plat",
@@ -375,7 +565,12 @@
   "level": "upper",
   "x": 946,
   "y": 609,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Платформа"
+   ]
+  }
  },
  {
   "id": "right-side-mid",
@@ -385,7 +580,15 @@
   "level": "upper",
   "x": 414,
   "y": 641,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Нуль"
+   ],
+   "ru": [
+    "Ноль"
+   ]
+  }
  },
  {
   "id": "top-mid",
@@ -395,7 +598,12 @@
   "level": "upper",
   "x": 542,
   "y": 647,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Пальма"
+   ]
+  }
  },
  {
   "id": "outside-long",
@@ -405,7 +613,12 @@
   "level": "upper",
   "x": 698,
   "y": 711,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Аутсайд лонг"
+   ]
+  }
  },
  {
   "id": "outside-tunnels",
@@ -415,7 +628,12 @@
   "level": "upper",
   "x": 187,
   "y": 649,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Аутсайд тунель"
+   ]
+  }
  },
  {
   "id": "suicide",
@@ -425,7 +643,15 @@
   "level": "upper",
   "x": 463,
   "y": 765,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Суїцид"
+   ],
+   "ru": [
+    "Темная"
+   ]
+  }
  },
  {
   "id": "t-ramp",
@@ -435,7 +661,12 @@
   "level": "upper",
   "x": 123,
   "y": 822,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Т-рампа"
+   ]
+  }
  },
  {
   "id": "t-plat",
@@ -447,7 +678,15 @@
   "level": "upper",
   "x": 251,
   "y": 822,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Титанік"
+   ],
+   "ru": [
+    "Титаник"
+   ]
+  }
  },
  {
   "id": "t-spawn",

@@ -11,6 +11,7 @@ const I = {
   part: '<path d="M5 12h14"/>',
   none: '<circle cx="12" cy="12" r="8"/>',
   link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3A4 4 0 0 0 13 5.300l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.700l1-1"/>',
+  big: '<path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/>',
   back: '<path d="M14.5 5.500L8 12l6.5 6.5"/>',
   search: '<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/>',
   replay: '<path d="M4.5 12a7.5 7.5 0 1 0 2.4-5.500L4.5 8.700M4.5 4v4.700h4.7"/>',

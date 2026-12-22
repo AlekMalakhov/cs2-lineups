@@ -1,0 +1,472 @@
+[
+ {
+  "id": "mirage-a",
+  "map": "mirage",
+  "name": "A execute from A Ramp",
+  "site": "A",
+  "purpose": "Closes Stairs, Jungle and CT, so the team fights only the players on the site.",
+  "steps": [
+   {
+    "lineup": "mirage-smoke-stairs-from-a-ramp-b",
+    "core": true
+   },
+   {
+    "lineup": "mirage-smoke-jungle-from-a-ramp",
+    "core": true
+   },
+   {
+    "lineup": "mirage-smoke-ticket-booth-from-a-ramp-b",
+    "core": true
+   },
+   {
+    "lineup": "mirage-molotov-dark-from-tetris",
+    "core": false
+   },
+   {
+    "lineup": "mirage-flash-tetris-from-t-roof-pro",
+    "core": false
+   }
+  ],
+  "source": {
+   "name": "BLAST.tv",
+   "url": "https://blast.tv/article/cs2-mirage-smokes"
+  },
+  "note": null
+ },
+ {
+  "id": "mirage-b",
+  "map": "mirage",
+  "name": "B execute from B Apartments",
+  "site": "B",
+  "purpose": "Closes Market and Short, then clears Van before the team drops out of Apartments.",
+  "steps": [
+   {
+    "lineup": "mirage-smoke-market-window-from-back-alley",
+    "core": true
+   },
+   {
+    "lineup": "mirage-smoke-market-door-from-back-alley-b",
+    "core": true
+   },
+   {
+    "lineup": "mirage-smoke-b-short-from-back-alley",
+    "core": false
+   },
+   {
+    "lineup": "mirage-molotov-van-from-b-apts",
+    "core": false
+   },
+   {
+    "lineup": "mirage-flash-b-site-from-back-alley",
+    "core": false
+   }
+  ],
+  "source": {
+   "name": "BLAST.tv",
+   "url": "https://blast.tv/article/cs2-mirage-smokes"
+  },
+  "note": null
+ },
+ {
+  "id": "inferno-a",
+  "map": "inferno",
+  "name": "A execute from Alt Mid",
+  "site": "A",
+  "purpose": "Closes Arch, Library and Moto, so the site and Pit are the only fights left.",
+  "steps": [
+   {
+    "lineup": "inferno-smoke-moto-from-alt-mid",
+    "core": true
+   },
+   {
+    "lineup": "inferno-smoke-arch-from-alt-mid",
+    "core": true
+   },
+   {
+    "lineup": "inferno-smoke-library-from-alt-mid",
+    "core": true
+   },
+   {
+    "lineup": "inferno-molotov-mini-pit-from-short",
+    "core": false
+   },
+   {
+    "lineup": "inferno-flash-mini-pit-from-boiler-pro",
+    "core": false
+   }
+  ],
+  "source": {
+   "name": "BLAST.tv",
+   "url": "https://blast.tv/article/cs2-inferno-smokes"
+  },
+  "note": null
+ },
+ {
+  "id": "inferno-b",
+  "map": "inferno",
+  "name": "B execute from Banana",
+  "site": "B",
+  "purpose": "Closes the CT side and Coffins, then forces the anchor off New Box.",
+  "steps": [
+   {
+    "lineup": "inferno-smoke-coffins-from-half-wall-a",
+    "core": true
+   },
+   {
+    "lineup": "inferno-smoke-ct-boost-from-logs",
+    "core": true
+   },
+   {
+    "lineup": "inferno-molotov-new-box-from-car",
+    "core": true
+   },
+   {
+    "lineup": "inferno-flash-ct-from-half-wall-pro",
+    "core": false
+   }
+  ],
+  "source": {
+   "name": "BLAST.tv",
+   "url": "https://blast.tv/article/cs2-inferno-smokes"
+  },
+  "note": "The guide asks for a CT smoke. The one here lands at CT Boost."
+ },
+ {
+  "id": "dust2-a",
+  "map": "dust2",
+  "name": "A execute from Long",
+  "site": "A",
+  "purpose": "Takes Long first, clears A Car, then closes the CT cross.",
+  "steps": [
+   {
+    "lineup": "dust2-flash-a-long-from-outside-long",
+    "core": true
+   },
+   {
+    "lineup": "dust2-molotov-car-from-long-doors",
+    "core": true
+   },
+   {
+    "lineup": "dust2-smoke-a-cross-from-long-doors",
+    "core": true
+   },
+   {
+    "lineup": "dust2-smoke-long-corner-from-outside-a-long",
+    "core": false
+   }
+  ],
+  "source": {
+   "name": "ExpCarry",
+   "url": "https://expcarry.com/cs2-dust-2-smokes-lineups"
+  },
+  "note": "The guide lists more utility for a split with Short."
+ },
+ {
+  "id": "dust2-b",
+  "map": "dust2",
+  "name": "B execute from Upper Tunnels",
+  "site": "B",
+  "purpose": "Closes Window and Doors, burns Back Plat and flashes the site.",
+  "steps": [
+   {
+    "lineup": "dust2-smoke-b-window-from-outside-b-tunnels",
+    "core": true
+   },
+   {
+    "lineup": "dust2-smoke-b-doors-from-outside-b-tunnels",
+    "core": true
+   },
+   {
+    "lineup": "dust2-molotov-back-plat-from-upper-tunnels",
+    "core": true
+   },
+   {
+    "lineup": "dust2-flash-b-site-from-upper-tunnels-b",
+    "core": true
+   }
+  ],
+  "source": {
+   "name": "ExpCarry",
+   "url": "https://expcarry.com/cs2-dust-2-smokes-lineups"
+  },
+  "note": null
+ },
+ {
+  "id": "nuke-a",
+  "map": "nuke",
+  "name": "A execute from Lobby and T Roof",
+  "site": "A",
+  "purpose": "Closes Heaven and Main and clears the top of Hut before the entry.",
+  "steps": [
+   {
+    "lineup": "nuke-smoke-a-main-from-t-roof",
+    "core": true
+   },
+   {
+    "lineup": "nuke-smoke-heaven-from-silo",
+    "core": true
+   },
+   {
+    "lineup": "nuke-molotov-hut-roof-from-silo",
+    "core": true
+   },
+   {
+    "lineup": "nuke-flash-a-site-from-t-roof-a",
+    "core": true
+   },
+   {
+    "lineup": "nuke-flash-hut-from-lobby-a",
+    "core": false
+   }
+  ],
+  "source": {
+   "name": "Dignitas",
+   "url": "https://dignitas.gg/articles/must-know-utility-on-the-t-side-of-nuke"
+  },
+  "note": null
+ },
+ {
+  "id": "nuke-outside",
+  "map": "nuke",
+  "name": "Outside wall to Secret",
+  "site": "B",
+  "purpose": "Builds a wall across the yard, so the team can reach Secret and go down to B.",
+  "steps": [
+   {
+    "lineup": "nuke-smoke-outside-main-from-t-spawn-b",
+    "core": true
+   },
+   {
+    "lineup": "nuke-smoke-secret-far-from-t-spawn",
+    "core": true
+   },
+   {
+    "lineup": "nuke-smoke-secret-close-from-t-spawn",
+    "core": true
+   },
+   {
+    "lineup": "nuke-smoke-front-garage-from-t-spawn",
+    "core": false
+   },
+   {
+    "lineup": "nuke-flash-outside-from-t-outside-pro",
+    "core": false
+   }
+  ],
+  "source": {
+   "name": "Dignitas",
+   "url": "https://dignitas.gg/articles/must-know-utility-on-the-t-side-of-nuke"
+  },
+  "note": null
+ },
+ {
+  "id": "nuke-ramp",
+  "map": "nuke",
+  "name": "Ramp take from Trophy",
+  "site": "B",
+  "purpose": "A fast way into Ramp that opens the lower floor.",
+  "steps": [
+   {
+    "lineup": "nuke-smoke-ramp-from-trophy-a",
+    "core": true
+   },
+   {
+    "lineup": "nuke-smoke-ramp-from-trophy-b",
+    "core": false
+   },
+   {
+    "lineup": "nuke-flash-ramp-from-trophy",
+    "core": true
+   }
+  ],
+  "source": {
+   "name": "Dignitas",
+   "url": "https://dignitas.gg/articles/must-know-utility-on-the-t-side-of-nuke"
+  },
+  "note": null
+ },
+ {
+  "id": "ancient-a",
+  "map": "ancient",
+  "name": "A execute from Outside A",
+  "site": "A",
+  "purpose": "Closes Donut, CT and Temple, the three ways CTs reach A.",
+  "steps": [
+   {
+    "lineup": "ancient-smoke-plat-from-outside-a",
+    "core": false
+   },
+   {
+    "lineup": "ancient-smoke-donut-tunnel-from-outside-a",
+    "core": true
+   },
+   {
+    "lineup": "ancient-smoke-ct-from-outside-a",
+    "core": true
+   },
+   {
+    "lineup": "ancient-smoke-temple-from-outside-a",
+    "core": true
+   },
+   {
+    "lineup": "ancient-flash-a-site-from-a-main",
+    "core": false
+   }
+  ],
+  "source": {
+   "name": "Tradeit",
+   "url": "https://tradeit.gg/blog/ancient-smokes-cs2/"
+  },
+  "note": null
+ },
+ {
+  "id": "ancient-b",
+  "map": "ancient",
+  "name": "B execute from Ruins",
+  "site": "B",
+  "purpose": "Closes Short, Cave and Long, all from the same corner in Ruins.",
+  "steps": [
+   {
+    "lineup": "ancient-smoke-b-alley-from-ruins",
+    "core": true
+   },
+   {
+    "lineup": "ancient-smoke-cave-from-ruins",
+    "core": true
+   },
+   {
+    "lineup": "ancient-smoke-back-alley-from-ruins-corner",
+    "core": true
+   },
+   {
+    "lineup": "ancient-flash-b-site-from-ruins-box",
+    "core": false
+   }
+  ],
+  "source": {
+   "name": "Switchblade Gaming",
+   "url": "https://www.switchbladegaming.com/cs2/utility-lineups/"
+  },
+  "note": null
+ },
+ {
+  "id": "anubis-a",
+  "map": "anubis",
+  "name": "A execute from Water",
+  "site": "A",
+  "purpose": "Closes Heaven and A Connector for a hit from Water and A Main.",
+  "steps": [
+   {
+    "lineup": "anubis-smoke-heaven-from-water-b",
+    "core": true
+   },
+   {
+    "lineup": "anubis-smoke-connector-from-t-upper",
+    "core": true
+   },
+   {
+    "lineup": "anubis-flash-a-main-from-water",
+    "core": false
+   }
+  ],
+  "source": {
+   "name": "BLAST.tv",
+   "url": "https://blast.tv/article/cs2-anubis-smokes"
+  },
+  "note": "The guide also uses a smoke for Plat. The library has no checked one yet."
+ },
+ {
+  "id": "anubis-b",
+  "map": "anubis",
+  "name": "B execute from Ruins",
+  "site": "B",
+  "purpose": "Closes Temple and CT, then clears the pillar at the exit of B Main.",
+  "steps": [
+   {
+    "lineup": "anubis-smoke-temple-from-ruins-b",
+    "core": true
+   },
+   {
+    "lineup": "anubis-smoke-ct-from-ruins",
+    "core": false
+   },
+   {
+    "lineup": "anubis-molotov-b-pillar-from-ruins",
+    "core": false
+   },
+   {
+    "lineup": "anubis-flash-b-site-from-ruins",
+    "core": false
+   }
+  ],
+  "source": {
+   "name": "BLAST.tv",
+   "url": "https://blast.tv/article/cs2-anubis-smokes"
+  },
+  "note": "The guide also smokes Street and Connector. The library has no checked ones yet."
+ },
+ {
+  "id": "cache-a",
+  "map": "cache",
+  "name": "A execute from A Main",
+  "site": "A",
+  "purpose": "Closes Highway, clears Forklift and hides the back of the site.",
+  "steps": [
+   {
+    "lineup": "cache-smoke-nbk-from-outside-a-main",
+    "core": false
+   },
+   {
+    "lineup": "cache-smoke-highway-from-truck",
+    "core": true
+   },
+   {
+    "lineup": "cache-smoke-back-a-site-from-outside-squeaky",
+    "core": false
+   },
+   {
+    "lineup": "cache-molotov-forklift-from-a-main",
+    "core": true
+   },
+   {
+    "lineup": "cache-flash-a-main-from-a-main",
+    "core": true
+   }
+  ],
+  "source": {
+   "name": "ExpCarry",
+   "url": "https://expcarry.com/cs2-cache-smokes-lineups"
+  },
+  "note": null
+ },
+ {
+  "id": "cache-b",
+  "map": "cache",
+  "name": "B execute from B Main",
+  "site": "B",
+  "purpose": "Closes Heaven and CT, then clears Headshot.",
+  "steps": [
+   {
+    "lineup": "cache-smoke-ct-from-b-main",
+    "core": true
+   },
+   {
+    "lineup": "cache-smoke-heaven-from-b-main",
+    "core": true
+   },
+   {
+    "lineup": "cache-molotov-headshot-from-sun-room",
+    "core": false
+   },
+   {
+    "lineup": "cache-flash-headshot-from-sun-room-pro",
+    "core": true
+   }
+  ],
+  "source": {
+   "name": "ExpCarry",
+   "url": "https://expcarry.com/cs2-cache-smokes-lineups"
+  },
+  "note": null
+ }
+]

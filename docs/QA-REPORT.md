@@ -4,21 +4,21 @@ Checked on 22 December 2026, Premier Season 5.
 
 ## Summary
 
-- 7 maps, 282 callouts and 359 lineups. The site shows 326 lineups and hides 33 that may be outdated.
+- 7 maps, 286 callouts, 359 lineups and 15 executes. The site shows 326 lineups and hides 33 that may be outdated.
 - Every lineup passed a source check and a video check. **None was thrown in the game for this site.**
 - The video check compared sampled frames with the description. The clips were not watched in full.
 - Every video and still image on the site loaded in a test on 22 December 2026.
 
 | Map | Callouts | Smokes | Molotovs | Flashes | HE | Shown | Hidden |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Mirage | 46 | 26 | 9 | 10 | 6 | 51 | 0 |
+| Mirage | 47 | 26 | 9 | 10 | 6 | 51 | 0 |
 | Inferno | 48 | 21 | 9 | 9 | 5 | 44 | 14 |
 | Dust II | 43 | 21 | 10 | 11 | 6 | 48 | 0 |
-| Nuke | 35 | 19 | 9 | 9 | 5 | 42 | 0 |
+| Nuke | 37 | 19 | 9 | 9 | 5 | 42 | 0 |
 | Ancient | 40 | 22 | 9 | 9 | 6 | 46 | 1 |
 | Anubis | 29 | 23 | 14 | 8 | 6 | 51 | 15 |
-| Cache | 41 | 18 | 10 | 9 | 7 | 44 | 3 |
-| **All** | **282** | **150** | **70** | **65** | **41** | **326** | **33** |
+| Cache | 42 | 18 | 10 | 9 | 7 | 44 | 3 |
+| **All** | **286** | **150** | **70** | **65** | **41** | **326** | **33** |
 
 ## Map pool
 
@@ -63,16 +63,50 @@ No AI-generated videos are used.
 
 ## Callouts
 
-Positions were placed on the radar and compared with the place names stored in the game files. Names follow common English use in European play, and other common names are listed. There is no official list, so teams may use other names.
+Most positions were placed on the radar and compared with the place names stored in the game files. Dark on Mirage and Hell on Cache have no place name there, so they follow published callout guides. Names follow common English use in European play, and other common names are listed. There is no official list, so teams may use other names.
+
+Fixed after the first review:
+
+- Nuke: Heaven and Hell are now two positions with their heights.
+- Nuke: the lower position called Control was wrong. It is Window, the room over the B site. Control is now on the upper level, next to Ramp.
+- Nuke: every position shows its level, so Ramp, Headshot and Secret can be told apart.
+- Mirage: Dark (Shadow, Under Palace) was added under Balcony.
+- Cache: Heaven and Hell were split. One smoke named Heaven lands on the ground below it, and its name and description now say so.
+- Anubis: Hell was removed, because the game files and the guides checked name only Heaven.
+
+**Names in Ukrainian and Russian** come from published guides, linked under each callout list. Ukrainian guides were found for Dust II, Inferno and Anubis. The other maps use Russian-language guides only. Nobody surveyed players, and some guides show positions only in pictures, so a name may be off by one spot.
+
+## Essential, difficulty and executes
+
+- **Essential** joins the core grenades of the executes with the most thrown pro smokes and molotovs of each area. Counts come from Smokes.fyi. It is an editorial choice.
+- **Difficulty** follows a fixed rule about movement: 116 easy, 195 medium and 48 hard. It does not measure how precise the aim must be.
+- **Executes** (15): the core of each follows a linked guide and uses lineups from this library. Optional grenades were added for this site. No execute was copied from a pro round or tested in the game. Three have gaps, which their pages describe: both Anubis executes and the Inferno B execute.
+
+## Usability check
+
+Done on 22 December 2026 by walking through player tasks in Chrome at 1440, 1280, 390 and 360 pixels wide. **No real players took part.** The tasks were: find a lineup, open it, use the map, find a callout, answer the quiz and follow an execute.
+
+| Found | Changed |
+| --- | --- |
+| On a phone, filters pushed the first lineup far down | Phones show the grenade type and video source. The rest opens with one button |
+| On a small map, Dark could not be tapped because Balcony covered it | The closest dot wins, and a second tap takes the one behind it |
+| Execute pins sat on top of each other | The map moves in on the throws |
+| A map note covered part of the radar on a phone | The note sits below the map |
+| The next quiz question could be below the screen | The page moves to the button |
+| Selecting the active video source switched it off | It stays on |
+
+An automated accessibility check (axe-core, WCAG 2.2 AA rules) found a heading order problem and a table that could not be scrolled by keyboard. Both were fixed, and the repeated check found no problems on the seven screens checked.
 
 ## App tests
 
-158 automated tests passed in Chrome. They cover:
+247 automated tests passed in Chrome. They cover:
 
-- each type, side, area and source filter on every map, compared with the data
+- each type, side, area, difficulty and source filter, and Essential, on every map, compared with the data
 - search by position and by community name
 - favorites, learned marks, progress, and all three after a reload
 - direct links to all 359 lineups, shared filters, unknown maps and unknown lineups
+- all 15 executes, and full quiz rounds of both kinds on every map
+- the larger video, and callouts that share one spot
 - map selection, zoom, pan, keyboard use and touch
 - layouts at 360, 390, 768, 1024 and 1440 pixels wide
 

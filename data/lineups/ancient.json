@@ -66,7 +66,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "ancient-smoke-donut-tunnel-from-outside-a",
@@ -135,7 +137,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "ancient-smoke-plat-from-outside-a",
@@ -204,7 +208,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "ancient-smoke-temple-from-outside-a",
@@ -273,7 +279,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "ancient-smoke-b-alley-from-ruins",
@@ -342,7 +350,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "ancient-smoke-b-short-from-b-doors-pro",
@@ -415,7 +425,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "ancient-smoke-back-alley-from-ruins-corner",
@@ -484,7 +496,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "ancient-smoke-cave-from-ruins",
@@ -553,7 +567,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "ancient-smoke-jaguar-from-t-spawn-pro",
@@ -626,7 +642,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "ancient-smoke-cat-from-t-spawn",
@@ -695,7 +713,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "ancient-smoke-donut-from-t-mid",
@@ -764,7 +784,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "ancient-smoke-mid-from-t-spawn-pro",
@@ -837,7 +859,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "ancient-smoke-top-mid-from-t-spawn",
@@ -915,7 +939,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "ancient-smoke-top-mid-from-t-spawn-3",
@@ -998,7 +1024,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": true
  },
  {
   "id": "ancient-smoke-a-main-from-big-box",
@@ -1067,7 +1095,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "ancient-smoke-a-main-from-ct-spawn-a",
@@ -1145,7 +1175,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "ancient-smoke-b-doors-from-b-site",
@@ -1223,7 +1255,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "ancient-smoke-b-doors-from-ct-spawn-5",
@@ -1298,7 +1332,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "ancient-smoke-b-ramp-from-ct-spawn",
@@ -1367,7 +1403,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "ancient-smoke-jaguar-from-cave-pro",
@@ -1440,7 +1478,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "ancient-smoke-elbow-from-ct-spawn",
@@ -1509,7 +1549,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "ancient-smoke-elbow-from-ct-spawn-pro",
@@ -1582,7 +1624,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": true
  },
  {
   "id": "ancient-molotov-a-default-from-a-main",
@@ -1651,7 +1695,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "ancient-molotov-cave-from-b-doors-pro",
@@ -1724,7 +1770,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "ancient-molotov-pillar-from-b-doors",
@@ -1793,7 +1841,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "ancient-molotov-wood-from-b-door",
@@ -1871,7 +1921,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "ancient-molotov-mid-from-elbow-pro",
@@ -1944,7 +1996,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "ancient-molotov-boost-from-ct-spawn",
@@ -2013,7 +2067,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "ancient-molotov-b-lane-from-b-short-pro",
@@ -2086,7 +2142,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": true
  },
  {
   "id": "ancient-molotov-b-ramp-from-b-short-pro",
@@ -2159,7 +2217,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "ancient-molotov-elbow-from-top-mid",
@@ -2228,7 +2288,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "ancient-flash-a-site-from-a-main",
@@ -2297,7 +2359,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "ancient-flash-a-site-from-a-main-pro",
@@ -2370,7 +2434,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "ancient-flash-b-site-from-ruins-box",
@@ -2439,7 +2505,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "ancient-flash-jaguar-from-b-doors-pro",
@@ -2512,7 +2580,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "ancient-flash-elbow-from-t-stairs-pro",
@@ -2585,7 +2655,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "ancient-flash-mid-from-t-mid",
@@ -2654,7 +2726,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "ancient-flash-b-ramp-from-cave",
@@ -2723,7 +2797,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "ancient-flash-bottom-mid-from-red-room-pro",
@@ -2796,7 +2872,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "ancient-flash-catwalk-from-jaguar",
@@ -2865,7 +2943,9 @@
   "currency": {
    "status": "recheck",
    "note": "The Jaguar door area changed on 23 September 2026, after this video was published."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "ancient-flash-elbow-from-red-room-pro",
@@ -2938,7 +3018,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "ancient-he-top-mid-from-elbow-pro",
@@ -3011,7 +3093,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "ancient-he-b-lane-from-b-short-pro",
@@ -3084,7 +3168,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "ancient-he-b-lane-from-b-site-pro",
@@ -3157,7 +3243,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "ancient-he-back-wood-from-b-site",
@@ -3226,7 +3314,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "ancient-he-boost-from-b-long",
@@ -3295,7 +3385,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "ancient-he-elbow-from-red-room-pro",
@@ -3368,6 +3460,8 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  }
 ]

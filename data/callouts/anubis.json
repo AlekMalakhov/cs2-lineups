@@ -7,7 +7,12 @@
   "level": "upper",
   "x": 500,
   "y": 135,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Пляж"
+   ]
+  }
  },
  {
   "id": "tunnel",
@@ -20,17 +25,22 @@
   "major": true
  },
  {
-  "id": "heaven-hell",
-  "name": "Heaven / Hell",
-  "aliases": [
-   "Heaven",
-   "Hell"
-  ],
+  "id": "heaven",
+  "name": "Heaven",
+  "aliases": [],
   "area": "A",
   "level": "upper",
   "x": 716,
   "y": 219,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Дев'ятка"
+   ],
+   "ru": [
+    "Девять"
+   ]
+  }
  },
  {
   "id": "back-site-a",
@@ -50,7 +60,15 @@
   "level": "upper",
   "x": 857,
   "y": 288,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Фонтан"
+   ],
+   "ru": [
+    "Фонтан"
+   ]
+  }
  },
  {
   "id": "sniper",
@@ -62,7 +80,12 @@
   "level": "upper",
   "x": 317,
   "y": 284,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Снайпер"
+   ]
+  }
  },
  {
   "id": "cave",
@@ -72,7 +95,12 @@
   "level": "upper",
   "x": 362,
   "y": 341,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Пещера"
+   ]
+  }
  },
  {
   "id": "b-connector",
@@ -106,7 +134,13 @@
   "level": "upper",
   "x": 425,
   "y": 417,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Темпл",
+    "Палас"
+   ]
+  }
  },
  {
   "id": "a-connector",
@@ -119,7 +153,15 @@
   "level": "upper",
   "x": 637,
   "y": 386,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Камера"
+   ],
+   "ru": [
+    "Камера"
+   ]
+  }
  },
  {
   "id": "plat",
@@ -144,7 +186,12 @@
   "level": "upper",
   "x": 847,
   "y": 425,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "А-мейн"
+   ]
+  }
  },
  {
   "id": "window",
@@ -154,7 +201,12 @@
   "level": "upper",
   "x": 519,
   "y": 482,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Вікно"
+   ]
+  }
  },
  {
   "id": "back-site-b",
@@ -187,7 +239,12 @@
   "level": "upper",
   "x": 235,
   "y": 567,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Б-мейн"
+   ]
+  }
  },
  {
   "id": "pillar",
@@ -207,7 +264,12 @@
   "level": "upper",
   "x": 284,
   "y": 643,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Лонг"
+   ]
+  }
  },
  {
   "id": "ruins",
@@ -217,7 +279,12 @@
   "level": "upper",
   "x": 352,
   "y": 765,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Руины"
+   ]
+  }
  },
  {
   "id": "bridge",
@@ -229,7 +296,12 @@
   "level": "upper",
   "x": 508,
   "y": 600,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Мост"
+   ]
+  }
  },
  {
   "id": "mid-doors",
@@ -241,7 +313,12 @@
   "level": "upper",
   "x": 578,
   "y": 504,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Двері"
+   ]
+  }
  },
  {
   "id": "canals",
@@ -263,7 +340,12 @@
   "level": "upper",
   "x": 718,
   "y": 500,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Вода"
+   ]
+  }
  },
  {
   "id": "top-mid",

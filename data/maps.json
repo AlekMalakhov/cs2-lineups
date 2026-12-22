@@ -30,6 +30,13 @@
     "A",
     "Mid",
     "B"
+   ],
+   "regionalSources": [
+    {
+     "lang": "ru",
+     "name": "Metaratings",
+     "url": "https://cybersport.metaratings.ru/wiki/vse-pozicii-na-karte-mirage-v-cs2/"
+    }
    ]
   },
   {
@@ -54,6 +61,18 @@
     "A",
     "Mid",
     "B"
+   ],
+   "regionalSources": [
+    {
+     "lang": "uk",
+     "name": "Profilerr",
+     "url": "https://profilerr.net/uk/usi-poziciyi-na-karti-inferno-v-cs2/"
+    },
+    {
+     "lang": "ru",
+     "name": "Esports.ru",
+     "url": "https://esports.ru/articles/vse-pozicii-na-karte-inferno-v-cs2/"
+    }
    ]
   },
   {
@@ -78,6 +97,18 @@
     "A",
     "Mid",
     "B"
+   ],
+   "regionalSources": [
+    {
+     "lang": "uk",
+     "name": "Profilerr",
+     "url": "https://profilerr.net/uk/usi-poziciyi-na-karti-dust-2-v-cs2/"
+    },
+    {
+     "lang": "ru",
+     "name": "Metaratings",
+     "url": "https://cybersport.metaratings.ru/wiki/vse-pozicii-na-karte-dust2-v-cs2/"
+    }
    ]
   },
   {
@@ -104,6 +135,18 @@
     "B",
     "Ramp",
     "Outside"
+   ],
+   "regionalSources": [
+    {
+     "lang": "ru",
+     "name": "Profilerr",
+     "url": "https://profilerr.net/ru/nuke-callouts/"
+    },
+    {
+     "lang": "ru",
+     "name": "Esports.ru",
+     "url": "https://esports.ru/articles/vse-pozicii-na-karte-nuke-v-cs2/"
+    }
    ]
   },
   {
@@ -128,6 +171,13 @@
     "A",
     "Mid",
     "B"
+   ],
+   "regionalSources": [
+    {
+     "lang": "ru",
+     "name": "Esports.ru",
+     "url": "https://esports.ru/articles/vse-pozicii-na-karte-ancient-v-cs2/"
+    }
    ]
   },
   {
@@ -152,6 +202,18 @@
     "A",
     "Mid",
     "B"
+   ],
+   "regionalSources": [
+    {
+     "lang": "uk",
+     "name": "Profilerr",
+     "url": "https://profilerr.net/uk/usi-poziciyi-na-karti-anubis-u-cs2/"
+    },
+    {
+     "lang": "ru",
+     "name": "Esports.ru",
+     "url": "https://esports.ru/articles/vse-pozicii-na-karte-anubis-v-cs2/"
+    }
    ]
   },
   {
@@ -176,6 +238,13 @@
     "A",
     "Mid",
     "B"
+   ],
+   "regionalSources": [
+    {
+     "lang": "ru",
+     "name": "CS-Config",
+     "url": "https://cs-config.com/guides/tutorial/vse-pozicii-na-karte-cache-v-cs2"
+    }
    ]
   }
  ]

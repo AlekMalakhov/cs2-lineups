@@ -66,7 +66,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "dust2-smoke-car-from-outside-a-long",
@@ -135,7 +137,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "dust2-smoke-cross-from-blue-pro",
@@ -208,7 +212,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "dust2-smoke-long-corner-from-outside-a-long",
@@ -277,7 +283,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "dust2-smoke-short-from-short",
@@ -355,7 +363,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "dust2-smoke-b-doors-from-outside-b-tunnels",
@@ -424,7 +434,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "dust2-smoke-b-doors-from-upper-tunnels-a",
@@ -493,7 +505,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "dust2-smoke-b-lurk-from-upper-tunnels",
@@ -571,7 +585,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "dust2-smoke-b-site-from-upper-tunnels-pro",
@@ -644,7 +660,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "dust2-smoke-b-window-from-outside-b-tunnels",
@@ -713,7 +731,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "dust2-smoke-tunnels-entry-from-upper-tunnels",
@@ -782,7 +802,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "dust2-smoke-ct-mid-from-xbox-pro",
@@ -855,7 +877,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "dust2-smoke-ct-spawn-from-top-mid",
@@ -933,7 +957,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14191 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "dust2-smoke-mid-doors-from-t-spawn",
@@ -1011,7 +1037,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "dust2-smoke-xbox-from-t-spawn-corner",
@@ -1080,7 +1108,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "dust2-smoke-xbox-from-t-spawn-railing-b",
@@ -1158,7 +1188,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "dust2-smoke-a-long-from-elevator-pro",
@@ -1231,7 +1263,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "dust2-smoke-long-doors-from-car",
@@ -1300,7 +1334,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "dust2-smoke-long-doors-from-elevator-pro",
@@ -1373,7 +1409,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": true
  },
  {
   "id": "dust2-smoke-b-tunnels-from-ct-mid",
@@ -1442,7 +1480,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "dust2-smoke-bottom-mid-from-ct-mid",
@@ -1511,7 +1551,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "dust2-molotov-a-short-from-catwalk-pro",
@@ -1584,7 +1626,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "dust2-molotov-car-from-long-doors",
@@ -1653,7 +1697,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "dust2-molotov-short-from-lower-tunnel",
@@ -1722,7 +1768,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "dust2-molotov-back-plat-from-upper-tunnels",
@@ -1791,7 +1839,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "dust2-molotov-xbox-from-suicide-pro",
@@ -1864,7 +1914,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "dust2-molotov-a-site-from-ct-spawn",
@@ -1933,7 +1985,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "dust2-molotov-blue-from-long-corner-pro",
@@ -2006,7 +2060,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "dust2-molotov-b-tunnels-from-ct-mid-pro",
@@ -2079,7 +2135,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "dust2-molotov-under-b-window-from-scaffolding",
@@ -2148,7 +2206,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "dust2-molotov-catwalk-from-mid-doors",
@@ -2217,7 +2277,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "dust2-flash-a-long-from-outside-long",
@@ -2286,7 +2348,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "dust2-flash-a-site-from-a-short",
@@ -2355,7 +2419,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "dust2-flash-a-site-from-short",
@@ -2424,7 +2490,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "dust2-flash-pit-from-outside-long-pro",
@@ -2497,7 +2565,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "dust2-flash-b-plat-from-upper-tunnels-pro",
@@ -2570,7 +2640,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "dust2-flash-b-site-from-upper-tunnels-b",
@@ -2639,7 +2711,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "dust2-flash-mid-doors-from-xbox",
@@ -2708,7 +2782,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "dust2-flash-a-long-from-ct-cross",
@@ -2777,7 +2853,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "dust2-flash-long-corner-from-cross-pro",
@@ -2850,7 +2928,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "dust2-flash-pit-from-cross-pro",
@@ -2923,7 +3003,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "dust2-flash-b-site-from-ct-mid",
@@ -2992,7 +3074,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "dust2-he-back-plat-from-upper-tunnels",
@@ -3061,7 +3145,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "dust2-he-mid-doors-from-xbox",
@@ -3130,7 +3216,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "dust2-he-long-doors-from-long-corner-pro",
@@ -3203,7 +3291,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "dust2-he-b-main-from-b-site",
@@ -3272,7 +3362,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "dust2-he-lower-tunnels-from-a-short-pro",
@@ -3345,7 +3437,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "dust2-he-mid-doors-from-ct-mid-pro",
@@ -3418,6 +3512,8 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  }
 ]

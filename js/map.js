@@ -28,7 +28,26 @@ export class Radar {
     if (this.mapId !== map.id) { this.mapId = map.id; this.bounds = map.bounds; this.zoom = 1; this.dx = this.dy = 0; }
   }
 
-  show(scene) { this.scene = scene; this.draw(); }
+  /** `fit` names what is shown. When it changes, the view moves in on the throws, or back out. */
+  show(scene, fit = '') {
+    this.scene = scene;
+    if (fit !== this.fitKey && (fit || this.fitKey)) { this.fitKey = fit; this.frame(scene.paths); }
+    this.draw();
+  }
+
+  frame(paths) {
+    this.zoom = 1; this.dx = this.dy = 0;
+    if (!paths || !this.box.clientWidth) return;
+    const g = this.geometry(), pts = paths.flatMap(p => [p.from, p.to]);
+    const xs = pts.map(p => g.ox + p.x * g.k), ys = pts.map(p => g.oy + p.y * g.k);
+    const w = Math.max(...xs) - Math.min(...xs), h = Math.max(...ys) - Math.min(...ys);
+    this.zoom = Math.max(1, Math.min(2.2, (g.W - 130) / w, (g.H - 170) / h));
+    const n = this.geometry(), cx = (Math.max(...xs) + Math.min(...xs)) / 2, cy = (Math.max(...ys) + Math.min(...ys)) / 2;
+    this.dx = g.W / 2 - (n.ox + (cx - g.ox) / g.k * n.k);
+    this.dy = g.H / 2 + 20 - (n.oy + (cy - g.oy) / g.k * n.k);
+    this.clamp();
+  }
+
   reset() { this.zoom = 1; this.dx = this.dy = 0; this.draw(); }
 
   geometry() {
@@ -94,7 +113,10 @@ export class Radar {
     b.addEventListener('click', e => {
       if (this.moved >= 6) return;
       const m = e.target.closest('[data-pick]');
-      if (m) this.onPick(m.dataset.pick);
+      if (!m) return;
+      // Dots can overlap on a small map: take the closest one, and a second tap takes the one behind it.
+      if (e.target.matches('circle') && !m.matches('.pin')) return this.onPick(this.closest(...at(e)) || m.dataset.pick);
+      this.onPick(m.dataset.pick);
     });
     this.svg.addEventListener('keydown', e => {
       const m = e.target.closest('[data-pick]');
@@ -102,34 +124,45 @@ export class Radar {
     });
   }
 
+  closest(px, py) {
+    const near = this.spots.map(s => ({ ...s, d: Math.hypot(s.x - px, s.y - py) })).filter(s => s.d <= 16).sort((a, b) => a.d - b.d);
+    return (near[0]?.id === this.scene.active && near[1] || near[0])?.id;
+  }
+
   draw() {
     if (!this.scene || !this.bounds || !this.box.clientWidth) return;
-    const g = this.geometry(), s = this.scene;
+    const g = this.geometry(), s = this.scene, solo = s.paths?.length === 1;
     // At full view one finger scrolls the page; once zoomed in it moves the map.
     this.box.classList.toggle('zoomed', this.zoom > 1.01);
     this.svg.setAttribute('viewBox', `0 0 ${g.W} ${g.H}`);
     this.img.setAttribute('transform', `translate(${g.ox} ${g.oy}) scale(${g.k})`);
-    this.img.style.opacity = s.path ? .75 : 1;
+    this.img.style.opacity = s.paths ? .75 : 1;
     const P = p => [g.ox + p.x * g.k, g.oy + p.y * g.k];
+    this.spots = [];
     const taken = [], free = r => taken.every(t => r[0] > t[2] || r[2] < t[0] || r[1] > t[3] || r[3] < t[1]);
     const focus = document.activeElement?.closest?.('.marks [data-pick]')?.dataset.pick;
     let out = '', pins = '';
 
-    if (s.path) {
-      const { from, to, type } = s.path, [ax, ay] = P(from), [bx, by] = P(to);
-      const bend = Math.min(60, Math.hypot(bx - ax, by - ay) * .14);
-      const len = Math.hypot(bx - ax, by - ay) || 1;
-      const mx = (ax + bx) / 2 + (by - ay) / len * bend, my = (ay + by) / 2 - (bx - ax) / len * bend;
-      const other = p => p.level === s.level ? 1 : .55;
-      pins += `<g class="pin ${type}"><path class="path" style="stroke:var(--k)" d="M${ax} ${ay}Q${mx} ${my} ${bx} ${by}"/>
-        <circle class="start" style="stroke:var(--k);opacity:${other(from)}" cx="${ax}" cy="${ay}" r="7"/><circle cx="${ax}" cy="${ay}" r="2.5" style="fill:var(--k)"/></g>` + pin(bx, by, type, 1, 'on', '', 'Landing spot');
-      taken.push([ax - 10, ay - 10, ax + 10, ay + 10], [bx - 15, by - 15, bx + 15, by + 15]);
-      for (const [t, x, y] of [['Throw', ax, ay], ['Lands', bx, by]]) {
-        const above = t === 'Throw' ? ay > by : by >= ay ? false : true;
-        const ty = y + (t === 'Throw' ? (above ? 24 : -13) : (above ? -19 : 30));
+    for (const { from, to, type, id, step, label } of s.paths || []) {
+      const [ax, ay] = P(from), [bx, by] = P(to), fade = p => p.level === s.level ? 1 : .55;
+      // A straight line on purpose: it joins the two spots and does not claim to be the flight path.
+      out += `<g class="pin ${type}"><path class="path" style="stroke:var(--k);opacity:${solo ? 1 : .6}" d="M${ax} ${ay}L${bx} ${by}"/>
+        <circle class="start" style="stroke:var(--k);opacity:${fade(from)}" cx="${ax}" cy="${ay}" r="${solo ? 7 : 5}"/><circle cx="${ax}" cy="${ay}" r="${solo ? 2.5 : 1.5}" style="fill:var(--k)"/></g>`;
+      pins += pin(bx, by, type, step || 1, id && id === s.active ? 'on' : solo ? 'on' : '', id || '', label || 'Landing spot', !!step);
+      taken.push([ax - 10, ay - 10, ax + 10, ay + 10], [bx - 15, by - 15, bx + 17, by + 15]);
+      if (!solo) continue;
+      for (const [t, x, y, low] of [['Throw', ax, ay, ay > by], ['Lands', bx, by, by >= ay]]) {
+        const ty = y + (low ? 28 : -18);
         pins += `<g class="lab"><text x="${x}" y="${ty}" font-size="15" stroke-width="4">${t}</text></g>`;
         taken.push([x - 20, ty - 13, x + 20, ty + 4]);
       }
+    }
+
+    for (const d of s.dots || []) {
+      const [x, y] = P(d);
+      if (d.pick) this.spots.push({ id: d.id, x, y });
+      out += `<g class="qdot ${d.state || ''}" ${d.pick ? `data-pick="${esc(d.id)}" tabindex="0" role="button" aria-label="Unnamed position"` : ''}><circle class="hit" cx="${x}" cy="${y}" r="14"/><circle class="d" cx="${x}" cy="${y}" r="${d.state ? 8 : 6}"/>
+        ${d.text ? `<g class="lab"><text x="${x}" y="${y - 13}" font-size="17" stroke-width="4">${esc(d.text)}</text></g>` : ''}</g>`;
     }
 
     if (s.lineups) {
@@ -164,6 +197,7 @@ export class Radar {
           if (ty !== null) out += `<g class="lab minor" style="pointer-events:none;opacity:.8"><text x="${x}" y="${ty}" font-size="${size - 1.5}" stroke-width="3.5">${esc(c.name)}</text></g>`;
           continue;
         }
+        this.spots.push({ id: c.id, x, y });
         const dot = ty === null && !on;
         out += `<g class="lab ${c.major ? '' : 'minor'} ${on ? 'on' : ''} ${dot ? 'dot' : ''}" data-pick="${esc(c.id)}" tabindex="0" role="button" aria-label="${esc([c.name, ...c.aliases].join(', '))}">
           <circle class="hit" cx="${x}" cy="${y}" r="13"/><circle cx="${x}" cy="${y}" r="${on ? 5 : c.major ? 3.2 : 2.5}" stroke-width="1.5"/>
@@ -176,11 +210,11 @@ export class Radar {
   }
 }
 
-function pin(x, y, type, n, cls, pick, label) {
+function pin(x, y, type, n, cls, pick, label, badge = n > 1) {
   const attrs = pick ? `data-pick="${esc(pick)}" tabindex="0" role="button" aria-label="${esc(label)}"` : `aria-label="${esc(label)}"`;
   const inner = type === 'mixed'
     ? `<text class="num" x="${x}" y="${y + 4.5}" style="fill:var(--text);font-size:13px">${n}</text>`
     : `<g class="g" transform="translate(${x - 9} ${y - 9}) scale(.75)">${GLYPH[type]}</g>` +
-      (n > 1 ? `<circle class="n" cx="${x + 11}" cy="${y - 10}" r="7.5"/><text x="${x + 11}" y="${y - 6.2}">${n}</text>` : '');
+      (badge ? `<circle class="n" cx="${x + 11}" cy="${y - 10}" r="7.5"/><text x="${x + 11}" y="${y - 6.2}">${n}</text>` : '');
   return `<g class="pin ${type} ${cls}" ${attrs}><title>${esc(label)}</title><circle class="bg" cx="${x}" cy="${y}" r="13"/>${inner}</g>`;
 }

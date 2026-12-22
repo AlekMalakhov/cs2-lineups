@@ -11,6 +11,7 @@ async function json(path) {
 }
 
 export const loadMaps = () => json('data/maps.json');
+export const loadExecutes = () => json('data/executes.json');
 
 export async function loadMap(id) {
   const [lineups, callouts] = await Promise.all([json(`data/lineups/${id}.json`), json(`data/callouts/${id}.json`)]);
@@ -25,10 +26,22 @@ const NEAR = 55; // radar pixels, about one callout
 
 export const isNear = (p, c, r = NEAR) => p.level === c.level && Math.hypot(p.x - c.x, p.y - c.y) <= r;
 
+/**
+ * Does the lineup land at, or start from, this callout? Heaven and Hell share one spot on a
+ * flat radar, so a lineup that names one of a pair is not counted for the other.
+ */
+export function touches(l, c, r) {
+  const other = name => c.pair && !starts(words(name), words(c.name)) && starts(words(name), words(c.pair));
+  return (isNear(l.to, c, r) && !other(l.target)) || (isNear(l.start, c, r) && !other(l.from));
+}
+
+/** Every name a player may type: English, other common names, and names from local guides. */
+export const allNames = c => [c.name, ...c.aliases, ...Object.values(c.regional || {}).flat()];
+
 export function findCallouts(callouts, q) {
   const n = words(q);
   if (!n.length) return callouts;
-  return callouts.filter(c => [c.name, ...c.aliases].some(t => starts(words(t), n)));
+  return callouts.filter(c => allNames(c).some(t => starts(words(t), n)));
 }
 
 const TYPE_WORDS = { smoke: 'smoke', molotov: 'molotov molly incendiary fire', flash: 'flash flashbang', he: 'he grenade nade' };
@@ -40,5 +53,5 @@ export function searchLineups(lineups, callouts, q) {
   const spots = findCallouts(callouts, q);
   return lineups.filter(l =>
     starts(words(`${l.target} ${l.from} ${TYPE_WORDS[l.type]}`), n) ||
-    spots.some(c => isNear(l.to, c, 40) || isNear(l.start, c, 40)));
+    spots.some(c => touches(l, c, 40)));
 }

@@ -7,7 +7,12 @@
   "level": "upper",
   "x": 552,
   "y": 90,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Сад"
+   ]
+  }
  },
  {
   "id": "dark",
@@ -17,7 +22,12 @@
   "level": "upper",
   "x": 432,
   "y": 144,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Темна"
+   ]
+  }
  },
  {
   "id": "coffins",
@@ -29,7 +39,15 @@
   "level": "upper",
   "x": 531,
   "y": 150,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Труни"
+   ],
+   "ru": [
+    "Гробы"
+   ]
+  }
  },
  {
   "id": "construction",
@@ -42,7 +60,15 @@
   "level": "upper",
   "x": 643,
   "y": 146,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Церква"
+   ],
+   "ru": [
+    "Церковь"
+   ]
+  }
  },
  {
   "id": "grill",
@@ -54,7 +80,15 @@
   "level": "upper",
   "x": 542,
   "y": 194,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Кахель"
+   ],
+   "ru": [
+    "Кафель"
+   ]
+  }
  },
  {
   "id": "fountain",
@@ -64,7 +98,15 @@
   "level": "upper",
   "x": 493,
   "y": 235,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Фонтан"
+   ],
+   "ru": [
+    "Фонтан"
+   ]
+  }
  },
  {
   "id": "new-box",
@@ -77,7 +119,15 @@
   "level": "upper",
   "x": 434,
   "y": 252,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Трійка"
+   ],
+   "ru": [
+    "Тройка"
+   ]
+  }
  },
  {
   "id": "2nd-orange",
@@ -89,7 +139,12 @@
   "level": "upper",
   "x": 480,
   "y": 285,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Б2"
+   ]
+  }
  },
  {
   "id": "1st-orange",
@@ -101,7 +156,12 @@
   "level": "upper",
   "x": 518,
   "y": 285,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Б1"
+   ]
+  }
  },
  {
   "id": "ct",
@@ -125,7 +185,13 @@
   "level": "upper",
   "x": 636,
   "y": 250,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Клумби",
+    "Буст"
+   ]
+  }
  },
  {
   "id": "tree-ct",
@@ -135,7 +201,12 @@
   "level": "upper",
   "x": 692,
   "y": 248,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Дерево"
+   ]
+  }
  },
  {
   "id": "truck",
@@ -155,7 +226,12 @@
   "level": "upper",
   "x": 760,
   "y": 317,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Спідвей"
+   ]
+  }
  },
  {
   "id": "car",
@@ -165,7 +241,15 @@
   "level": "upper",
   "x": 507,
   "y": 373,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Машинка"
+   ],
+   "ru": [
+    "Машина"
+   ]
+  }
  },
  {
   "id": "half-wall",
@@ -175,7 +259,12 @@
   "level": "upper",
   "x": 510,
   "y": 418,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Стенка"
+   ]
+  }
  },
  {
   "id": "sandbags",
@@ -185,7 +274,15 @@
   "level": "upper",
   "x": 578,
   "y": 403,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Мішки"
+   ],
+   "ru": [
+    "Цемент"
+   ]
+  }
  },
  {
   "id": "logs",
@@ -195,7 +292,15 @@
   "level": "upper",
   "x": 437,
   "y": 484,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Дерево"
+   ],
+   "ru": [
+    "Бревна"
+   ]
+  }
  },
  {
   "id": "banana",
@@ -205,7 +310,12 @@
   "level": "upper",
   "x": 467,
   "y": 471,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Банан"
+   ]
+  }
  },
  {
   "id": "arch",
@@ -215,7 +325,12 @@
   "level": "upper",
   "x": 797,
   "y": 507,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Арка"
+   ]
+  }
  },
  {
   "id": "library",
@@ -227,7 +342,12 @@
   "level": "upper",
   "x": 938,
   "y": 520,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Бібліотека"
+   ]
+  }
  },
  {
   "id": "cubby",
@@ -272,7 +392,12 @@
   "level": "upper",
   "x": 801,
   "y": 654,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Бек"
+   ]
+  }
  },
  {
   "id": "t-ramp",
@@ -284,7 +409,12 @@
   "level": "upper",
   "x": 400,
   "y": 620,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Яма"
+   ]
+  }
  },
  {
   "id": "bottom-mid",
@@ -297,7 +427,12 @@
   "level": "upper",
   "x": 445,
   "y": 659,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Бот мід"
+   ]
+  }
  },
  {
   "id": "mid",
@@ -307,7 +442,12 @@
   "level": "upper",
   "x": 574,
   "y": 676,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Перший мід"
+   ]
+  }
  },
  {
   "id": "top-mid",
@@ -317,7 +457,12 @@
   "level": "upper",
   "x": 709,
   "y": 684,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Топ мід"
+   ]
+  }
  },
  {
   "id": "underpass",
@@ -330,7 +475,15 @@
   "level": "upper",
   "x": 480,
   "y": 726,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Андер"
+   ],
+   "ru": [
+    "Андер"
+   ]
+  }
  },
  {
   "id": "boiler",
@@ -342,7 +495,12 @@
   "level": "upper",
   "x": 675,
   "y": 734,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Бойлер"
+   ]
+  }
  },
  {
   "id": "graveyard",
@@ -354,7 +512,15 @@
   "level": "upper",
   "x": 941,
   "y": 723,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Кладовище"
+   ],
+   "ru": [
+    "Тюрьма"
+   ]
+  }
  },
  {
   "id": "a-short",
@@ -366,7 +532,12 @@
   "level": "upper",
   "x": 778,
   "y": 775,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Шорт"
+   ]
+  }
  },
  {
   "id": "quad-a",
@@ -388,7 +559,15 @@
   "level": "upper",
   "x": 827,
   "y": 801,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Сіно"
+   ],
+   "ru": [
+    "Сено"
+   ]
+  }
  },
  {
   "id": "kitchen-apps",
@@ -398,7 +577,12 @@
   "level": "upper",
   "x": 379,
   "y": 754,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Кухня"
+   ]
+  }
  },
  {
   "id": "bridge",
@@ -408,7 +592,12 @@
   "level": "upper",
   "x": 345,
   "y": 806,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Міст"
+   ]
+  }
  },
  {
   "id": "alt-mid",
@@ -421,7 +610,12 @@
   "level": "upper",
   "x": 542,
   "y": 810,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Другий мід"
+   ]
+  }
  },
  {
   "id": "light-room",
@@ -441,7 +635,12 @@
   "level": "upper",
   "x": 821,
   "y": 827,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Балкон"
+   ]
+  }
  },
  {
   "id": "mini-pit",
@@ -461,7 +660,15 @@
   "level": "upper",
   "x": 943,
   "y": 829,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Яма"
+   ],
+   "ru": [
+    "Яма"
+   ]
+  }
  },
  {
   "id": "long-hall",
@@ -483,7 +690,15 @@
   "level": "upper",
   "x": 407,
   "y": 879,
-  "major": true
+  "major": true,
+  "regional": {
+   "uk": [
+    "Килими"
+   ],
+   "ru": [
+    "Ковры"
+   ]
+  }
  },
  {
   "id": "apps-stairs",
@@ -503,7 +718,12 @@
   "level": "upper",
   "x": 542,
   "y": 920,
-  "major": false
+  "major": false,
+  "regional": {
+   "uk": [
+    "Провулок"
+   ]
+  }
  },
  {
   "id": "t-spawn",

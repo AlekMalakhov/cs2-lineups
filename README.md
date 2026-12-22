@@ -6,13 +6,14 @@ Callouts and grenade lineups for the CS2 Active Duty maps, on an interactive rad
 
 ## Update the content
 
-The app reads three kinds of file. Change them without touching the code.
+The app reads four kinds of file. Change them without touching the code.
 
 | File | What it holds |
 | --- | --- |
 | `data/maps.json` | Map pool, radar images, areas and map order |
 | `data/callouts/<map>.json` | Position names, other common names, position on the radar |
 | `data/lineups/<map>.json` | Lineups |
+| `data/executes.json` | Combinations of lineups for a hit on a site |
 
 Positions are pixels on a 1024 × 1024 radar. To convert in-game coordinates, use the `world` values in `maps.json`:
 
@@ -28,7 +29,15 @@ node tools/validate.mjs
 python3 -m http.server 8000
 ```
 
+### Callout fields
+
+- `height` and `pair`: for two positions above each other, such as Heaven and Hell. `pair` holds the id of the other one.
+- `regional`: names from local guides, by language (`uk`, `ru`). Add the guide to `regionalSources` of the map in `maps.json`.
+
 ### Lineup fields
+
+- `difficulty`: `easy` (stand still and click), `medium` (a jump or a run) or `hard` (both together).
+- `essential`: `true` for the short starting list of the map.
 
 - `kind`: `tutorial` (a person shows the throw) or `pro-reconstruction` (automated recording from a pro match demo).
 - `chapters`: seconds in the video for `start`, `aim`, `throw` and `result`, or `null`.

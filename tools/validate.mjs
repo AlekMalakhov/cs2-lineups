@@ -3,7 +3,7 @@
 import { readFileSync, existsSync } from 'node:fs';
 
 const read = f => JSON.parse(readFileSync(f, 'utf8'));
-const errors = [], ids = new Set(), clips = new Set();
+const errors = [], ids = new Set(), clips = new Set(), byId = new Map();
 const { maps } = read('data/maps.json');
 const oneOf = (v, list) => list.includes(v);
 const isDate = d => /^\d{4}-\d{2}-\d{2}$/.test(d) && !isNaN(Date.parse(d));
@@ -21,13 +21,21 @@ for (const map of maps) {
     names.add(c.id);
     if (!c.name || !Array.isArray(c.aliases)) bad('needs a name and a list of aliases');
     if (!inside(c)) bad('position is outside the radar');
+    for (const [lang, list] of Object.entries(c.regional || {})) {
+      if (!oneOf(lang, ['uk', 'ru']) || !list.length) bad('regional names need a language and a list');
+      if (!map.regionalSources.some(s => s.lang === lang)) bad(`no source for the ${lang} names of this map`);
+    }
   }
+  for (const c of read(`data/callouts/${map.id}.json`)) if (c.pair && !names.has(c.pair)) errors.push(`${map.id} callout ${c.id}: unknown pair ${c.pair}`);
 
   for (const l of read(`data/lineups/${map.id}.json`)) {
     nLineups++;
     const bad = m => errors.push(`${l.id}: ${m}`);
     if (ids.has(l.id)) bad('repeated id');
     ids.add(l.id);
+    byId.set(l.id, l);
+    if (!oneOf(l.difficulty, ['easy', 'medium', 'hard'])) bad('unknown difficulty');
+    if (l.essential && l.currency.status === 'recheck') bad('an essential lineup may be outdated');
     if (l.map !== map.id) bad('is in the wrong file');
     if (!oneOf(l.type, ['smoke', 'molotov', 'flash', 'he'])) bad('unknown type');
     if (!oneOf(l.side, ['t', 'ct', 'both'])) bad('unknown side');
@@ -46,6 +54,16 @@ for (const map of maps) {
     if (c && c.some((v, i) => i && v < c[i - 1])) bad('chapters are out of order');
   }
 }
-console.log(`${maps.length} maps, ${nCallouts} callouts, ${nLineups} lineups`);
+const executes = read('data/executes.json');
+for (const e of executes) {
+  const bad = m => errors.push(`execute ${e.id}: ${m}`);
+  if (!maps.some(m => m.id === e.map) || !e.name || !e.purpose || !e.source?.url?.startsWith('https://')) bad('needs a map, name, purpose and source');
+  for (const s of e.steps) {
+    const l = byId.get(s.lineup);
+    if (!l || l.map !== e.map) bad(`unknown lineup ${s.lineup}`);
+    else if (l.currency.status === 'recheck') bad(`${s.lineup} may be outdated`);
+  }
+}
+console.log(`${maps.length} maps, ${nCallouts} callouts, ${nLineups} lineups, ${executes.length} executes`);
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 console.log('All data files are valid.');

@@ -7,7 +7,13 @@
   "level": "upper",
   "x": 354,
   "y": 158,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Храм",
+    "Темпл"
+   ]
+  }
  },
  {
   "id": "plat",
@@ -59,7 +65,12 @@
   "level": "upper",
   "x": 347,
   "y": 271,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Трипл"
+   ]
+  }
  },
  {
   "id": "boost-a",
@@ -69,7 +80,12 @@
   "level": "upper",
   "x": 228,
   "y": 344,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Буст"
+   ]
+  }
  },
  {
   "id": "a-main",
@@ -103,7 +119,12 @@
   "level": "upper",
   "x": 317,
   "y": 467,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Пончик"
+   ]
+  }
  },
  {
   "id": "outside-a",
@@ -158,7 +179,12 @@
   "level": "upper",
   "x": 488,
   "y": 354,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Редрум"
+   ]
+  }
  },
  {
   "id": "top-mid",
@@ -220,7 +246,12 @@
   "level": "upper",
   "x": 524,
   "y": 585,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Икс"
+   ]
+  }
  },
  {
   "id": "catwalk",
@@ -267,7 +298,12 @@
   "level": "upper",
   "x": 679,
   "y": 419,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Кейв"
+   ]
+  }
  },
  {
   "id": "cubby-b",
@@ -324,7 +360,12 @@
   "level": "upper",
   "x": 725,
   "y": 319,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Темная"
+   ]
+  }
  },
  {
   "id": "b-long",
@@ -336,7 +377,12 @@
   "level": "upper",
   "x": 837,
   "y": 320,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Светлая"
+   ]
+  }
  },
  {
   "id": "pillar",
@@ -346,7 +392,12 @@
   "level": "upper",
   "x": 751,
   "y": 421,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Столб"
+   ]
+  }
  },
  {
   "id": "b-ramp",
@@ -380,7 +431,12 @@
   "level": "upper",
   "x": 807,
   "y": 627,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Двойные двери"
+   ]
+  }
  },
  {
   "id": "ruins",
@@ -392,7 +448,12 @@
   "level": "upper",
   "x": 800,
   "y": 708,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Руины"
+   ]
+  }
  },
  {
   "id": "tunnel",
@@ -402,7 +463,12 @@
   "level": "upper",
   "x": 618,
   "y": 797,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Туннель"
+   ]
+  }
  },
  {
   "id": "water",
@@ -412,7 +478,12 @@
   "level": "upper",
   "x": 713,
   "y": 804,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Вода"
+   ]
+  }
  },
  {
   "id": "t-spawn",

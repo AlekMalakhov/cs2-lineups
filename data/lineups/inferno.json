@@ -70,7 +70,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "inferno-smoke-arch-from-alt-mid",
@@ -139,7 +141,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "inferno-smoke-arch-from-bottom-mid",
@@ -217,7 +221,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "inferno-smoke-arches-from-mid",
@@ -286,7 +292,9 @@
   "currency": {
    "status": "recheck",
    "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "inferno-smoke-boiler-from-alt-mid",
@@ -355,7 +363,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "inferno-smoke-library-from-alt-mid",
@@ -424,7 +434,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "inferno-smoke-library-from-bottom-mid",
@@ -502,7 +514,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "inferno-smoke-moto-from-alt-mid",
@@ -571,7 +585,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "The patch notes after publication do not list this area. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "inferno-smoke-moto-from-boiler",
@@ -640,7 +656,9 @@
   "currency": {
    "status": "current",
    "note": "Published after the last large change found for this area."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "inferno-smoke-pit-from-alt-mid",
@@ -709,7 +727,9 @@
   "currency": {
    "status": "recheck",
    "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "inferno-smoke-banana-from-t-spawn-pro",
@@ -782,7 +802,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "inferno-smoke-bottom-banana-from-t-spawn-pro",
@@ -855,7 +877,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "inferno-smoke-ct-boost-from-logs",
@@ -933,7 +957,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": true
  },
  {
   "id": "inferno-smoke-coffins-from-banana-b",
@@ -1002,7 +1028,9 @@
   "currency": {
    "status": "current",
    "note": "Published after the last large change found for this area."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "inferno-smoke-coffins-from-car-pro",
@@ -1075,7 +1103,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "inferno-smoke-coffins-from-half-wall-a",
@@ -1153,7 +1183,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14176 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "inferno-smoke-top-mid-from-t-spawn",
@@ -1222,7 +1254,9 @@
   "currency": {
    "status": "recheck",
    "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "inferno-smoke-b-entrance-from-ct",
@@ -1291,7 +1325,9 @@
   "currency": {
    "status": "recheck",
    "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "inferno-smoke-b-entrance-from-ct-pro",
@@ -1364,7 +1400,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "inferno-smoke-bottom-banana-from-ct-spawn-pro",
@@ -1437,7 +1475,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "inferno-smoke-half-wall-from-ct-spawn-pro",
@@ -1510,7 +1550,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "inferno-smoke-bottom-mid-from-ct-spawn-2",
@@ -1593,7 +1635,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": true
  },
  {
   "id": "inferno-smoke-bottom-mid-from-ct-spawn-4",
@@ -1676,7 +1720,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14194 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "inferno-smoke-bottom-mid-from-ct-spawn-5",
@@ -1745,7 +1791,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "inferno-smoke-bottom-mid-from-ct-spawn-6",
@@ -1820,7 +1868,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "inferno-smoke-top-mid-from-ct-spawn",
@@ -1889,7 +1939,9 @@
   "currency": {
    "status": "recheck",
    "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "inferno-molotov-pit-from-short",
@@ -1958,7 +2010,9 @@
   "currency": {
    "status": "recheck",
    "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "inferno-molotov-quad-from-top-mid",
@@ -2027,7 +2081,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "The patch notes after publication do not list this area. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "inferno-molotov-b-entrance-from-logs-pro",
@@ -2100,7 +2156,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "inferno-molotov-car-from-t-ramp-pro",
@@ -2173,7 +2231,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "inferno-molotov-dark-from-sandbags",
@@ -2242,7 +2302,9 @@
   "currency": {
    "status": "recheck",
    "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "inferno-molotov-new-box-from-car",
@@ -2320,7 +2382,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "inferno-molotov-oranges-from-car",
@@ -2389,7 +2453,9 @@
   "currency": {
    "status": "recheck",
    "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "inferno-molotov-light-room-from-boiler-pro",
@@ -2462,7 +2528,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": true
  },
  {
   "id": "inferno-molotov-mini-pit-from-short",
@@ -2531,7 +2599,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "inferno-molotov-banana-from-top-banana",
@@ -2600,7 +2670,9 @@
   "currency": {
    "status": "recheck",
    "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "inferno-molotov-car-from-ct-pro",
@@ -2673,7 +2745,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "inferno-molotov-half-wall-from-coffins-pro",
@@ -2746,7 +2820,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "inferno-molotov-logs-from-b-entrance-pro",
@@ -2819,7 +2895,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "inferno-flash-balcony-from-apts",
@@ -2888,7 +2966,9 @@
   "currency": {
    "status": "recheck",
    "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "inferno-flash-light-room-from-alt-mid-pro",
@@ -2961,7 +3041,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "inferno-flash-mini-pit-from-boiler-pro",
@@ -3034,7 +3116,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "inferno-flash-banana-from-t-spawn",
@@ -3103,7 +3187,9 @@
   "currency": {
    "status": "recheck",
    "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "inferno-flash-bottom-banana-from-t-ramp-pro",
@@ -3176,7 +3262,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "inferno-flash-ct-from-half-wall-pro",
@@ -3249,7 +3337,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "inferno-flash-half-wall-from-t-ramp-pro",
@@ -3322,7 +3412,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "inferno-flash-top-mid-from-underpass",
@@ -3391,7 +3483,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "The patch notes after publication do not list this area. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "inferno-flash-short-from-pit",
@@ -3469,7 +3563,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "inferno-flash-car-from-coffins-pro",
@@ -3542,7 +3638,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "inferno-flash-half-wall-from-ct-pro",
@@ -3615,7 +3713,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "inferno-flash-top-banana-from-ct",
@@ -3684,7 +3784,9 @@
   "currency": {
    "status": "recheck",
    "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "inferno-he-ct-from-half-wall-pro",
@@ -3757,7 +3859,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "inferno-he-car-from-t-ramp-pro",
@@ -3830,7 +3934,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "inferno-he-first-orange-from-car",
@@ -3899,7 +4005,9 @@
   "currency": {
    "status": "recheck",
    "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "inferno-he-apps-stairs-from-boiler-pro",
@@ -3972,7 +4080,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "inferno-he-car-from-dark",
@@ -4041,7 +4151,9 @@
   "currency": {
    "status": "recheck",
    "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "inferno-he-half-wall-from-ct-pro",
@@ -4114,7 +4226,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "inferno-he-logs-from-b-entrance-pro",
@@ -4187,6 +4301,8 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  }
 ]

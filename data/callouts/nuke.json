@@ -7,7 +7,12 @@
   "level": "upper",
   "x": 582,
   "y": 289,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Хэдшот"
+   ]
+  }
  },
  {
   "id": "ramp",
@@ -19,7 +24,12 @@
   "level": "upper",
   "x": 582,
   "y": 348,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Рампа"
+   ]
+  }
  },
  {
   "id": "big-box",
@@ -29,20 +39,12 @@
   "level": "upper",
   "x": 563,
   "y": 379,
-  "major": false
- },
- {
-  "id": "heaven-hell",
-  "name": "Heaven / Hell",
-  "aliases": [
-   "Heaven",
-   "Hell"
-  ],
-  "area": "A",
-  "level": "upper",
-  "x": 663,
-  "y": 467,
-  "major": true
+  "major": false,
+  "regional": {
+   "ru": [
+    "Икс"
+   ]
+  }
  },
  {
   "id": "rafters",
@@ -62,7 +64,12 @@
   "level": "upper",
   "x": 472,
   "y": 490,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Радио"
+   ]
+  }
  },
  {
   "id": "trophy",
@@ -72,7 +79,12 @@
   "level": "upper",
   "x": 509,
   "y": 478,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Кубки"
+   ]
+  }
  },
  {
   "id": "mustang",
@@ -94,7 +106,12 @@
   "level": "upper",
   "x": 663,
   "y": 511,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Шкафчики"
+   ]
+  }
  },
  {
   "id": "lobby",
@@ -106,7 +123,12 @@
   "level": "upper",
   "x": 484,
   "y": 534,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Лобби"
+   ]
+  }
  },
  {
   "id": "t-roof",
@@ -118,7 +140,12 @@
   "level": "upper",
   "x": 499,
   "y": 558,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Крыша"
+   ]
+  }
  },
  {
   "id": "hut",
@@ -128,7 +155,12 @@
   "level": "upper",
   "x": 550,
   "y": 560,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Будка"
+   ]
+  }
  },
  {
   "id": "squeaky",
@@ -138,7 +170,12 @@
   "level": "upper",
   "x": 528,
   "y": 595,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Скрип"
+   ]
+  }
  },
  {
   "id": "silo",
@@ -148,7 +185,12 @@
   "level": "upper",
   "x": 503,
   "y": 648,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Скала"
+   ]
+  }
  },
  {
   "id": "main",
@@ -161,7 +203,12 @@
   "level": "upper",
   "x": 588,
   "y": 648,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Мейн"
+   ]
+  }
  },
  {
   "id": "t-outside",
@@ -185,7 +232,12 @@
   "level": "upper",
   "x": 606,
   "y": 686,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Улица"
+   ]
+  }
  },
  {
   "id": "t-red",
@@ -197,7 +249,12 @@
   "level": "upper",
   "x": 582,
   "y": 728,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Красный"
+   ]
+  }
  },
  {
   "id": "ct-red",
@@ -217,7 +274,12 @@
   "level": "upper",
   "x": 743,
   "y": 681,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Ангар"
+   ]
+  }
  },
  {
   "id": "secret",
@@ -227,7 +289,12 @@
   "level": "upper",
   "x": 687,
   "y": 755,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Сикрет"
+   ]
+  }
  },
  {
   "id": "headshot-lower",
@@ -270,20 +337,30 @@
   "level": "lower",
   "x": 613,
   "y": 465,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Темка",
+    "Украина"
+   ]
+  }
  },
  {
-  "id": "control-lower",
-  "name": "Control",
+  "id": "window-lower",
+  "name": "Window",
   "aliases": [
-   "Control room",
-   "Command"
+   "Aquarium"
   ],
-  "area": "Ramp",
+  "area": "B",
   "level": "lower",
   "x": 671,
   "y": 488,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Аквариум"
+   ]
+  }
  },
  {
   "id": "double-doors-lower",
@@ -295,7 +372,12 @@
   "level": "lower",
   "x": 631,
   "y": 553,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Двойные"
+   ]
+  }
  },
  {
   "id": "single-door-lower",
@@ -307,7 +389,12 @@
   "level": "lower",
   "x": 526,
   "y": 598,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Сингл"
+   ]
+  }
  },
  {
   "id": "decon-lower",
@@ -329,7 +416,12 @@
   "level": "lower",
   "x": 584,
   "y": 618,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Венты"
+   ]
+  }
  },
  {
   "id": "back-vents-lower",
@@ -339,7 +431,12 @@
   "level": "lower",
   "x": 584,
   "y": 642,
-  "major": false
+  "major": false,
+  "regional": {
+   "ru": [
+    "Задние венты"
+   ]
+  }
  },
  {
   "id": "tunnels-lower",
@@ -361,7 +458,12 @@
   "level": "lower",
   "x": 698,
   "y": 753,
-  "major": true
+  "major": true,
+  "regional": {
+   "ru": [
+    "Сикрет"
+   ]
+  }
  },
  {
   "id": "t-spawn",
@@ -381,6 +483,54 @@
   "level": "upper",
   "x": 838,
   "y": 474,
+  "major": true
+ },
+ {
+  "id": "heaven",
+  "name": "Heaven",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 648,
+  "y": 463,
+  "major": true,
+  "height": "Raised level over A site",
+  "pair": "hell",
+  "regional": {
+   "ru": [
+    "Девятка"
+   ]
+  }
+ },
+ {
+  "id": "hell",
+  "name": "Hell",
+  "aliases": [
+   "Under Heaven"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 674,
+  "y": 477,
+  "major": true,
+  "height": "Ground level, under Heaven",
+  "pair": "heaven",
+  "regional": {
+   "ru": [
+    "Под девяткой"
+   ]
+  }
+ },
+ {
+  "id": "control",
+  "name": "Control",
+  "aliases": [
+   "Control room"
+  ],
+  "area": "Ramp",
+  "level": "upper",
+  "x": 520,
+  "y": 417,
   "major": true
  }
 ]

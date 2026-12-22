@@ -66,7 +66,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "nuke-smoke-heaven-from-silo",
@@ -135,7 +137,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": true
  },
  {
   "id": "nuke-smoke-main-from-lobby-pro",
@@ -208,7 +212,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "nuke-smoke-vent-from-t-spawn-a",
@@ -286,7 +292,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "nuke-smoke-ct-red-from-under-silo",
@@ -355,7 +363,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "nuke-smoke-front-garage-from-t-spawn",
@@ -433,7 +443,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "nuke-smoke-garage-from-t-outside-pro",
@@ -506,7 +518,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": true
  },
  {
   "id": "nuke-smoke-outside-from-t-outside-pro",
@@ -579,7 +593,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "nuke-smoke-outside-main-from-t-spawn-b",
@@ -657,7 +673,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "nuke-smoke-secret-close-from-t-spawn",
@@ -726,7 +744,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "nuke-smoke-secret-far-from-t-spawn",
@@ -804,7 +824,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "nuke-smoke-ramp-from-trophy-a",
@@ -873,7 +895,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "nuke-smoke-ramp-from-trophy-b",
@@ -942,7 +966,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "nuke-smoke-squeaky-from-a-site-pro",
@@ -1015,7 +1041,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "nuke-smoke-squeaky-hut-from-heaven-pro",
@@ -1088,7 +1116,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "nuke-smoke-double-doors-from-b-ramp",
@@ -1166,7 +1196,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "nuke-smoke-top-silo-from-ct-spawn",
@@ -1235,7 +1267,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "nuke-smoke-trophy-from-ramp",
@@ -1304,7 +1338,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "nuke-smoke-trophy-from-ramp-pro",
@@ -1377,7 +1413,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "nuke-molotov-a-site-from-t-outside-pro",
@@ -1450,7 +1488,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "nuke-molotov-a-site-from-t-roof",
@@ -1519,7 +1559,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "nuke-molotov-hut-roof-from-silo",
@@ -1597,7 +1639,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": true
  },
  {
   "id": "nuke-molotov-secret-from-t-red-pro",
@@ -1670,7 +1714,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "nuke-molotov-secret-entry-from-mini",
@@ -1739,7 +1785,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "nuke-molotov-hut-from-heaven",
@@ -1808,7 +1856,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "nuke-molotov-squeaky-from-heaven",
@@ -1877,7 +1927,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "nuke-molotov-squeaky-hut-from-heaven-pro",
@@ -1950,7 +2002,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "nuke-molotov-dark-from-b-ramp",
@@ -2019,7 +2073,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "nuke-flash-a-site-from-t-roof-a",
@@ -2097,7 +2153,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "nuke-flash-a-site-from-t-roof-pro",
@@ -2170,7 +2228,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "nuke-flash-hut-from-lobby-a",
@@ -2239,7 +2299,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "nuke-flash-outside-from-t-outside-pro",
@@ -2312,7 +2374,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "nuke-flash-ramp-from-trophy",
@@ -2381,7 +2445,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "nuke-flash-ramp-from-trophy-pro",
@@ -2454,7 +2520,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "nuke-flash-a-site-from-ct-spawn",
@@ -2532,7 +2600,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "nuke-flash-a-site-from-heaven",
@@ -2601,7 +2671,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "nuke-flash-main-from-a-site-pro",
@@ -2674,7 +2746,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "nuke-he-main-from-lobby-pro",
@@ -2747,7 +2821,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "nuke-he-squeaky-from-lobby-pro",
@@ -2820,7 +2896,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "nuke-he-a-site-from-rafters-pro",
@@ -2893,7 +2971,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "nuke-he-outside-from-ct-red-pro",
@@ -2966,7 +3046,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "nuke-he-trophy-from-ramp-a",
@@ -3035,6 +3117,8 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  }
 ]

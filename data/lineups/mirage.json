@@ -66,7 +66,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "mirage-smoke-stairs-from-a-ramp-b",
@@ -135,7 +137,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "mirage-smoke-ticket-booth-from-a-ramp-b",
@@ -204,7 +208,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "mirage-smoke-ticket-booth-from-tetris",
@@ -273,7 +279,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "mirage-smoke-b-short-from-back-alley",
@@ -351,7 +359,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "mirage-smoke-market-door-from-back-alley",
@@ -420,7 +430,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "mirage-smoke-market-door-from-back-alley-b",
@@ -489,7 +501,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "mirage-smoke-market-window-from-back-alley",
@@ -558,7 +572,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "mirage-smoke-right-arch-from-back-alley",
@@ -627,7 +643,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "mirage-smoke-bottom-connector-from-apts-ramp",
@@ -705,7 +723,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "mirage-smoke-catwalk-from-top-mid",
@@ -774,7 +794,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "mirage-smoke-connector-from-t-spawn",
@@ -852,7 +874,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "mirage-smoke-connector-from-t-spawn-b",
@@ -930,7 +954,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "mirage-smoke-mid-window-from-t-spawn-a",
@@ -999,7 +1025,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "mirage-smoke-top-mid-from-t-spawn",
@@ -1068,7 +1096,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "mirage-smoke-window-from-t-spawn-1",
@@ -1143,7 +1173,9 @@
   "currency": {
    "status": "current",
    "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "mirage-smoke-window-from-t-spawn-2",
@@ -1231,7 +1263,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": true
  },
  {
   "id": "mirage-smoke-window-from-t-spawn-3",
@@ -1314,7 +1348,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "mirage-smoke-window-from-t-spawn-4",
@@ -1402,7 +1438,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "mirage-smoke-window-from-t-spawn-5",
@@ -1485,7 +1523,9 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "mirage-smoke-a-ramp-from-ct-spawn",
@@ -1554,7 +1594,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "mirage-smoke-a-ramp-from-ticket-booth-pro",
@@ -1627,7 +1669,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "mirage-smoke-palace-from-ct-spawn",
@@ -1696,7 +1740,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "mirage-smoke-b-apts-from-trash",
@@ -1765,7 +1811,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "mirage-smoke-b-apartments-from-van-pro",
@@ -1838,7 +1886,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "mirage-smoke-mid-from-connector-pro",
@@ -1911,7 +1961,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": true
  },
  {
   "id": "mirage-molotov-dark-from-tetris",
@@ -1980,7 +2032,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "mirage-molotov-stairs-from-t-roof-pro",
@@ -2053,7 +2107,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "mirage-molotov-van-from-b-apts",
@@ -2122,7 +2178,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "mirage-molotov-connector-from-top-mid-pro",
@@ -2195,7 +2253,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "mirage-molotov-window-from-top-mid-boxes",
@@ -2264,7 +2324,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "mirage-molotov-a-ramp-from-ticket-booth-pro",
@@ -2337,7 +2399,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "mirage-molotov-b-apartments-from-b-default-pro",
@@ -2410,7 +2474,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": true
  },
  {
   "id": "mirage-molotov-b-apts-from-b-site",
@@ -2479,7 +2545,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "mirage-molotov-top-mid-boxes-from-window-blind",
@@ -2548,7 +2616,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "mirage-flash-tetris-from-t-roof-pro",
@@ -2621,7 +2691,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "mirage-flash-b-site-from-b-apartments-pro",
@@ -2694,7 +2766,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "mirage-flash-b-site-from-back-alley",
@@ -2763,7 +2837,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "mirage-flash-connector-from-top-mid-pro",
@@ -2836,7 +2912,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": true
  },
  {
   "id": "mirage-flash-mid-from-outside-t-apts",
@@ -2905,7 +2983,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "mirage-flash-top-mid-from-side-alley-pro",
@@ -2978,7 +3058,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "mirage-flash-b-apartments-from-van-pro",
@@ -3051,7 +3133,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "mirage-flash-mid-from-ticket-booth-pro",
@@ -3124,7 +3208,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "mirage-flash-mid-window-from-jungle",
@@ -3193,7 +3279,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "easy",
+  "essential": false
  },
  {
   "id": "mirage-flash-top-mid-from-triple",
@@ -3262,7 +3350,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "mirage-he-connector-from-top-mid-pro",
@@ -3335,7 +3425,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "mirage-he-a-ramp-from-jungle",
@@ -3404,7 +3496,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "mirage-he-a-ramp-from-jungle-pro",
@@ -3477,7 +3571,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "hard",
+  "essential": false
  },
  {
   "id": "mirage-he-b-apartments-from-van-pro",
@@ -3550,7 +3646,9 @@
   "currency": {
    "status": "current",
    "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "mirage-he-top-mid-boxes-from-window",
@@ -3619,7 +3717,9 @@
   "currency": {
    "status": "no-change-found",
    "note": "No patch note was found that changes this area after the video was published. Nobody retested it for this site."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  },
  {
   "id": "mirage-he-underpass-from-catwalk",
@@ -3697,6 +3797,8 @@
   "currency": {
    "status": "current",
    "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
-  }
+  },
+  "difficulty": "medium",
+  "essential": false
  }
 ]
