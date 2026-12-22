@@ -29,8 +29,8 @@
      "target": "Market Window",
      "from": "B Apartments",
      "url": "https://nades.ai/mirage/smoke/market-window-from-b-apartments-jump-throw",
-     "lineup": null,
-     "sameStart": null
+     "lineup": "mirage-smoke-market-window-from-back-alley",
+     "sameStart": false
     },
     {
      "player": "FalleN",
@@ -75,8 +75,8 @@
      "target": "Window",
      "from": "T Spawn",
      "url": "https://nades.ai/mirage/smoke/window-insta-from-t-spawn-10",
-     "lineup": null,
-     "sameStart": null
+     "lineup": "mirage-smoke-window-from-t-spawn-1",
+     "sameStart": true
     },
     {
      "player": "FalleN",
@@ -409,8 +409,8 @@
      "target": "Window",
      "from": "Top Mid",
      "url": "https://nades.ai/mirage/smoke/window-from-top-mid-standing-throw",
-     "lineup": null,
-     "sameStart": null
+     "lineup": "mirage-smoke-window-from-t-spawn-1",
+     "sameStart": false
     },
     {
      "player": "torzsi",
@@ -445,8 +445,8 @@
      "target": "Light Room",
      "from": "Alt Mid",
      "url": "https://nades.ai/inferno/molotov/light-room-from-alt-mid",
-     "lineup": null,
-     "sameStart": null
+     "lineup": "inferno-molotov-light-room-from-boiler-pro",
+     "sameStart": false
     },
     {
      "player": "xertioN",
@@ -517,8 +517,8 @@
      "target": "Outside Close Main",
      "from": "T Outside",
      "url": "https://nades.ai/nuke/smoke/outside-close-main-from-t-outside-jump-throw",
-     "lineup": null,
-     "sameStart": null
+     "lineup": "nuke-smoke-outside-main-from-t-spawn-b",
+     "sameStart": false
     },
     {
      "player": "xertioN",
@@ -661,8 +661,8 @@
      "target": "Window",
      "from": "Top Mid",
      "url": "https://nades.ai/mirage/smoke/window-from-top-mid",
-     "lineup": null,
-     "sameStart": null
+     "lineup": "mirage-smoke-window-from-t-spawn-1",
+     "sameStart": false
     },
     {
      "player": "magixx",
@@ -1287,8 +1287,8 @@
      "target": "Window",
      "from": "T Spawn",
      "url": "https://nades.ai/mirage/smoke/window-insta-from-t-spawn-10",
-     "lineup": null,
-     "sameStart": null
+     "lineup": "mirage-smoke-window-from-t-spawn-1",
+     "sameStart": true
     },
     {
      "player": "b1t",
@@ -1323,8 +1323,8 @@
      "target": "Light Room",
      "from": "Bridge",
      "url": "https://nades.ai/inferno/molotov/light-room-from-bridge-run-jump-throw",
-     "lineup": null,
-     "sameStart": null
+     "lineup": "inferno-molotov-light-room-from-boiler-pro",
+     "sameStart": false
     },
     {
      "player": "makazze",
@@ -1467,8 +1467,8 @@
      "target": "Outside Close Main",
      "from": "T Outside",
      "url": "https://nades.ai/nuke/smoke/outside-close-main-from-t-outside-jump-throw",
-     "lineup": null,
-     "sameStart": null
+     "lineup": "nuke-smoke-outside-main-from-t-spawn-b",
+     "sameStart": false
     },
     {
      "player": "Aleksib",
