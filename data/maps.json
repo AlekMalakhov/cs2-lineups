@@ -1,0 +1,182 @@
+{
+ "updated": "2026-12-22",
+ "season": "Premier Season 5",
+ "poolSource": [
+  "https://op.gg/cs2/news/701021228894259245",
+  "https://bo3.gg/news/cs2-major-update-cache-replaces-overpass-in-active-duty",
+  "https://dotesports.com/counter-strike/news/furia-win-pgl-cs2-major-singapore-2026",
+  "https://en.wikipedia.org/wiki/Counter-Strike_2"
+ ],
+ "maps": [
+  {
+   "id": "mirage",
+   "name": "Mirage",
+   "accent": "#d9a441",
+   "radar": {
+    "upper": "assets/radars/mirage.webp"
+   },
+   "bounds": [
+    64,
+    85,
+    1003,
+    942
+   ],
+   "world": {
+    "posX": -3230,
+    "posY": 1713,
+    "scale": 5
+   },
+   "areas": [
+    "A",
+    "Mid",
+    "B"
+   ]
+  },
+  {
+   "id": "inferno",
+   "name": "Inferno",
+   "accent": "#d0694a",
+   "radar": {
+    "upper": "assets/radars/inferno.webp"
+   },
+   "bounds": [
+    56,
+    52,
+    987,
+    963
+   ],
+   "world": {
+    "posX": -2087,
+    "posY": 3870,
+    "scale": 4.9
+   },
+   "areas": [
+    "A",
+    "Mid",
+    "B"
+   ]
+  },
+  {
+   "id": "dust2",
+   "name": "Dust II",
+   "accent": "#c9b06b",
+   "radar": {
+    "upper": "assets/radars/dust2.webp"
+   },
+   "bounds": [
+    40,
+    1,
+    988,
+    1019
+   ],
+   "world": {
+    "posX": -2476,
+    "posY": 3239,
+    "scale": 4.4
+   },
+   "areas": [
+    "A",
+    "Mid",
+    "B"
+   ]
+  },
+  {
+   "id": "nuke",
+   "name": "Nuke",
+   "accent": "#5fa8d3",
+   "radar": {
+    "upper": "assets/radars/nuke.webp",
+    "lower": "assets/radars/nuke-lower.webp"
+   },
+   "bounds": [
+    36,
+    254,
+    1022,
+    796
+   ],
+   "world": {
+    "posX": -3453,
+    "posY": 2887,
+    "scale": 7
+   },
+   "areas": [
+    "A",
+    "B",
+    "Ramp",
+    "Outside"
+   ]
+  },
+  {
+   "id": "ancient",
+   "name": "Ancient",
+   "accent": "#8fae4f",
+   "radar": {
+    "upper": "assets/radars/ancient.webp"
+   },
+   "bounds": [
+    113,
+    63,
+    887,
+    951
+   ],
+   "world": {
+    "posX": -2953,
+    "posY": 2164,
+    "scale": 5
+   },
+   "areas": [
+    "A",
+    "Mid",
+    "B"
+   ]
+  },
+  {
+   "id": "anubis",
+   "name": "Anubis",
+   "accent": "#cfa56a",
+   "radar": {
+    "upper": "assets/radars/anubis.webp"
+   },
+   "bounds": [
+    140,
+    14,
+    899,
+    999
+   ],
+   "world": {
+    "posX": -2796,
+    "posY": 3328,
+    "scale": 5.22
+   },
+   "areas": [
+    "A",
+    "Mid",
+    "B"
+   ]
+  },
+  {
+   "id": "cache",
+   "name": "Cache",
+   "accent": "#79b8a4",
+   "radar": {
+    "upper": "assets/radars/cache.webp"
+   },
+   "bounds": [
+    17,
+    162,
+    980,
+    890
+   ],
+   "world": {
+    "posX": -2000,
+    "posY": 3250,
+    "scale": 5.5
+   },
+   "areas": [
+    "A",
+    "Mid",
+    "B"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3702 @@
+[
+ {
+  "id": "mirage-smoke-jungle-from-a-ramp",
+  "map": "mirage",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "Jungle",
+  "from": "A Ramp",
+  "to": {
+   "x": 510.5,
+   "y": 659.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 827.6,
+   "y": 549.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at right of door frame",
+  "aimText": "Aim at right of rope holder",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.2,
+   "throw": 7.0,
+   "result": 15.8
+  },
+  "airTime": 8.1,
+  "setpos": "setpos 907.886047 -1036.031250 -194.619080;setang -56.234268 -161.656998 0.000000",
+  "purpose": "Cuts the Jungle angle during an A execute. Pair it with the Stairs and CT smokes.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-smoke-IDOx7cwRPw/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-smoke-IDOx7cwRPw/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-smoke-IDOx7cwRPw/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-smoke-IDOx7cwRPw/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-smoke-IDOx7cwRPw/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/smokes/jungle-from-a-ramp",
+   "published": "2023-10-11",
+   "updated": "2024-01-20",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "mirage-smoke-stairs-from-a-ramp-b",
+  "map": "mirage",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "Stairs",
+  "from": "A Ramp",
+  "to": {
+   "x": 550.7,
+   "y": 657.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 827.7,
+   "y": 549.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at right of door frame",
+  "aimText": "Aim at tip of building",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.6,
+   "throw": 6.8,
+   "result": 17.6
+  },
+  "airTime": 10.1,
+  "setpos": "setpos 908.409485 -1036.031372 -194.624115;setang -65.011642 -159.897186 0.000000",
+  "purpose": "Cuts Stairs so players leaving Ramp and Palace are not shot from the side. Pair it with Jungle and CT.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-smoke-vYlJ81oc4t/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-smoke-vYlJ81oc4t/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-smoke-vYlJ81oc4t/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-smoke-vYlJ81oc4t/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-smoke-vYlJ81oc4t/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/smokes/stairs-from-a-ramp-b",
+   "published": "2023-10-11",
+   "updated": "2024-05-29",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "mirage-smoke-ticket-booth-from-a-ramp-b",
+  "map": "mirage",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "Ticket Booth",
+  "from": "A Ramp",
+  "to": {
+   "x": 460.2,
+   "y": 817.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 827.5,
+   "y": 549.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at right of door frame",
+  "aimText": "Aim at corner of dark brick",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.0,
+   "throw": 9.0,
+   "result": 15.4
+  },
+  "airTime": 5.6,
+  "setpos": "setpos 907.587769 -1036.031250 -194.619812;setang -12.091719 -142.700867 0.000000",
+  "purpose": "Blocks rotations and shots from CT and Ticket during an A execute and after the plant.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-smoke-B3WhHra1ny/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-smoke-B3WhHra1ny/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-smoke-B3WhHra1ny/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-smoke-B3WhHra1ny/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-smoke-B3WhHra1ny/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/smokes/ticket-booth-from-a-ramp-b",
+   "published": "2023-10-11",
+   "updated": "2024-01-20",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "mirage-smoke-ticket-booth-from-tetris",
+  "map": "mirage",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "Ticket Booth",
+  "from": "Tetris",
+  "to": {
+   "x": 460.2,
+   "y": 817.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 639.6,
+   "y": 626.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at bottom left of window",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.0,
+   "throw": 7.2,
+   "result": 12.9
+  },
+  "airTime": 5.3,
+  "setpos": "setpos -31.915405 -1418.031250 -104.374969;setang -32.572208 -116.919746 0.000000",
+  "purpose": "Late Ticket Booth smoke from inside the site area. Useful if the first CT smoke missed or faded.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-smoke-EHvVQ0Ebqm/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-smoke-EHvVQ0Ebqm/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-smoke-EHvVQ0Ebqm/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-smoke-EHvVQ0Ebqm/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-smoke-EHvVQ0Ebqm/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/smokes/ticket-booth-from-tetris",
+   "published": "2023-08-31",
+   "updated": "2024-01-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
+  }
+ },
+ {
+  "id": "mirage-smoke-b-short-from-back-alley",
+  "map": "mirage",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "B Short",
+  "from": "Back Alley",
+  "to": {
+   "x": 406.4,
+   "y": 305.8,
+   "level": "upper"
+  },
+  "start": {
+   "x": 614.0,
+   "y": 165.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at tip of building",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.6,
+   "aim": 4.4,
+   "throw": 7.3,
+   "result": 14.7
+  },
+  "airTime": 6.9,
+  "setpos": "setpos -160.031250 887.970276 -71.648178;setang -45.790627 -134.498291 0.000000",
+  "purpose": "Cuts B Short so the team leaving Apartments only has to fight the site.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-smoke-GUXzZRmfWN/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-smoke-GUXzZRmfWN/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-smoke-GUXzZRmfWN/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-smoke-GUXzZRmfWN/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-smoke-GUXzZRmfWN/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/smokes/b-short-from-back-alley",
+   "published": "2023-09-02",
+   "updated": "2024-06-16",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 10,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_mirage&lineup=b49b067a-2524-4636-a632-60f7141c1f66",
+    "text": "10 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "The same start and aim appear in recent pro match demos. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "mirage-smoke-market-door-from-back-alley",
+  "map": "mirage",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "Market Door",
+  "from": "Back Alley",
+  "to": {
+   "x": 179.3,
+   "y": 407.4,
+   "level": "upper"
+  },
+  "start": {
+   "x": 613.8,
+   "y": 252.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand next to garbage",
+  "aimText": "Align to top and edge of window",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 1.1,
+   "aim": 5.2,
+   "throw": 8.8,
+   "result": 15.4
+  },
+  "airTime": 6,
+  "setpos": "setpos -161.031006 450.875763 -10.753876;setang -11.539766 -161.965912 0.000000",
+  "purpose": "Closes Market Door, the usual rotation path into B, during an execute or after the plant.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-smoke-UJiXtqvbkb/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-smoke-UJiXtqvbkb/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-smoke-UJiXtqvbkb/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-smoke-UJiXtqvbkb/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-smoke-UJiXtqvbkb/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/smokes/market-door-from-back-alley",
+   "published": "2023-08-31",
+   "updated": "2024-01-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "mirage-smoke-market-door-from-back-alley-b",
+  "map": "mirage",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "Market Door",
+  "from": "Back Alley",
+  "to": {
+   "x": 179.3,
+   "y": 407.4,
+   "level": "upper"
+  },
+  "start": {
+   "x": 614.0,
+   "y": 165.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at tip of wood",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.1,
+   "throw": 6.9,
+   "result": 15.7
+  },
+  "airTime": 8,
+  "setpos": "setpos -160.031250 887.968750 -71.648178;setang -42.076122 -152.020493 0.000000",
+  "purpose": "Closes Market Door for a B execute, from the opposite corner of Back Alley.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-smoke-yn5F5QAbd6/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-smoke-yn5F5QAbd6/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-smoke-yn5F5QAbd6/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-smoke-yn5F5QAbd6/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-smoke-yn5F5QAbd6/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/smokes/market-door-from-back-alley-b",
+   "published": "2023-10-31",
+   "updated": "2024-01-23",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
+  }
+ },
+ {
+  "id": "mirage-smoke-market-window-from-back-alley",
+  "map": "mirage",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "Market Window",
+  "from": "Back Alley",
+  "to": {
+   "x": 262.1,
+   "y": 406.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 614.0,
+   "y": 165.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at corner of bottom border",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.8,
+   "aim": 4.4,
+   "throw": 7.3,
+   "result": 16.2
+  },
+  "airTime": 8.3,
+  "setpos": "setpos -160.031250 887.968750 -71.647980;setang -50.280293 -146.488480 0.000000",
+  "purpose": "Blocks Market Window so players leaving B Apartments are not shot from Kitchen.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-smoke-I60PpERA4N/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-smoke-I60PpERA4N/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-smoke-I60PpERA4N/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-smoke-I60PpERA4N/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-smoke-I60PpERA4N/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/smokes/market-window-from-back-alley",
+   "published": "2025-01-28",
+   "updated": "2025-01-28",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
+  }
+ },
+ {
+  "id": "mirage-smoke-right-arch-from-back-alley",
+  "map": "mirage",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "Right Arch",
+  "from": "Back Alley",
+  "to": {
+   "x": 348.4,
+   "y": 250.8,
+   "level": "upper"
+  },
+  "start": {
+   "x": 524.7,
+   "y": 219.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at right side of window",
+  "aimText": "Aim between edge and stick",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 1.1,
+   "aim": 4.6,
+   "throw": 7.5,
+   "result": 14.7
+  },
+  "airTime": 6.5,
+  "setpos": "setpos -606.322998 615.968750 -15.999626;setang -72.600983 -171.365707 0.000000",
+  "purpose": "Hides the exit from B Apartments from CTs holding the arch side.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-smoke-MR4TqzEwYg/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-smoke-MR4TqzEwYg/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-smoke-MR4TqzEwYg/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-smoke-MR4TqzEwYg/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-smoke-MR4TqzEwYg/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/smokes/right-arch-from-back-alley",
+   "published": "2023-08-31",
+   "updated": "2024-01-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "mirage-smoke-bottom-connector-from-apts-ramp",
+  "map": "mirage",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "Bottom Connector",
+  "from": "Apartments Ramp",
+  "to": {
+   "x": 511.4,
+   "y": 519.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 873.2,
+   "y": 213.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at empty spot between carpet decorations",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.0,
+   "throw": 9.4,
+   "result": 16.1
+  },
+  "airTime": 6,
+  "setpos": "setpos 1135.966431 647.976379 -197.375793;setang -31.140182 -140.850235 0.000000",
+  "purpose": "Isolates Connector from mid so T can take Catwalk or Window without being seen from below.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-smoke-gb1XEv9QbE/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-smoke-gb1XEv9QbE/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-smoke-gb1XEv9QbE/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-smoke-gb1XEv9QbE/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-smoke-gb1XEv9QbE/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/smokes/bottom-connector-from-apts-ramp",
+   "published": "2023-08-31",
+   "updated": "2025-05-01",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 4,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_mirage&lineup=b1bd9371-78f4-4f80-9770-b465496ef8b8",
+    "text": "4 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "The same start and aim appear in recent pro match demos. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "mirage-smoke-catwalk-from-top-mid",
+  "map": "mirage",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "Catwalk",
+  "from": "Top Mid",
+  "to": {
+   "x": 481.5,
+   "y": 385.1,
+   "level": "upper"
+  },
+  "start": {
+   "x": 718.0,
+   "y": 481.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at bottom tip of antenna",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.2,
+   "aim": 2.8,
+   "throw": 6.3,
+   "result": 10.8
+  },
+  "airTime": 3.8,
+  "setpos": "setpos 360.075989 -691.968750 -100.115082;setang -23.794825 160.846069 0.000000",
+  "purpose": "Covers the move onto Catwalk from CTs watching from Short.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-smoke-h4RLQbKgkO/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-smoke-h4RLQbKgkO/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-smoke-h4RLQbKgkO/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-smoke-h4RLQbKgkO/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-smoke-h4RLQbKgkO/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/smokes/catwalk-from-top-mid",
+   "published": "2023-08-31",
+   "updated": "2024-01-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
+  }
+ },
+ {
+  "id": "mirage-smoke-connector-from-t-spawn",
+  "map": "mirage",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "Connector",
+  "from": "T Spawn",
+  "to": {
+   "x": 511.4,
+   "y": 519.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 922.8,
+   "y": 328.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Align to middle of door and bottom of border",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.9,
+   "throw": 9.4,
+   "result": 16.3
+  },
+  "airTime": 6.1,
+  "setpos": "setpos 1383.830566 70.968750 -103.968750;setang -20.797297 -157.145142 0.000000",
+  "purpose": "Closes Connector from T spawn during a mid take, before CTs settle there.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-smoke-gix2YshKRu/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-smoke-gix2YshKRu/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-smoke-gix2YshKRu/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-smoke-gix2YshKRu/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-smoke-gix2YshKRu/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/smokes/connector-from-t-spawn",
+   "published": "2023-09-27",
+   "updated": "2025-05-07",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 12,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_mirage&lineup=44c182cc-3f9d-431a-93ea-1981875706f8",
+    "text": "12 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "mirage-smoke-connector-from-t-spawn-b",
+  "map": "mirage",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "Connector",
+  "from": "T Spawn",
+  "to": {
+   "x": 511.4,
+   "y": 519.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 930.6,
+   "y": 335.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand to right of trash can",
+  "aimText": "Aim at first bottom corner on carpet",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.7,
+   "throw": 10.6,
+   "result": 17.5
+  },
+  "airTime": 6.2,
+  "setpos": "setpos 1422.967896 36.468750 -104.128754;setang -19.948376 -157.932922 0.000000",
+  "purpose": "Closes Connector from T spawn during a mid take, using a second starting point by the trash can.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-smoke-nwzRlK8VEb/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-smoke-nwzRlK8VEb/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-smoke-nwzRlK8VEb/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-smoke-nwzRlK8VEb/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-smoke-nwzRlK8VEb/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/smokes/connector-from-t-spawn-b",
+   "published": "2025-05-07",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 267,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_mirage&lineup=15159e23-f35b-4bca-a81d-220b91938867",
+    "text": "267 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "mirage-smoke-mid-window-from-t-spawn-a",
+  "map": "mirage",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "Mid Window",
+  "from": "T Spawn",
+  "to": {
+   "x": 411.5,
+   "y": 467.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 930.6,
+   "y": 335.6,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner next to trash can",
+  "aimText": "Crouch, aim at bottom of door frame",
+  "throwText": "Crouch walk 3/4th down border, Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Walk while crouched",
+  "chapters": {
+   "start": 0.6,
+   "aim": 3.8,
+   "throw": 6.9,
+   "result": 15.5
+  },
+  "airTime": 6.8,
+  "setpos": "setpos 1422.968750 34.830574 -103.968750;setang -24.193808 -166.485611 0.000000",
+  "purpose": "Blocks the AWP or rifle in Window so T can cross top mid and take Connector or Catwalk.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-smoke-bbb2QFbxcW/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-smoke-bbb2QFbxcW/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-smoke-bbb2QFbxcW/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-smoke-bbb2QFbxcW/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-smoke-bbb2QFbxcW/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/smokes/mid-window-from-t-spawn-a",
+   "published": "2023-09-02",
+   "updated": "2025-05-07",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "mirage-smoke-top-mid-from-t-spawn",
+  "map": "mirage",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "Top Mid",
+  "from": "T Spawn",
+  "to": {
+   "x": 617.3,
+   "y": 427.4,
+   "level": "upper"
+  },
+  "start": {
+   "x": 930.6,
+   "y": 328.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner on garbage",
+  "aimText": "Aim at tip of antenna",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.6,
+   "aim": 4.3,
+   "throw": 7.6,
+   "result": 14.2
+  },
+  "airTime": 5.6,
+  "setpos": "setpos 1422.970337 70.968750 -55.699707;setang -33.431511 -160.986145 0.000000",
+  "purpose": "Gives cover to cross top mid when CTs hold it aggressively.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-smoke-wsMc7skGQh/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-smoke-wsMc7skGQh/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-smoke-wsMc7skGQh/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-smoke-wsMc7skGQh/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-smoke-wsMc7skGQh/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/smokes/top-mid-from-t-spawn",
+   "published": "2023-08-31",
+   "updated": "2025-05-07",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "mirage-smoke-window-from-t-spawn-1",
+  "map": "mirage",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "Window",
+  "from": "T Spawn 1",
+  "to": {
+   "x": 411.5,
+   "y": 467.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 905.2,
+   "y": 336.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Spawn #1",
+  "aimText": "Aim at red corner",
+  "throwText": "Hold \"W\" + Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.4,
+   "throw": 9.6,
+   "result": 17.5
+  },
+  "airTime": 7.2,
+  "setpos": "setpos 1296.000000 32.000000 -103.968750;setang -28.912655 -165.958206 0.000000",
+  "purpose": "Fast Window smoke from this exact spawn. It lands before most CTs can hold top mid.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-smoke-WRXk8COa7F/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-smoke-WRXk8COa7F/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-smoke-WRXk8COa7F/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-smoke-WRXk8COa7F/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-smoke-WRXk8COa7F/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/smokes/window-from-t-spawn-1",
+   "published": "2024-03-22",
+   "updated": "2024-03-22",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "VSEM PRAC / setpos.gg",
+    "url": "https://setpos.gg/mirage/window/t10",
+    "text": "bsover threw it at Stake Pulse Beat II, round 7."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
+  }
+ },
+ {
+  "id": "mirage-smoke-window-from-t-spawn-2",
+  "map": "mirage",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "Window",
+  "from": "T Spawn 2",
+  "to": {
+   "x": 411.5,
+   "y": 467.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 905.2,
+   "y": 413.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Spawn #2",
+  "aimText": "Aim between the two spots on the wall",
+  "throwText": "Hold \"W\" + Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.5,
+   "aim": 5.2,
+   "throw": 11.2,
+   "result": 20.0
+  },
+  "airTime": 8.1,
+  "setpos": "setpos 1296.000000 -352.000000 -103.968750;setang -42.455078 -173.246902 0.000000",
+  "purpose": "Fast Window smoke from this exact spawn. It lands before most CTs can hold top mid.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-smoke-mEvGCRjddt/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-smoke-mEvGCRjddt/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-smoke-mEvGCRjddt/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-smoke-mEvGCRjddt/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-smoke-mEvGCRjddt/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/smokes/window-from-t-spawn-2",
+   "published": "2024-03-22",
+   "updated": "2024-03-22",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 445,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_mirage&lineup=c288e9bb-61d7-4280-8972-0f8871144ac0",
+    "text": "445 throws in pro matches use this start and aim (Smokes.fyi count)."
+   },
+   {
+    "source": "VSEM PRAC / setpos.gg",
+    "url": "https://setpos.gg/mirage/window/t1",
+    "text": "iM threw it at BLAST Open Porto 2026, round 12."
+   },
+   {
+    "source": "VSEM PRAC / setpos.gg",
+    "url": "https://setpos.gg/mirage/window/t1",
+    "text": "bibu threw it at ROG JOURNEY Autumn 2026, round 6."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "mirage-smoke-window-from-t-spawn-3",
+  "map": "mirage",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "Window",
+  "from": "T Spawn 3",
+  "to": {
+   "x": 411.5,
+   "y": 467.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 889.2,
+   "y": 345.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Spawn #3",
+  "aimText": "Align to left of doorframe and middle of railing",
+  "throwText": "W + Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.8,
+   "throw": 10.7,
+   "result": 21.0
+  },
+  "airTime": 8.1,
+  "setpos": "setpos 1216.000000 -16.000000 -101.936905;setang -44.583965 -165.672256 0.000000",
+  "purpose": "Fast Window smoke from this exact spawn. It lands before most CTs can hold top mid.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-smoke-JTmyfQvWVe/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-smoke-JTmyfQvWVe/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-smoke-JTmyfQvWVe/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-smoke-JTmyfQvWVe/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-smoke-JTmyfQvWVe/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/smokes/window-from-t-spawn-3",
+   "published": "2024-03-22",
+   "updated": "2025-06-04",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 331,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_mirage&lineup=721fc8a1-ad4c-4d7c-a1ee-22dc8fb43d39",
+    "text": "331 throws in pro matches use this start and aim (Smokes.fyi count)."
+   },
+   {
+    "source": "VSEM PRAC / setpos.gg",
+    "url": "https://setpos.gg/mirage/window/t8",
+    "text": "Rainwaker threw it at Logitech G Play Connect 2026, round 11."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "mirage-smoke-window-from-t-spawn-4",
+  "map": "mirage",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "Window",
+  "from": "T Spawn 4",
+  "to": {
+   "x": 411.5,
+   "y": 467.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 889.2,
+   "y": 365.6,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Spawn #4",
+  "aimText": "Aim between both circles on carpet",
+  "throwText": "Hold \"W\" + Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.5,
+   "aim": 5.9,
+   "throw": 13.8,
+   "result": 22.6
+  },
+  "airTime": 8.2,
+  "setpos": "setpos 1216.000000 -115.000000 -102.953156;setang -44.461876 -167.666443 0.000000",
+  "purpose": "Fast Window smoke from this exact spawn. It lands before most CTs can hold top mid.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-smoke-S7EHNmGtcB/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-smoke-S7EHNmGtcB/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-smoke-S7EHNmGtcB/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-smoke-S7EHNmGtcB/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-smoke-S7EHNmGtcB/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/smokes/window-from-t-spawn-4",
+   "published": "2024-03-22",
+   "updated": "2024-03-22",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 303,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_mirage&lineup=01eeec5a-2791-442c-8fb5-c2a0496df953",
+    "text": "303 throws in pro matches use this start and aim (Smokes.fyi count)."
+   },
+   {
+    "source": "VSEM PRAC / setpos.gg",
+    "url": "https://setpos.gg/mirage/window/t6",
+    "text": "try threw it at BLAST Open Porto 2026, round 9."
+   },
+   {
+    "source": "VSEM PRAC / setpos.gg",
+    "url": "https://setpos.gg/mirage/window/t6",
+    "text": "bibu threw it at Stake Pulse Beat III, round 6."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "mirage-smoke-window-from-t-spawn-5",
+  "map": "mirage",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "Window",
+  "from": "T Spawn 5",
+  "to": {
+   "x": 411.5,
+   "y": 467.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 889.2,
+   "y": 384.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Spawn #5",
+  "aimText": "Align to top of white mark and metal tip in railing",
+  "throwText": "Hold \"W\" + Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.5,
+   "aim": 5.7,
+   "throw": 12.3,
+   "result": 21.4
+  },
+  "airTime": 8.4,
+  "setpos": "setpos 1216.000000 -211.000000 -100.616211;setang -46.031891 -170.316223 0.000000",
+  "purpose": "Fast Window smoke from this exact spawn. It lands before most CTs can hold top mid.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-smoke-eecQjUYFsz/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-smoke-eecQjUYFsz/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-smoke-eecQjUYFsz/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-smoke-eecQjUYFsz/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-smoke-eecQjUYFsz/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/smokes/window-from-t-spawn-5",
+   "published": "2024-03-22",
+   "updated": "2024-04-16",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 372,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_mirage&lineup=03a41b9e-7b08-46d7-bbdb-7a40d15bb8d6",
+    "text": "372 throws in pro matches use this start and aim (Smokes.fyi count)."
+   },
+   {
+    "source": "VSEM PRAC / setpos.gg",
+    "url": "https://setpos.gg/mirage/window/t4",
+    "text": "Spinx threw it at StarLadder StarSeries Fall 2026, round 28."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "mirage-smoke-a-ramp-from-ct-spawn",
+  "map": "mirage",
+  "type": "smoke",
+  "side": "ct",
+  "area": "A",
+  "target": "A Ramp",
+  "from": "CT Spawn",
+  "to": {
+   "x": 695.8,
+   "y": 643.4,
+   "level": "upper"
+  },
+  "start": {
+   "x": 240.7,
+   "y": 748.6,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim above leftmost support",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.9,
+   "throw": 8.2,
+   "result": 15.4
+  },
+  "airTime": 6.5,
+  "setpos": "setpos -2026.395874 -2029.968750 -237.853271;setang -23.651775 15.195736 0.000000",
+  "purpose": "Delays an A Ramp hit from CT spawn and buys time for rotations.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-smoke-wHtbiQvVAh/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-smoke-wHtbiQvVAh/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-smoke-wHtbiQvVAh/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-smoke-wHtbiQvVAh/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-smoke-wHtbiQvVAh/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/smokes/a-ramp-from-ct-spawn",
+   "published": "2023-10-11",
+   "updated": "2024-05-28",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "mirage-smoke-a-ramp-from-ticket-booth-pro",
+  "map": "mirage",
+  "type": "smoke",
+  "side": "ct",
+  "area": "A",
+  "target": "A Ramp",
+  "from": "Ticket Booth",
+  "to": {
+   "x": 703.6,
+   "y": 646.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 460.3,
+   "y": 807.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -928.44 -2323.68 -167.97;setang -12.06 33.56 0",
+  "purpose": "Closes A Ramp from Ticket Booth and delays an A execute.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/84293e0c-b502-4ffb-a3a2-139a7c2438ba.mp4?v=1795599254",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/84293e0c-b502-4ffb-a3a2-139a7c2438ba.webp?v=6248b0fe",
+   "aimImage": "https://media.smokes.fyi/povs/84293e0c-b502-4ffb-a3a2-139a7c2438ba.webp?v=6248b0fe"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_mirage&lineup=84293e0c-b502-4ffb-a3a2-139a7c2438ba",
+   "published": "2026-10-26",
+   "updated": "2026-12-13",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 136,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_mirage&lineup=84293e0c-b502-4ffb-a3a2-139a7c2438ba",
+    "text": "136 throws in pro matches by 35 teams, including AURORA, B8, FALCONS, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "mirage-smoke-palace-from-ct-spawn",
+  "map": "mirage",
+  "type": "smoke",
+  "side": "ct",
+  "area": "A",
+  "target": "Palace",
+  "from": "CT Spawn",
+  "to": {
+   "x": 656.5,
+   "y": 776.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 239.6,
+   "y": 695.6,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at top left of inner window",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.7,
+   "aim": 4.4,
+   "throw": 8.6,
+   "result": 14.9
+  },
+  "airTime": 5.9,
+  "setpos": "setpos -2031.972656 -1764.757935 -226.729340;setang -28.193851 -10.925070 0.000000",
+  "purpose": "Delays a Palace hit and forces T to wait or push through the smoke.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-smoke-RiIimkK4X7/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-smoke-RiIimkK4X7/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-smoke-RiIimkK4X7/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-smoke-RiIimkK4X7/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-smoke-RiIimkK4X7/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/smokes/palace-from-ct-spawn",
+   "published": "2023-08-31",
+   "updated": "2024-05-01",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "mirage-smoke-b-apts-from-trash",
+  "map": "mirage",
+  "type": "smoke",
+  "side": "ct",
+  "area": "B",
+  "target": "B Apartments",
+  "from": "Trash",
+  "to": {
+   "x": 350.1,
+   "y": 193.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 163.1,
+   "y": 362.9,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at bright tip of tarp",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.6,
+   "aim": 4.9,
+   "throw": 9.3,
+   "result": 13.4
+  },
+  "airTime": 3.5,
+  "setpos": null,
+  "purpose": "Delays a rush out of B Apartments while help rotates from mid.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-smoke-Sskz7Ye3wy/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-smoke-Sskz7Ye3wy/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-smoke-Sskz7Ye3wy/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-smoke-Sskz7Ye3wy/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-smoke-Sskz7Ye3wy/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/smokes/b-apts-from-trash",
+   "published": "2023-08-31",
+   "updated": "2024-01-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "mirage-smoke-b-apartments-from-van-pro",
+  "map": "mirage",
+  "type": "smoke",
+  "side": "ct",
+  "area": "B",
+  "target": "B Apartments",
+  "from": "Van",
+  "to": {
+   "x": 366.4,
+   "y": 189.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 209.9,
+   "y": 177.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -2180.60 828.05 -123.13;setang -14.9 -19.73 0",
+  "purpose": "Closes B Apartments from the site and delays a B hit.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/91118687-b185-4ad9-9856-dd7e10c41297.mp4?v=1795599304",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/91118687-b185-4ad9-9856-dd7e10c41297.webp?v=345a4c41",
+   "aimImage": "https://media.smokes.fyi/povs/91118687-b185-4ad9-9856-dd7e10c41297.webp?v=345a4c41"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_mirage&lineup=91118687-b185-4ad9-9856-dd7e10c41297",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 157,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_mirage&lineup=91118687-b185-4ad9-9856-dd7e10c41297",
+    "text": "157 throws in pro matches by 52 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "mirage-smoke-mid-from-connector-pro",
+  "map": "mirage",
+  "type": "smoke",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Mid",
+  "from": "Connector",
+  "to": {
+   "x": 519.6,
+   "y": 488.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 501.9,
+   "y": 603.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -720.58 -1306.06 -167.97;setang 2.79 85.27 0",
+  "purpose": "Closes the lower part of mid so CTs can hold Connector and Underpass.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/1543fb48-75cb-4a30-866b-919e99abd69c.mp4?v=1795785362",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/1543fb48-75cb-4a30-866b-919e99abd69c.webp?v=ed442615",
+   "aimImage": "https://media.smokes.fyi/povs/1543fb48-75cb-4a30-866b-919e99abd69c.webp?v=ed442615"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_mirage&lineup=1543fb48-75cb-4a30-866b-919e99abd69c",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 239,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_mirage&lineup=1543fb48-75cb-4a30-866b-919e99abd69c",
+    "text": "239 throws in pro matches by 66 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "mirage-molotov-dark-from-tetris",
+  "map": "mirage",
+  "type": "molotov",
+  "side": "t",
+  "area": "A",
+  "target": "Dark",
+  "from": "Tetris",
+  "to": {
+   "x": 659.1,
+   "y": 745.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 639.6,
+   "y": 626.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Crouch, aim at left of top wood",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Crouch, stand still",
+  "chapters": {
+   "start": 0.6,
+   "aim": 3.1,
+   "throw": 6.4,
+   "result": 9.1
+  },
+  "airTime": 2,
+  "setpos": "setpos -31.915405 -1418.031250 -104.374969;setang -6.628130 -104.814873 0.000000",
+  "purpose": "Clears the dark corner under Balcony before T steps out of Ramp.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-molotov-hwMqiUfdqF/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-molotov-hwMqiUfdqF/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-molotov-hwMqiUfdqF/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-molotov-hwMqiUfdqF/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-molotov-hwMqiUfdqF/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/molotovs/dark-from-tetris",
+   "published": "2023-09-02",
+   "updated": "2024-05-09",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "mirage-molotov-stairs-from-t-roof-pro",
+  "map": "mirage",
+  "type": "molotov",
+  "side": "t",
+  "area": "A",
+  "target": "Stairs",
+  "from": "T Roof",
+  "to": {
+   "x": 567.0,
+   "y": 661.8,
+   "level": "upper"
+  },
+  "start": {
+   "x": 843.6,
+   "y": 585.9,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Tap W just before the jump, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Tap W just before the jump",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 988.24 -1216.41 -108.97;setang 6.17 -164.43 0",
+  "purpose": "Clears Stairs before an A execute.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/088552f8-2a7c-4799-9fba-9a2978fca40c.mp4?v=1795599200",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/088552f8-2a7c-4799-9fba-9a2978fca40c.webp?v=07938982",
+   "aimImage": "https://media.smokes.fyi/povs/088552f8-2a7c-4799-9fba-9a2978fca40c.webp?v=07938982"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_mirage&lineup=088552f8-2a7c-4799-9fba-9a2978fca40c",
+   "published": "2026-08-29",
+   "updated": "2026-12-19",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 200,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_mirage&lineup=088552f8-2a7c-4799-9fba-9a2978fca40c",
+    "text": "200 throws in pro matches by 45 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "mirage-molotov-van-from-b-apts",
+  "map": "mirage",
+  "type": "molotov",
+  "side": "t",
+  "area": "B",
+  "target": "Van",
+  "from": "B Apartments",
+  "to": {
+   "x": 210.9,
+   "y": 190.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 437.6,
+   "y": 214.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand roughly at couch",
+  "aimText": "Aim 1/3th of window, at ledge",
+  "throwText": "Run + Left click throw",
+  "technique": "Left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.2,
+   "throw": 7.1,
+   "result": 10.0
+  },
+  "airTime": 1.8,
+  "setpos": "setpos -1042.112915 641.823303 -15.939156;setang -6.914647 172.807480 0.000000",
+  "purpose": "Clears Van, a common close anchor spot, before leaving B Apartments.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-molotov-vDmQZouxb7/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-molotov-vDmQZouxb7/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-molotov-vDmQZouxb7/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-molotov-vDmQZouxb7/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-molotov-vDmQZouxb7/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/molotovs/van-from-b-apts",
+   "published": "2023-09-02",
+   "updated": "2024-01-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "mirage-molotov-connector-from-top-mid-pro",
+  "map": "mirage",
+  "type": "molotov",
+  "side": "t",
+  "area": "Mid",
+  "target": "Connector",
+  "from": "Top Mid",
+  "to": {
+   "x": 513.8,
+   "y": 525.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 727.3,
+   "y": 357.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward about 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward about 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 406.61 -73.46 -165.47;setang -1.13 -145.76 0",
+  "purpose": "Burns the Connector entrance so T can cross mid.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/3f3f3ccc-a7d6-4540-9eac-b1685ec51d4c.mp4?v=1795599051",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/3f3f3ccc-a7d6-4540-9eac-b1685ec51d4c.webp?v=874cb36d",
+   "aimImage": "https://media.smokes.fyi/povs/3f3f3ccc-a7d6-4540-9eac-b1685ec51d4c.webp?v=874cb36d"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_mirage&lineup=3f3f3ccc-a7d6-4540-9eac-b1685ec51d4c",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 247,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_mirage&lineup=3f3f3ccc-a7d6-4540-9eac-b1685ec51d4c",
+    "text": "247 throws in pro matches by 62 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "mirage-molotov-window-from-top-mid-boxes",
+  "map": "mirage",
+  "type": "molotov",
+  "side": "t",
+  "area": "Mid",
+  "target": "Window",
+  "from": "Top Mid Boxes",
+  "to": {
+   "x": 409.0,
+   "y": 468.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 746.6,
+   "y": 468.5,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand behind cart",
+  "aimText": "Aim at bottom of antenna",
+  "throwText": "Run + Left click throw",
+  "technique": "Left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.7,
+   "aim": 3.6,
+   "throw": 6.1,
+   "result": 9.2
+  },
+  "airTime": 1.9,
+  "setpos": "setpos 502.968750 -629.504150 -96.517273;setang -13.770969 179.751511 0.000000",
+  "purpose": "Burns the player holding Window or stops anyone jumping back into it.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-molotov-Ss3bxBr2bu/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-molotov-Ss3bxBr2bu/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-molotov-Ss3bxBr2bu/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-molotov-Ss3bxBr2bu/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-molotov-Ss3bxBr2bu/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/molotovs/window-from-top-mid-boxes",
+   "published": "2023-09-02",
+   "updated": "2024-01-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "mirage-molotov-a-ramp-from-ticket-booth-pro",
+  "map": "mirage",
+  "type": "molotov",
+  "side": "ct",
+  "area": "A",
+  "target": "A Ramp",
+  "from": "Ticket Booth",
+  "to": {
+   "x": 723.2,
+   "y": 651.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 445.9,
+   "y": 825.6,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward about 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward about 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -1000.62 -2415.07 -167.97;setang -11.88 40.22 0",
+  "purpose": "Burns A Ramp and stops the first wave of an A hit.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/817531d0-6188-477b-8212-74433e831901.mp4?v=1795548454",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/817531d0-6188-477b-8212-74433e831901.webp?v=971ed931",
+   "aimImage": "https://media.smokes.fyi/povs/817531d0-6188-477b-8212-74433e831901.webp?v=971ed931"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_mirage&lineup=817531d0-6188-477b-8212-74433e831901",
+   "published": "2026-09-05",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 720,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_mirage&lineup=817531d0-6188-477b-8212-74433e831901",
+    "text": "720 throws in pro matches by 66 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "mirage-molotov-b-apartments-from-b-default-pro",
+  "map": "mirage",
+  "type": "molotov",
+  "side": "ct",
+  "area": "B",
+  "target": "B Apartments",
+  "from": "B Default",
+  "to": {
+   "x": 434.0,
+   "y": 209.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 223.3,
+   "y": 265.1,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward about 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward about 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -2113.34 387.73 -159.97;setang -14.57 30.39 0",
+  "purpose": "Burns the Apartments exit and stops a B rush.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/c30b41f1-f61c-438a-9134-c178d11fc070.mp4?v=1795548514",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/c30b41f1-f61c-438a-9134-c178d11fc070.webp?v=aa2de217",
+   "aimImage": "https://media.smokes.fyi/povs/c30b41f1-f61c-438a-9134-c178d11fc070.webp?v=aa2de217"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_mirage&lineup=c30b41f1-f61c-438a-9134-c178d11fc070",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 450,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_mirage&lineup=c30b41f1-f61c-438a-9134-c178d11fc070",
+    "text": "450 throws in pro matches by 61 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "mirage-molotov-b-apts-from-b-site",
+  "map": "mirage",
+  "type": "molotov",
+  "side": "ct",
+  "area": "B",
+  "target": "B Apartments",
+  "from": "B Site",
+  "to": {
+   "x": 357.7,
+   "y": 196.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 238.6,
+   "y": 254.7,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand roughly here",
+  "aimText": "Aim at bottom of window",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 2.8,
+   "throw": 5.3,
+   "result": 7.4
+  },
+  "airTime": 1.5,
+  "setpos": "setpos -2037.233643 439.579254 -95.968750;setang -11.591716 28.368635 0.000000",
+  "purpose": "Holds back a push from B Apartments for a few seconds.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-molotov-m50JGuV379/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-molotov-m50JGuV379/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-molotov-m50JGuV379/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-molotov-m50JGuV379/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-molotov-m50JGuV379/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/molotovs/b-apts-from-b-site",
+   "published": "2023-09-02",
+   "updated": "2024-04-29",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "mirage-molotov-top-mid-boxes-from-window-blind",
+  "map": "mirage",
+  "type": "molotov",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Top Mid Boxes",
+  "from": "Window",
+  "to": {
+   "x": 731.6,
+   "y": 475.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 396.4,
+   "y": 527.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Align vertically to line and aim straight. Move to back wall of window",
+  "throwText": "Run + Left click throw",
+  "technique": "Left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.6,
+   "aim": 3.1,
+   "throw": 9.2,
+   "result": 12.3
+  },
+  "airTime": 2,
+  "setpos": "setpos -1247.968750 -924.031250 -103.964081;setang -17.391127 0.426708 0.000000",
+  "purpose": "Stops T from holding or crossing Top Mid boxes early in the round.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-molotov-CW6iMDLwWM/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-molotov-CW6iMDLwWM/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-molotov-CW6iMDLwWM/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-molotov-CW6iMDLwWM/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-molotov-CW6iMDLwWM/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/molotovs/top-mid-boxes-from-window-blind",
+   "published": "2023-09-02",
+   "updated": "2024-01-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "mirage-flash-tetris-from-t-roof-pro",
+  "map": "mirage",
+  "type": "flash",
+  "side": "t",
+  "area": "A",
+  "target": "Tetris",
+  "from": "T Roof",
+  "to": {
+   "x": 674.4,
+   "y": 629.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 820.4,
+   "y": 549.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 872.20 -1036.07 -251.97;setang -34.58 -152.86 0",
+  "purpose": "Blinds the near side of A for a hit from Ramp.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/9924352d-1a1c-442a-8fce-4bba394e2892.mp4?v=1795785538",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/9924352d-1a1c-442a-8fce-4bba394e2892.webp?v=430e128f",
+   "aimImage": "https://media.smokes.fyi/povs/9924352d-1a1c-442a-8fce-4bba394e2892.webp?v=430e128f"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_mirage&lineup=9924352d-1a1c-442a-8fce-4bba394e2892",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 106,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_mirage&lineup=9924352d-1a1c-442a-8fce-4bba394e2892",
+    "text": "106 throws in pro matches by 52 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "mirage-flash-b-site-from-b-apartments-pro",
+  "map": "mirage",
+  "type": "flash",
+  "side": "t",
+  "area": "B",
+  "target": "B Site",
+  "from": "B Apartments",
+  "to": {
+   "x": 194.6,
+   "y": 287.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 371.9,
+   "y": 179.9,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Crouch, stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Crouch, stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -1370.28 813.65 -79.97;setang -12.22 -148.63 0",
+  "purpose": "Blinds the B site before the team drops from Apartments.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/968e8617-9059-4606-8b6e-4f3fcb048a82.mp4?v=1795785383",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/968e8617-9059-4606-8b6e-4f3fcb048a82.webp?v=fc03c078",
+   "aimImage": "https://media.smokes.fyi/povs/968e8617-9059-4606-8b6e-4f3fcb048a82.webp?v=fc03c078"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_mirage&lineup=968e8617-9059-4606-8b6e-4f3fcb048a82",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 192,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_mirage&lineup=968e8617-9059-4606-8b6e-4f3fcb048a82",
+    "text": "192 throws in pro matches by 36 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "mirage-flash-b-site-from-back-alley",
+  "map": "mirage",
+  "type": "flash",
+  "side": "t",
+  "area": "B",
+  "target": "B Site",
+  "from": "Back Alley",
+  "to": {
+   "x": 309.1,
+   "y": 257.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 613.8,
+   "y": 227.5,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand roughly at line",
+  "aimText": "Aim at middle pillar (lower is fine too)",
+  "throwText": "Run + Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.6,
+   "aim": 5.2,
+   "throw": 7.7,
+   "result": null
+  },
+  "airTime": 1.6,
+  "setpos": "setpos -161.027649 575.501038 -7.400757;setang -16.745499 -179.421509 0.000000",
+  "purpose": "Blinds the B anchor as the team drops out of Apartments.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-flashbang-KBVOguqRaI/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-flashbang-KBVOguqRaI/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-flashbang-KBVOguqRaI/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-flashbang-KBVOguqRaI/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-flashbang-KBVOguqRaI/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/flashbangs/b-site-from-back-alley",
+   "published": "2023-09-02",
+   "updated": "2024-04-19",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "mirage-flash-connector-from-top-mid-pro",
+  "map": "mirage",
+  "type": "flash",
+  "side": "t",
+  "area": "Mid",
+  "target": "Connector",
+  "from": "Top Mid",
+  "to": {
+   "x": 509.2,
+   "y": 509.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 681.2,
+   "y": 388.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 176.07 -230.93 -151.97;setang -10.55 -144.99 0",
+  "purpose": "Blinds Connector for a T mid take.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/9425edaa-f601-413c-a2e1-897728d3f07c.mp4?v=1795598907",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/9425edaa-f601-413c-a2e1-897728d3f07c.webp?v=f22f4128",
+   "aimImage": "https://media.smokes.fyi/povs/9425edaa-f601-413c-a2e1-897728d3f07c.webp?v=f22f4128"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_mirage&lineup=9425edaa-f601-413c-a2e1-897728d3f07c",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 310,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_mirage&lineup=9425edaa-f601-413c-a2e1-897728d3f07c",
+    "text": "310 throws in pro matches by 46 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "mirage-flash-mid-from-outside-t-apts",
+  "map": "mirage",
+  "type": "flash",
+  "side": "t",
+  "area": "Mid",
+  "target": "Mid",
+  "from": "Outside T Apartments",
+  "to": {
+   "x": 619.8,
+   "y": 418.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 744.9,
+   "y": 223.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at middle of wood",
+  "aimText": "Aim at top left of splash/dirt",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 1.0,
+   "aim": 4.8,
+   "throw": 7.6,
+   "result": null
+  },
+  "airTime": 1.6,
+  "setpos": "setpos 494.653870 596.450989 -67.871048;setang -2.700527 -133.454697 0.000000",
+  "purpose": "Blinds CTs watching top mid before a T mid take.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-flashbang-Ddqz27USlF/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-flashbang-Ddqz27USlF/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-flashbang-Ddqz27USlF/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-flashbang-Ddqz27USlF/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-flashbang-Ddqz27USlF/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/flashbangs/mid-from-outside-t-apts",
+   "published": "2023-09-02",
+   "updated": "2023-11-10",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "mirage-flash-top-mid-from-side-alley-pro",
+  "map": "mirage",
+  "type": "flash",
+  "side": "t",
+  "area": "Mid",
+  "target": "Top Mid",
+  "from": "Side Alley",
+  "to": {
+   "x": 684.6,
+   "y": 491.4,
+   "level": "upper"
+  },
+  "start": {
+   "x": 691.9,
+   "y": 294.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 229.62 242.04 -255.97;setang -19.74 -92.15 0",
+  "purpose": "Gives T an early flash over Top Mid before crossing.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/0426eea0-b547-4236-866f-12a53b746d3e.mp4?v=1795599106",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/0426eea0-b547-4236-866f-12a53b746d3e.webp?v=37e136c9",
+   "aimImage": "https://media.smokes.fyi/povs/0426eea0-b547-4236-866f-12a53b746d3e.webp?v=37e136c9"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_mirage&lineup=0426eea0-b547-4236-866f-12a53b746d3e",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 239,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_mirage&lineup=0426eea0-b547-4236-866f-12a53b746d3e",
+    "text": "239 throws in pro matches by 43 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "mirage-flash-b-apartments-from-van-pro",
+  "map": "mirage",
+  "type": "flash",
+  "side": "ct",
+  "area": "B",
+  "target": "B Apartments",
+  "from": "Van",
+  "to": {
+   "x": 428.2,
+   "y": 214.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 190.2,
+   "y": 178.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward 1 to 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward 1 to 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -2279.25 820.81 -121.33;setang -9.17 -8.64 0",
+  "purpose": "Blinds T in B Apartments for a CT peek.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/b288cc5d-e5ca-426f-a7d4-49a8c28ce7a0.mp4?v=1795601612",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/b288cc5d-e5ca-426f-a7d4-49a8c28ce7a0.webp?v=759f197a",
+   "aimImage": "https://media.smokes.fyi/povs/b288cc5d-e5ca-426f-a7d4-49a8c28ce7a0.webp?v=759f197a"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_mirage&lineup=b288cc5d-e5ca-426f-a7d4-49a8c28ce7a0",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 63,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_mirage&lineup=b288cc5d-e5ca-426f-a7d4-49a8c28ce7a0",
+    "text": "63 throws in pro matches by 31 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "mirage-flash-mid-from-ticket-booth-pro",
+  "map": "mirage",
+  "type": "flash",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Mid",
+  "from": "Ticket Booth",
+  "to": {
+   "x": 625.4,
+   "y": 524.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 483.2,
+   "y": 806.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward about 2 steps, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Run forward about 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -814.22 -2318.99 -173.53;setang -19.88 66.53 0",
+  "purpose": "Long flash from A to support a teammate fighting in mid.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/d906e04c-6ab4-4391-8431-3f286bce3f95.mp4?v=1795600944",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/d906e04c-6ab4-4391-8431-3f286bce3f95.webp?v=411c9652",
+   "aimImage": "https://media.smokes.fyi/povs/d906e04c-6ab4-4391-8431-3f286bce3f95.webp?v=411c9652"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_mirage&lineup=d906e04c-6ab4-4391-8431-3f286bce3f95",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 86,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_mirage&lineup=d906e04c-6ab4-4391-8431-3f286bce3f95",
+    "text": "86 throws in pro matches by 57 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "mirage-flash-mid-window-from-jungle",
+  "map": "mirage",
+  "type": "flash",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Mid Window",
+  "from": "Jungle",
+  "to": {
+   "x": 426.9,
+   "y": 479.4,
+   "level": "upper"
+  },
+  "start": {
+   "x": 396.4,
+   "y": 527.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at wood",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.6,
+   "aim": 3.4,
+   "throw": 7.0,
+   "result": null
+  },
+  "airTime": 1.6,
+  "setpos": "setpos -1247.968750 -924.031250 -103.968750;setang -35.794769 58.191368 0.000000",
+  "purpose": "Supports a teammate who peeks from Window into mid.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-flashbang-fIl9Flydas/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-flashbang-fIl9Flydas/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-flashbang-fIl9Flydas/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-flashbang-fIl9Flydas/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-flashbang-fIl9Flydas/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/flashbangs/mid-window-from-jungle",
+   "published": "2023-09-02",
+   "updated": "2023-11-10",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "mirage-flash-top-mid-from-triple",
+  "map": "mirage",
+  "type": "flash",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Top Mid",
+  "from": "Triple",
+  "to": {
+   "x": 639.4,
+   "y": 514.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 470.5,
+   "y": 816.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand roughly here",
+  "aimText": "Aim between dots, at line",
+  "throwText": "Run + Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.6,
+   "aim": 3.8,
+   "throw": 7.7,
+   "result": null
+  },
+  "airTime": 1.6,
+  "setpos": "setpos -877.531738 -2367.062744 -105.148315;setang -13.401329 60.326988 0.000000",
+  "purpose": "Flashes T players at Top Mid so CT can retake mid control from A.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-flashbang-PJ2w6dA0vs/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-flashbang-PJ2w6dA0vs/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-flashbang-PJ2w6dA0vs/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-flashbang-PJ2w6dA0vs/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-flashbang-PJ2w6dA0vs/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/flashbangs/top-mid-from-triple",
+   "published": "2023-09-14",
+   "updated": "2023-11-10",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "mirage-he-connector-from-top-mid-pro",
+  "map": "mirage",
+  "type": "he",
+  "side": "t",
+  "area": "Mid",
+  "target": "Connector",
+  "from": "Top Mid",
+  "to": {
+   "x": 512.0,
+   "y": 525.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 724.6,
+   "y": 359.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward about 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward about 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 393.07 -81.78 -165.47;setang -2.55 -144.45 0",
+  "purpose": "Damages a CT at the bottom of Connector.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/ef67e8ab-6dff-424e-a75b-9f885b1d986f.mp4?v=1795600518",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/ef67e8ab-6dff-424e-a75b-9f885b1d986f.webp?v=fd0ff0b6",
+   "aimImage": "https://media.smokes.fyi/povs/ef67e8ab-6dff-424e-a75b-9f885b1d986f.webp?v=fd0ff0b6"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_mirage&lineup=ef67e8ab-6dff-424e-a75b-9f885b1d986f",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 85,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_mirage&lineup=ef67e8ab-6dff-424e-a75b-9f885b1d986f",
+    "text": "85 throws in pro matches by 57 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "mirage-he-a-ramp-from-jungle",
+  "map": "mirage",
+  "type": "he",
+  "side": "ct",
+  "area": "A",
+  "target": "A Ramp",
+  "from": "Jungle",
+  "to": {
+   "x": 712.9,
+   "y": 648.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 422.0,
+   "y": 648.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at wooden stick",
+  "throwText": "Run + Left click throw, release at stairs",
+  "technique": "Left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.7,
+   "aim": 3.6,
+   "throw": 6.3,
+   "result": null
+  },
+  "airTime": 1.7,
+  "setpos": "setpos -1119.971924 -1527.053223 -96.851501;setang -8.685266 -1.833269 0.000000",
+  "purpose": "Damages a group stacked in A Ramp before the execute.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-he-RgzNejG52Q/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-he-RgzNejG52Q/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-he-RgzNejG52Q/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-he-RgzNejG52Q/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-he-RgzNejG52Q/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/hegrenades/a-ramp-from-jungle",
+   "published": "2023-09-03",
+   "updated": "2024-01-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "mirage-he-a-ramp-from-jungle-pro",
+  "map": "mirage",
+  "type": "he",
+  "side": "ct",
+  "area": "A",
+  "target": "A Ramp",
+  "from": "Jungle",
+  "to": {
+   "x": 754.8,
+   "y": 657.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 418.0,
+   "y": 648.1,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward about 2 steps, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Run forward about 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -1139.86 -1527.65 -156.17;setang 15.46 -2.02 0",
+  "purpose": "Damages a group in A Ramp.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/098c3ee9-d881-4db8-ba30-86c39a29d3fb.mp4?v=1795599860",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/098c3ee9-d881-4db8-ba30-86c39a29d3fb.webp?v=50a60363",
+   "aimImage": "https://media.smokes.fyi/povs/098c3ee9-d881-4db8-ba30-86c39a29d3fb.webp?v=50a60363"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_mirage&lineup=098c3ee9-d881-4db8-ba30-86c39a29d3fb",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 99,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_mirage&lineup=098c3ee9-d881-4db8-ba30-86c39a29d3fb",
+    "text": "99 throws in pro matches by 38 teams, including AURORA, B8, FAZE, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "mirage-he-b-apartments-from-van-pro",
+  "map": "mirage",
+  "type": "he",
+  "side": "ct",
+  "area": "B",
+  "target": "B Apartments",
+  "from": "Van",
+  "to": {
+   "x": 428.2,
+   "y": 217.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 187.7,
+   "y": 177.1,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward 1 to 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward 1 to 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -2291.64 827.54 -121.03;setang -9.85 -8.16 0",
+  "purpose": "Damages a group in B Apartments.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/21343392-bd45-4198-ada0-432aa8417bac.mp4?v=1795598631",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/21343392-bd45-4198-ada0-432aa8417bac.webp?v=282880c1",
+   "aimImage": "https://media.smokes.fyi/povs/21343392-bd45-4198-ada0-432aa8417bac.webp?v=282880c1"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_mirage&lineup=21343392-bd45-4198-ada0-432aa8417bac",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 459,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_mirage&lineup=21343392-bd45-4198-ada0-432aa8417bac",
+    "text": "459 throws in pro matches by 63 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "mirage-he-top-mid-boxes-from-window",
+  "map": "mirage",
+  "type": "he",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Top Mid Boxes",
+  "from": "Window",
+  "to": {
+   "x": 725.7,
+   "y": 473.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 396.4,
+   "y": 527.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Align to line and dirt on wall",
+  "throwText": "Walk to back of window, Run + Left click throw",
+  "technique": "Left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.6,
+   "aim": 3.5,
+   "throw": 9.5,
+   "result": null
+  },
+  "airTime": 1.7,
+  "setpos": "setpos -1247.968750 -924.039368 -103.968750;setang -15.733806 0.706955 0.000000",
+  "purpose": "Damages T players using the Top Mid boxes for cover.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-he-qwyobfLj4Q/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-he-qwyobfLj4Q/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-he-qwyobfLj4Q/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-he-qwyobfLj4Q/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-he-qwyobfLj4Q/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/hegrenades/top-mid-boxes-from-window",
+   "published": "2023-09-03",
+   "updated": "2024-01-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "mirage-he-underpass-from-catwalk",
+  "map": "mirage",
+  "type": "he",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Underpass",
+  "from": "Catwalk",
+  "to": {
+   "x": 444.8,
+   "y": 432.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 495.6,
+   "y": 284.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim to right of B panel",
+  "throwText": "Run +  Left click throw",
+  "technique": "Left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.7,
+   "aim": 4.0,
+   "throw": 6.8,
+   "result": null
+  },
+  "airTime": 1.7,
+  "setpos": "setpos -752.031250 292.968750 -101.823090;setang 1.146081 -102.976097 0.000000",
+  "purpose": "Damages a player moving up through Underpass.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/mirage-he-ToXxYwPFQF/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/mirage-he-ToXxYwPFQF/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/mirage-he-ToXxYwPFQF/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/mirage-he-ToXxYwPFQF/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/mirage-he-ToXxYwPFQF/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/mirage/hegrenades/underpass-from-catwalk",
+   "published": "2023-09-03",
+   "updated": "2024-01-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 12,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_mirage&lineup=937d921d-d242-44a7-a878-2d8baa821dc7",
+    "text": "12 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "The same start and aim appear in recent pro match demos. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
+  }
+ }
+]

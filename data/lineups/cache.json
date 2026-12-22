@@ -1,0 +1,3394 @@
+[
+ {
+  "id": "cache-smoke-a-site-from-a-long-pro",
+  "map": "cache",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "A Site",
+  "from": "A Long",
+  "to": {
+   "x": 297.8,
+   "y": 335.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 602.9,
+   "y": 302.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Tap W just before the jump, then jump and left + right-click.",
+  "technique": "Jump throw, left + right click",
+  "movement": "Tap W just before the jump",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 1315.97 1587.94 1711.30;setang -33.04 -167.62 0",
+  "purpose": "Covers the front of the A site so entry players are not shot from Quad and the back.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/527a310f-3efd-4e91-9373-5cc6ea5354f7.mp4?v=1795501680",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/527a310f-3efd-4e91-9373-5cc6ea5354f7.webp?v=19f41e93",
+   "aimImage": "https://media.smokes.fyi/povs/527a310f-3efd-4e91-9373-5cc6ea5354f7.webp?v=19f41e93"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_cache&lineup=527a310f-3efd-4e91-9373-5cc6ea5354f7",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 155,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=527a310f-3efd-4e91-9373-5cc6ea5354f7",
+    "text": "155 throws in pro matches by 37 teams, including FALCONS, FAZE, FURIA, G2 (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-smoke-back-a-site-from-outside-squeaky",
+  "map": "cache",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "Back A Site",
+  "from": "Outside Squeaky",
+  "to": {
+   "x": 292.7,
+   "y": 308.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 602.9,
+   "y": 302.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Align corner of wall with railing below",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.1,
+   "throw": 13.7,
+   "result": 19.9
+  },
+  "airTime": 6.1,
+  "setpos": "setpos 1315.968750 1587.962524 1768.000000;setang -48.428482 -174.424484 0.000000",
+  "purpose": "Covers the back of A from CTs near Quad during a hit.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/cache-smoke-mMK97AyqvZ/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/cache-smoke-mMK97AyqvZ/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/cache-smoke-mMK97AyqvZ/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/cache-smoke-mMK97AyqvZ/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/cache-smoke-mMK97AyqvZ/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/cache/smokes/back-a-site-from-outside-squeaky",
+   "published": "2026-05-17",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 57,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=611774a7-af07-4197-bd7e-641384913333",
+    "text": "57 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "The same start and aim appear in recent pro match demos. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-smoke-forklift-from-squeaky",
+  "map": "cache",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "Forklift",
+  "from": "Squeaky",
+  "to": {
+   "x": 363.4,
+   "y": 316.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 393.1,
+   "y": 204.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at 3rd bar in windows",
+  "aimText": "Aim at bottom-right of gray square",
+  "throwText": "Walk 1 step forward, Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 5.5,
+   "throw": 9.0,
+   "result": 13.4
+  },
+  "airTime": 3.7,
+  "setpos": "setpos 162.031250 2126.187256 1752.000000;setang -17.668045 -56.552933 0.000000",
+  "purpose": "Blocks Forklift before the team leaves Squeaky.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/cache-smoke-mvHihqkWDa/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/cache-smoke-mvHihqkWDa/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/cache-smoke-mvHihqkWDa/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/cache-smoke-mvHihqkWDa/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/cache-smoke-mvHihqkWDa/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/cache/smokes/forklift-from-squeaky",
+   "published": "2026-06-29",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "Small fixes followed until December 2026. None that I found names this spot. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "cache-smoke-highway-from-truck",
+  "map": "cache",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "Highway",
+  "from": "Truck",
+  "to": {
+   "x": 327.0,
+   "y": 402.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 692.2,
+   "y": 463.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner of truck",
+  "aimText": "Aim at bottom-left corner of platform",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.2,
+   "throw": 8.2,
+   "result": 16.4
+  },
+  "airTime": 7.9,
+  "setpos": "setpos 1807.344727 701.968506 1672.000000;setang -35.406303 172.310226 0.000000",
+  "purpose": "Blocks Highway, the main CT path from mid to A.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/cache-smoke-YayxoQ4qxh/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/cache-smoke-YayxoQ4qxh/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/cache-smoke-YayxoQ4qxh/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/cache-smoke-YayxoQ4qxh/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/cache-smoke-YayxoQ4qxh/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/cache/smokes/highway-from-truck",
+   "published": "2026-06-06",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "Small fixes followed until December 2026. None that I found names this spot. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "cache-smoke-nbk-from-outside-a-main",
+  "map": "cache",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "NBK",
+  "from": "Outside A Main",
+  "to": {
+   "x": 364.4,
+   "y": 233.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 596.8,
+   "y": 496.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner of barrel",
+  "aimText": "Align vertical gray line, up to edge",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.4,
+   "throw": 10.2,
+   "result": 18.8
+  },
+  "airTime": 8.4,
+  "setpos": "setpos 1282.158203 522.031250 1674.969116;setang -56.183327 131.607437 0.000000",
+  "purpose": "Blocks NBK so players leaving A Main are not shot from close range.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/cache-smoke-ACOsbzEdtx/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/cache-smoke-ACOsbzEdtx/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/cache-smoke-ACOsbzEdtx/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/cache-smoke-ACOsbzEdtx/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/cache-smoke-ACOsbzEdtx/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/cache/smokes/nbk-from-outside-a-main",
+   "published": "2026-06-06",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 21,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=b50666e3-e0c9-434c-b8b3-cce25bd25b6e",
+    "text": "21 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "The same start and aim appear in recent pro match demos. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-smoke-b-main-from-b-halls",
+  "map": "cache",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "B Main",
+  "from": "B Halls",
+  "to": {
+   "x": 402.8,
+   "y": 709.8,
+   "level": "upper"
+  },
+  "start": {
+   "x": 598.1,
+   "y": 709.7,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand by the box on floor",
+  "aimText": "Aim above light at support beam",
+  "throwText": "Run + Left click throw, release before corner",
+  "technique": "Left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.5,
+   "throw": 7.5,
+   "result": 12.7
+  },
+  "airTime": 4.4,
+  "setpos": "setpos 1289.777100 -653.465088 1673.000610;setang -20.960808 -135.074890 0.000000",
+  "purpose": "Covers the B Main exit before T steps out.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/cache-smoke-cLA5HHVtEQ/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/cache-smoke-cLA5HHVtEQ/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/cache-smoke-cLA5HHVtEQ/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/cache-smoke-cLA5HHVtEQ/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/cache-smoke-cLA5HHVtEQ/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/cache/smokes/b-main-from-b-halls",
+   "published": "2026-05-17",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "Small fixes followed until December 2026. None that I found names this spot. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "cache-smoke-ct-from-b-main",
+  "map": "cache",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "CT",
+  "from": "B Main",
+  "to": {
+   "x": 256.3,
+   "y": 756.4,
+   "level": "upper"
+  },
+  "start": {
+   "x": 420.3,
+   "y": 732.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand next to door as shown",
+  "aimText": "Aim at left edge of pipe",
+  "throwText": "Run + Left click throw",
+  "technique": "Left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.7,
+   "throw": 8.3,
+   "result": 13.0
+  },
+  "airTime": 4.2,
+  "setpos": "setpos 311.894257 -775.754272 1676.000122;setang -22.515129 136.730545 0.000000",
+  "purpose": "Closes the CT entrance to B during an execute.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/cache-smoke-R29RAW6EHp/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/cache-smoke-R29RAW6EHp/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/cache-smoke-R29RAW6EHp/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/cache-smoke-R29RAW6EHp/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/cache-smoke-R29RAW6EHp/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/cache/smokes/ct-from-b-main",
+   "published": "2026-06-06",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "Small fixes followed until December 2026. None that I found names this spot. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "cache-smoke-front-b-site-from-sun-room",
+  "map": "cache",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "Front B Site",
+  "from": "Sun Room",
+  "to": {
+   "x": 361.4,
+   "y": 790.8,
+   "level": "upper"
+  },
+  "start": {
+   "x": 575.6,
+   "y": 852.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at bottom of window sill and vertical line",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.1,
+   "throw": 6.1,
+   "result": 12.7
+  },
+  "airTime": 5.1,
+  "setpos": "setpos 1165.943115 -1435.968750 1676.000000;setang -29.064444 167.172729 0.000000",
+  "purpose": "Covers the front of B for players entering from Sun Room.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/cache-smoke-zJ91GUbvky/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/cache-smoke-zJ91GUbvky/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/cache-smoke-zJ91GUbvky/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/cache-smoke-zJ91GUbvky/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/cache-smoke-zJ91GUbvky/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/cache/smokes/front-b-site-from-sun-room",
+   "published": "2026-06-29",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "Small fixes followed until December 2026. None that I found names this spot. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "cache-smoke-heaven-from-b-main",
+  "map": "cache",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "Heaven",
+  "from": "B Main",
+  "to": {
+   "x": 278.5,
+   "y": 719.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 415.8,
+   "y": 729.1,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand next to doorway as shown",
+  "aimText": "Aim at wall above yellow rod",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 3.6,
+   "aim": 8.4,
+   "throw": 13.5,
+   "result": 17.8
+  },
+  "airTime": 4.1,
+  "setpos": "setpos 286.931183 -759.994812 1676.000000;setang -33.829708 137.568298 0.000000",
+  "purpose": "Blocks Heaven above B during an execute.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/cache-smoke-aHzkPliICo/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/cache-smoke-aHzkPliICo/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/cache-smoke-aHzkPliICo/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/cache-smoke-aHzkPliICo/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/cache-smoke-aHzkPliICo/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/cache/smokes/heaven-from-b-main",
+   "published": "2026-06-06",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "Small fixes followed until December 2026. None that I found names this spot. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "cache-smoke-heaven-from-sun-room-pro",
+  "map": "cache",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "Heaven",
+  "from": "Sun Room",
+  "to": {
+   "x": 257.1,
+   "y": 760.4,
+   "level": "upper"
+  },
+  "start": {
+   "x": 513.2,
+   "y": 851.9,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Tap W just before the jump, then jump and left + right-click.",
+  "technique": "Jump throw, left + right click",
+  "movement": "Tap W just before the jump",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 822.84 -1435.55 1622.23;setang -2.56 159.46 0",
+  "purpose": "Blocks Heaven for a B execute from Sun Room.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/485323ce-e8af-43f8-be1a-34c40c9e01c9.mp4?v=1795501578",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/485323ce-e8af-43f8-be1a-34c40c9e01c9.webp?v=a3df8c34",
+   "aimImage": "https://media.smokes.fyi/povs/485323ce-e8af-43f8-be1a-34c40c9e01c9.webp?v=a3df8c34"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_cache&lineup=485323ce-e8af-43f8-be1a-34c40c9e01c9",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 202,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=485323ce-e8af-43f8-be1a-34c40c9e01c9",
+    "text": "202 throws in pro matches by 36 teams, including AURORA, FALCONS, G2, MOUZ (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-smoke-connector-from-t-spawn",
+  "map": "cache",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "Connector",
+  "from": "T Spawn",
+  "to": {
+   "x": 294.7,
+   "y": 594.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 877.6,
+   "y": 587.9,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand behind 3rd hash mark",
+  "aimText": "Aim at \"И\"",
+  "throwText": "Run + Jump + Left click throw, release at end of hash mark",
+  "technique": "Jump throw, left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.5,
+   "throw": 6.8,
+   "result": 14.1
+  },
+  "airTime": 5.9,
+  "setpos": "setpos 2826.988281 16.279705 1672.000000;setang -8.664862 -179.398300 0.000000",
+  "purpose": "Closes Connector so CTs cannot support mid through Z.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/cache-smoke-IAUCaCQh6J/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/cache-smoke-IAUCaCQh6J/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/cache-smoke-IAUCaCQh6J/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/cache-smoke-IAUCaCQh6J/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/cache-smoke-IAUCaCQh6J/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/cache/smokes/connector-from-t-spawn",
+   "published": "2026-05-17",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "Small fixes followed until December 2026. None that I found names this spot. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "cache-smoke-highway-from-outside-a-pro",
+  "map": "cache",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "Highway",
+  "from": "Outside A",
+  "to": {
+   "x": 340.2,
+   "y": 390.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 637.8,
+   "y": 498.1,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 1508.03 510.21 1615.20;setang -23.85 165.41 0",
+  "purpose": "Blocks Highway so CTs cannot swing between mid and A.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/cc37f615-a666-4129-b937-c7071aebc89c.mp4?v=1795501437",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/cc37f615-a666-4129-b937-c7071aebc89c.webp?v=a13afa3b",
+   "aimImage": "https://media.smokes.fyi/povs/cc37f615-a666-4129-b937-c7071aebc89c.webp?v=a13afa3b"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_cache&lineup=cc37f615-a666-4129-b937-c7071aebc89c",
+   "published": "2026-08-29",
+   "updated": "2026-12-19",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 523,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=cc37f615-a666-4129-b937-c7071aebc89c",
+    "text": "523 throws in pro matches by 49 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-smoke-left-mid-from-garage",
+  "map": "cache",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "Left Mid",
+  "from": "Garage",
+  "to": {
+   "x": 411.9,
+   "y": 563.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 678.6,
+   "y": 537.1,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at right doorframe",
+  "aimText": "Aim above left square, to top-left beam",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.2,
+   "throw": 9.0,
+   "result": 12.5
+  },
+  "airTime": 3.3,
+  "setpos": "setpos 1732.037354 295.968750 1676.000000;setang -11.304226 -174.082626 0.000000",
+  "purpose": "Covers the left side of mid as T leaves Garage.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/cache-smoke-Q2aaUdfSnO/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/cache-smoke-Q2aaUdfSnO/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/cache-smoke-Q2aaUdfSnO/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/cache-smoke-Q2aaUdfSnO/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/cache-smoke-Q2aaUdfSnO/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/cache/smokes/left-mid-from-garage",
+   "published": "2026-05-17",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 3,
+    "firstBuild": 14176,
+    "lastBuild": 14176,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=685237c9-3b24-4952-b2ed-8a6c58dff8bf",
+    "text": "3 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "The same start and aim appear in recent pro match demos. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "Cache got clip and geometry fixes here in August and September 2026, after this video was published."
+  }
+ },
+ {
+  "id": "cache-smoke-right-mid-from-garage",
+  "map": "cache",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "Right Mid",
+  "from": "Garage",
+  "to": {
+   "x": 411.9,
+   "y": 523.1,
+   "level": "upper"
+  },
+  "start": {
+   "x": 678.4,
+   "y": 553.1,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at right doorframe",
+  "aimText": "Aim above left square, to top-left beam",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.2,
+   "throw": 8.9,
+   "result": 12.7
+  },
+  "airTime": 3.6,
+  "setpos": "setpos 1731.186157 208.031250 1676.000000;setang -11.611091 173.967438 0.000000",
+  "purpose": "Covers the right side of mid as T leaves Garage.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/cache-smoke-0CRKYU9cDw/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/cache-smoke-0CRKYU9cDw/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/cache-smoke-0CRKYU9cDw/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/cache-smoke-0CRKYU9cDw/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/cache-smoke-0CRKYU9cDw/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/cache/smokes/right-mid-from-garage",
+   "published": "2026-05-17",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 4,
+    "firstBuild": 14174,
+    "lastBuild": 14176,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=11975b24-7722-40c1-a469-7651794bfe41",
+    "text": "4 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "The same start and aim appear in recent pro match demos. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "Cache got clip and geometry fixes here in August and September 2026, after this video was published."
+  }
+ },
+ {
+  "id": "cache-smoke-a-main-from-ct-spawn",
+  "map": "cache",
+  "type": "smoke",
+  "side": "ct",
+  "area": "A",
+  "target": "A Main",
+  "from": "CT Spawn",
+  "to": {
+   "x": 448.3,
+   "y": 280.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 46.7,
+   "y": 635.6,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at corner of building, release at lower roof",
+  "throwText": "Walk + Jump + Left clickn throw, release after low roof",
+  "technique": "Jump throw, left click",
+  "movement": "Walk",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.4,
+   "throw": 10.5,
+   "result": 17.6
+  },
+  "airTime": 6.1,
+  "setpos": "setpos -1742.957886 -245.940796 1678.000000;setang -26.883982 42.532555 0.000000",
+  "purpose": "Delays an A Main hit from CT spawn.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/cache-smoke-E9gJQRbXEN/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/cache-smoke-E9gJQRbXEN/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/cache-smoke-E9gJQRbXEN/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/cache-smoke-E9gJQRbXEN/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/cache-smoke-E9gJQRbXEN/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/cache/smokes/a-main-from-ct-spawn",
+   "published": "2026-05-17",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "Small fixes followed until December 2026. None that I found names this spot. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "cache-smoke-a-main-from-ct-truck-pro",
+  "map": "cache",
+  "type": "smoke",
+  "side": "ct",
+  "area": "A",
+  "target": "A Main",
+  "from": "CT Truck",
+  "to": {
+   "x": 469.6,
+   "y": 278.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 197.1,
+   "y": 394.7,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -916.05 1079.42 1691.35;setang -20.1 22.7 0",
+  "purpose": "Closes A Main from the CT side while help rotates.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/8a90cc2e-38c6-4a45-ae00-8c26aea1333c.mp4?v=1795501615",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/8a90cc2e-38c6-4a45-ae00-8c26aea1333c.webp?v=bf7d2759",
+   "aimImage": "https://media.smokes.fyi/povs/8a90cc2e-38c6-4a45-ae00-8c26aea1333c.webp?v=bf7d2759"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_cache&lineup=8a90cc2e-38c6-4a45-ae00-8c26aea1333c",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 186,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=8a90cc2e-38c6-4a45-ae00-8c26aea1333c",
+    "text": "186 throws in pro matches by 46 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-smoke-a-main-from-e-box-pro",
+  "map": "cache",
+  "type": "smoke",
+  "side": "ct",
+  "area": "A",
+  "target": "A Main",
+  "from": "E-Box",
+  "to": {
+   "x": 492.0,
+   "y": 329.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 236.0,
+   "y": 383.1,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward about 2 steps, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Run forward about 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -702.02 1142.78 1688.03;setang 3.98 46.77 0",
+  "purpose": "Closes A Main when thrown on the move from the site.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/1cd6472f-218b-4fd5-bfdc-4ddc51714e1a.mp4?v=1795502194",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/1cd6472f-218b-4fd5-bfdc-4ddc51714e1a.webp?v=ec8691d7",
+   "aimImage": "https://media.smokes.fyi/povs/1cd6472f-218b-4fd5-bfdc-4ddc51714e1a.webp?v=ec8691d7"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_cache&lineup=1cd6472f-218b-4fd5-bfdc-4ddc51714e1a",
+   "published": "2026-11-19",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 102,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=1cd6472f-218b-4fd5-bfdc-4ddc51714e1a",
+    "text": "102 throws in pro matches by 28 teams, including AURORA, B8, FAZE, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-smoke-b-main-from-heaven-pro",
+  "map": "cache",
+  "type": "smoke",
+  "side": "ct",
+  "area": "B",
+  "target": "B Main",
+  "from": "Heaven",
+  "to": {
+   "x": 451.6,
+   "y": 743.1,
+   "level": "upper"
+  },
+  "start": {
+   "x": 295.2,
+   "y": 728.5,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward 1 to 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward 1 to 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -376.54 -756.63 1796.03;setang 15.41 37.18 0",
+  "purpose": "Closes B Main from Heaven to delay a B hit.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/255e781b-c975-4132-ac9c-4a8edac50086.mp4?v=1795746347",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/255e781b-c975-4132-ac9c-4a8edac50086.webp?v=9b8f2c16",
+   "aimImage": "https://media.smokes.fyi/povs/255e781b-c975-4132-ac9c-4a8edac50086.webp?v=9b8f2c16"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_cache&lineup=255e781b-c975-4132-ac9c-4a8edac50086",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 307,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=255e781b-c975-4132-ac9c-4a8edac50086",
+    "text": "307 throws in pro matches by 55 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-smoke-garage-from-ct-spawn-1",
+  "map": "cache",
+  "type": "smoke",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Garage",
+  "from": "CT Spawn 1",
+  "to": {
+   "x": 508.9,
+   "y": 543.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 93.0,
+   "y": 462.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Spawn #1",
+  "aimText": "Aim at edge above the the dark square",
+  "throwText": "Hold \"D\" until aiming at sky, then Run + Jump + Left+Right click throw, release at the height of the corner of the building on left",
+  "technique": "Jump throw, left + right click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.5,
+   "aim": 5.6,
+   "throw": 10.5,
+   "result": 22.0
+  },
+  "airTime": 7.4,
+  "setpos": "setpos -1488.283203 706.819336 1678.000000;setang -65.788681 0.643124 0.000000",
+  "purpose": "Fast Garage smoke from this exact CT spawn.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/cache-smoke-JkW6jPBKqe/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/cache-smoke-JkW6jPBKqe/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/cache-smoke-JkW6jPBKqe/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/cache-smoke-JkW6jPBKqe/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/cache-smoke-JkW6jPBKqe/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/cache/smokes/garage-from-ct-spawn-1",
+   "published": "2026-07-03",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "Small fixes followed until December 2026. None that I found names this spot. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "cache-smoke-garage-from-connector-pro",
+  "map": "cache",
+  "type": "smoke",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Garage",
+  "from": "Connector",
+  "to": {
+   "x": 532.0,
+   "y": 544.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 274.9,
+   "y": 589.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward 1 to 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward 1 to 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -487.88 6.30 1664.03;setang 5.77 10.84 0",
+  "purpose": "Closes Garage early so T cannot leave it safely.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/34a9f68e-6bfb-499f-8dce-c0e1021491a0.mp4?v=1795746316",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/34a9f68e-6bfb-499f-8dce-c0e1021491a0.webp?v=2f036030",
+   "aimImage": "https://media.smokes.fyi/povs/34a9f68e-6bfb-499f-8dce-c0e1021491a0.webp?v=2f036030"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_cache&lineup=34a9f68e-6bfb-499f-8dce-c0e1021491a0",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 463,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=34a9f68e-6bfb-499f-8dce-c0e1021491a0",
+    "text": "463 throws in pro matches by 54 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-molotov-forklift-from-a-main",
+  "map": "cache",
+  "type": "molotov",
+  "side": "t",
+  "area": "A",
+  "target": "Forklift",
+  "from": "A Main",
+  "to": {
+   "x": 431.1,
+   "y": 343.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 464.9,
+   "y": 331.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at corner of drawers",
+  "aimText": "Aim at right of door hinge",
+  "throwText": "Run + Left click throw",
+  "technique": "Left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.2,
+   "throw": 7.8,
+   "result": 9.5
+  },
+  "airTime": 1.2,
+  "setpos": "setpos 556.878601 1427.987549 1764.031250;setang -2.751751 100.879852 0.000000",
+  "purpose": "Clears Forklift before T leaves A Main.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/cache-molotov-g13t86vkmg/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/cache-molotov-g13t86vkmg/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/cache-molotov-g13t86vkmg/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/cache-molotov-g13t86vkmg/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/cache-molotov-g13t86vkmg/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/cache/molotovs/forklift-from-a-main",
+   "published": "2026-05-17",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "Small fixes followed until December 2026. None that I found names this spot. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "cache-molotov-backsite-from-sun-room",
+  "map": "cache",
+  "type": "molotov",
+  "side": "t",
+  "area": "B",
+  "target": "Backsite",
+  "from": "Sun Room",
+  "to": {
+   "x": 359.4,
+   "y": 854.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 468.9,
+   "y": 854.5,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Align window edge, down to roof",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.2,
+   "throw": 8.4,
+   "result": 10.3
+  },
+  "airTime": 1.7,
+  "setpos": "setpos 579.209045 -1449.940430 1676.265625;setang -39.303154 177.751572 0.000000",
+  "purpose": "Clears the back of B before T enters.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/cache-molotov-BGcoxAq4FX/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/cache-molotov-BGcoxAq4FX/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/cache-molotov-BGcoxAq4FX/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/cache-molotov-BGcoxAq4FX/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/cache-molotov-BGcoxAq4FX/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/cache/molotovs/backsite-from-sun-room",
+   "published": "2026-05-17",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "Small fixes followed until December 2026. None that I found names this spot. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "cache-molotov-headshot-from-sun-room",
+  "map": "cache",
+  "type": "molotov",
+  "side": "t",
+  "area": "B",
+  "target": "Headshot",
+  "from": "Sun Room",
+  "to": {
+   "x": 289.6,
+   "y": 799.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 559.0,
+   "y": 854.5,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand up on railing, to the left of the track, aligned with the dark spot",
+  "aimText": "Aim at notch on the box",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 6.3,
+   "throw": 9.9,
+   "result": 12.3
+  },
+  "airTime": 2,
+  "setpos": "setpos 1074.631348 -1449.968750 1712.000000;setang 5.453262 172.243515 0.000000",
+  "purpose": "Clears Headshot, a strong B anchor spot.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/cache-molotov-T3MXIDeQHH/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/cache-molotov-T3MXIDeQHH/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/cache-molotov-T3MXIDeQHH/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/cache-molotov-T3MXIDeQHH/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/cache-molotov-T3MXIDeQHH/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/cache/molotovs/headshot-from-sun-room",
+   "published": "2026-05-17",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "Small fixes followed until December 2026. None that I found names this spot. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "cache-molotov-headshot-from-sun-room-pro",
+  "map": "cache",
+  "type": "molotov",
+  "side": "t",
+  "area": "B",
+  "target": "Headshot",
+  "from": "Sun Room",
+  "to": {
+   "x": 304.9,
+   "y": 814.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 508.6,
+   "y": 854.5,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 797.45 -1449.97 1613.03;setang -26.98 168.85 0",
+  "purpose": "Clears Headshot before a B execute.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/d5498a01-561c-447b-abd2-462b8fcb810a.mp4?v=1796951574",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/d5498a01-561c-447b-abd2-462b8fcb810a.webp?v=2d321d57",
+   "aimImage": "https://media.smokes.fyi/povs/d5498a01-561c-447b-abd2-462b8fcb810a.webp?v=2d321d57"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_cache&lineup=d5498a01-561c-447b-abd2-462b8fcb810a",
+   "published": "2026-12-10",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 94,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=d5498a01-561c-447b-abd2-462b8fcb810a",
+    "text": "94 throws in pro matches by 31 teams, including FALCONS, FURIA, G2, MOUZ (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-molotov-newbox-from-sun-room",
+  "map": "cache",
+  "type": "molotov",
+  "side": "t",
+  "area": "B",
+  "target": "Newbox",
+  "from": "Sun Room",
+  "to": {
+   "x": 382.6,
+   "y": 806.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 468.9,
+   "y": 854.5,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at corner in bricks",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.9,
+   "throw": 8.3,
+   "result": 10.4
+  },
+  "airTime": 1.9,
+  "setpos": "setpos 579.209045 -1449.952026 1676.265625;setang -11.538868 146.678970 0.000000",
+  "purpose": "Clears New Box on the B site.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/cache-molotov-JBdUeWtGMW/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/cache-molotov-JBdUeWtGMW/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/cache-molotov-JBdUeWtGMW/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/cache-molotov-JBdUeWtGMW/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/cache-molotov-JBdUeWtGMW/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/cache/molotovs/newbox-from-sun-room",
+   "published": "2026-05-17",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 5,
+    "firstBuild": 14174,
+    "lastBuild": 14191,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=cdd526cd-175a-4ec6-84c7-5cb95b571c31",
+    "text": "5 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "The same start and aim appear in recent pro match demos. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14191 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-molotov-sandbags-from-garage",
+  "map": "cache",
+  "type": "molotov",
+  "side": "t",
+  "area": "Mid",
+  "target": "Sandbags",
+  "from": "Garage",
+  "to": {
+   "x": 363.4,
+   "y": 603.4,
+   "level": "upper"
+  },
+  "start": {
+   "x": 515.3,
+   "y": 534.9,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner of door",
+  "aimText": "Aim at corner to top-left of pipes",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.7,
+   "throw": 7.5,
+   "result": 9.7
+  },
+  "airTime": 2,
+  "setpos": "setpos 834.031250 307.961212 1676.000000;setang -20.214417 -148.912628 0.000000",
+  "purpose": "Clears Sandbags so T can leave Garage.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/cache-molotov-iBbtpo1PH0/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/cache-molotov-iBbtpo1PH0/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/cache-molotov-iBbtpo1PH0/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/cache-molotov-iBbtpo1PH0/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/cache-molotov-iBbtpo1PH0/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/cache/molotovs/sandbags-from-garage",
+   "published": "2026-06-06",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "Small fixes followed until December 2026. None that I found names this spot. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "cache-molotov-vents-from-outside-a-pro",
+  "map": "cache",
+  "type": "molotov",
+  "side": "t",
+  "area": "Mid",
+  "target": "Vents",
+  "from": "Outside A",
+  "to": {
+   "x": 460.2,
+   "y": 627.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 603.2,
+   "y": 362.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Walk forward about 1 step, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Walk forward about 1 step",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 1317.87 1257.10 1683.25;setang 5.09 -118.32 0",
+  "purpose": "Stops CTs from using Vents during the mid take.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/f9bf3e73-c080-4f8f-88d0-0ae02f9b7523.mp4?v=1795502160",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/f9bf3e73-c080-4f8f-88d0-0ae02f9b7523.webp?v=e5468f9d",
+   "aimImage": "https://media.smokes.fyi/povs/f9bf3e73-c080-4f8f-88d0-0ae02f9b7523.webp?v=e5468f9d"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_cache&lineup=f9bf3e73-c080-4f8f-88d0-0ae02f9b7523",
+   "published": "2026-09-05",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 111,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=f9bf3e73-c080-4f8f-88d0-0ae02f9b7523",
+    "text": "111 throws in pro matches by 42 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-molotov-white-box-from-outside-a-pro",
+  "map": "cache",
+  "type": "molotov",
+  "side": "t",
+  "area": "Mid",
+  "target": "White Box",
+  "from": "Outside A",
+  "to": {
+   "x": 320.0,
+   "y": 515.1,
+   "level": "upper"
+  },
+  "start": {
+   "x": 648.5,
+   "y": 488.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward about 2 steps, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Run forward about 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 1566.77 566.06 1613.25;setang 5.38 -175.72 0",
+  "purpose": "Clears White Box so T can take mid.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/3e60c6cf-a7d9-46cb-9953-8405630886b1.mp4?v=1795746373",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/3e60c6cf-a7d9-46cb-9953-8405630886b1.webp?v=58a5f9ea",
+   "aimImage": "https://media.smokes.fyi/povs/3e60c6cf-a7d9-46cb-9953-8405630886b1.webp?v=58a5f9ea"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_cache&lineup=3e60c6cf-a7d9-46cb-9953-8405630886b1",
+   "published": "2026-09-05",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 277,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=3e60c6cf-a7d9-46cb-9953-8405630886b1",
+    "text": "277 throws in pro matches by 47 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-molotov-b-main-from-headshot-pro",
+  "map": "cache",
+  "type": "molotov",
+  "side": "ct",
+  "area": "B",
+  "target": "B Main",
+  "from": "Headshot",
+  "to": {
+   "x": 430.9,
+   "y": 734.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 322.0,
+   "y": 834.6,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward 1 to 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward 1 to 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -229.22 -1340.52 1660.03;setang 0.31 59.87 0",
+  "purpose": "Holds B Main for a few seconds.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/4f73525c-9aff-4ef6-a59e-56c0e01dc639.mp4?v=1795746472",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/4f73525c-9aff-4ef6-a59e-56c0e01dc639.webp?v=079d3449",
+   "aimImage": "https://media.smokes.fyi/povs/4f73525c-9aff-4ef6-a59e-56c0e01dc639.webp?v=079d3449"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_cache&lineup=4f73525c-9aff-4ef6-a59e-56c0e01dc639",
+   "published": "2026-09-05",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 111,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=4f73525c-9aff-4ef6-a59e-56c0e01dc639",
+    "text": "111 throws in pro matches by 41 teams, including AURORA, B8, FALCONS, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-molotov-boost-from-connector",
+  "map": "cache",
+  "type": "molotov",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Boost",
+  "from": "Connector",
+  "to": {
+   "x": 527.1,
+   "y": 492.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 313.5,
+   "y": 579.1,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at end of railing",
+  "aimText": "Aim where red meets door",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.5,
+   "throw": 9.2,
+   "result": 11.5
+  },
+  "airTime": 1.9,
+  "setpos": "setpos -275.562744 65.035973 1728.000000;setang 4.828606 22.984104 0.000000",
+  "purpose": "Stops a T boost into mid.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/cache-molotov-STd9RPKeUT/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/cache-molotov-STd9RPKeUT/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/cache-molotov-STd9RPKeUT/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/cache-molotov-STd9RPKeUT/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/cache-molotov-STd9RPKeUT/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/cache/molotovs/boost-from-connector",
+   "published": "2026-05-17",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "Cache got clip and geometry fixes here in August and September 2026, after this video was published."
+  }
+ },
+ {
+  "id": "cache-molotov-boost-from-connector-pro",
+  "map": "cache",
+  "type": "molotov",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Boost",
+  "from": "Connector",
+  "to": {
+   "x": 527.1,
+   "y": 484.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 313.5,
+   "y": 607.9,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -275.53 -93.59 1668.45;setang 2.54 30.28 0",
+  "purpose": "Burns the boost and Garage entrance to delay T mid control.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/130c453e-c91b-496c-828a-efa57916f03e.mp4?v=1795501462",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/130c453e-c91b-496c-828a-efa57916f03e.webp?v=470448cf",
+   "aimImage": "https://media.smokes.fyi/povs/130c453e-c91b-496c-828a-efa57916f03e.webp?v=470448cf"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_cache&lineup=130c453e-c91b-496c-828a-efa57916f03e",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 346,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=130c453e-c91b-496c-828a-efa57916f03e",
+    "text": "346 throws in pro matches by 42 teams, including AURORA, FALCONS, FAZE, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-flash-a-main-from-a-main",
+  "map": "cache",
+  "type": "flash",
+  "side": "t",
+  "area": "A",
+  "target": "A Main",
+  "from": "A Main",
+  "to": {
+   "x": 448.3,
+   "y": 280.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 507.6,
+   "y": 386.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner, crouch",
+  "aimText": "Aim at bottom-left corner of light",
+  "throwText": "Still crouched, Left+Right click throw",
+  "technique": "Left + right click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.4,
+   "throw": 8.2,
+   "result": null
+  },
+  "airTime": 1.6,
+  "setpos": "setpos 791.918762 1125.982544 1764.000000;setang -31.201448 118.884308 0.000000",
+  "purpose": "Pops for the first player leaving A Main.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/cache-flashbang-o4olV7R8Ht/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/cache-flashbang-o4olV7R8Ht/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/cache-flashbang-o4olV7R8Ht/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/cache-flashbang-o4olV7R8Ht/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/cache-flashbang-o4olV7R8Ht/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/cache/flashbangs/a-main-from-a-main",
+   "published": "2026-06-06",
+   "updated": "2026-06-06",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "Small fixes followed until December 2026. None that I found names this spot. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "cache-flash-forklift-from-outside-a-pro",
+  "map": "cache",
+  "type": "flash",
+  "side": "t",
+  "area": "A",
+  "target": "Forklift",
+  "from": "Outside A",
+  "to": {
+   "x": 432.7,
+   "y": 282.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 602.9,
+   "y": 365.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 1315.94 1242.35 1691.80;setang -15.42 157.51 0",
+  "purpose": "Blinds the A site near Forklift before T comes through A Main.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/99c51eac-f6cf-4160-9a96-af1133adc693.mp4?v=1795503276",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/99c51eac-f6cf-4160-9a96-af1133adc693.webp?v=0ace4304",
+   "aimImage": "https://media.smokes.fyi/povs/99c51eac-f6cf-4160-9a96-af1133adc693.webp?v=0ace4304"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_cache&lineup=99c51eac-f6cf-4160-9a96-af1133adc693",
+   "published": "2026-11-02",
+   "updated": "2026-12-10",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 40,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=99c51eac-f6cf-4160-9a96-af1133adc693",
+    "text": "40 throws in pro matches by 5 teams, including SPIRIT, VITALITY (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-flash-b-main-from-b-halls-pro",
+  "map": "cache",
+  "type": "flash",
+  "side": "t",
+  "area": "B",
+  "target": "B Main",
+  "from": "B Halls",
+  "to": {
+   "x": 403.1,
+   "y": 718.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 566.2,
+   "y": 804.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 1113.94 -1173.96 1612.03;setang -15.79 152.12 0",
+  "purpose": "Blinds the B Main exit for a T entry.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/3d153ae1-1aa3-4e58-a0de-db46881090c9.mp4?v=1795746525",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/3d153ae1-1aa3-4e58-a0de-db46881090c9.webp?v=89e2fa6e",
+   "aimImage": "https://media.smokes.fyi/povs/3d153ae1-1aa3-4e58-a0de-db46881090c9.webp?v=89e2fa6e"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_cache&lineup=3d153ae1-1aa3-4e58-a0de-db46881090c9",
+   "published": "2026-11-07",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 88,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=3d153ae1-1aa3-4e58-a0de-db46881090c9",
+    "text": "88 throws in pro matches by 29 teams, including AURORA, FAZE, FURIA, MOUZ (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-flash-headshot-from-sun-room-pro",
+  "map": "cache",
+  "type": "flash",
+  "side": "t",
+  "area": "B",
+  "target": "Headshot",
+  "from": "Sun Room",
+  "to": {
+   "x": 319.6,
+   "y": 807.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 516.1,
+   "y": 854.5,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 838.74 -1449.93 1707.36;setang 11.22 166.47 0",
+  "purpose": "Blinds B anchors before T leaves Sun Room and Main.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/ea780b18-8a9e-4df4-b2ea-3d43911c5160.mp4?v=1795502119",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/ea780b18-8a9e-4df4-b2ea-3d43911c5160.webp?v=0a646cf0",
+   "aimImage": "https://media.smokes.fyi/povs/ea780b18-8a9e-4df4-b2ea-3d43911c5160.webp?v=0a646cf0"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_cache&lineup=ea780b18-8a9e-4df4-b2ea-3d43911c5160",
+   "published": "2026-11-14",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 145,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=ea780b18-8a9e-4df4-b2ea-3d43911c5160",
+    "text": "145 throws in pro matches by 32 teams, including AURORA, FALCONS, FURIA, G2 (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-flash-garage-from-t-spawn-pro",
+  "map": "cache",
+  "type": "flash",
+  "side": "t",
+  "area": "Mid",
+  "target": "Garage",
+  "from": "T Spawn",
+  "to": {
+   "x": 494.7,
+   "y": 551.1,
+   "level": "upper"
+  },
+  "start": {
+   "x": 684.6,
+   "y": 555.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 1765.54 196.53 1611.98;setang -11.43 178.79 0",
+  "purpose": "Blinds an early CT push into Garage.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/626b7a04-8c1b-4dea-8e33-b27388ba2714.mp4?v=1795502299",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/626b7a04-8c1b-4dea-8e33-b27388ba2714.webp?v=79fe636b",
+   "aimImage": "https://media.smokes.fyi/povs/626b7a04-8c1b-4dea-8e33-b27388ba2714.webp?v=79fe636b"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_cache&lineup=626b7a04-8c1b-4dea-8e33-b27388ba2714",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 62,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=626b7a04-8c1b-4dea-8e33-b27388ba2714",
+    "text": "62 throws in pro matches by 23 teams, including B8, FAZE, SPIRIT, VITALITY (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-flash-a-main-from-new-box-a-pro",
+  "map": "cache",
+  "type": "flash",
+  "side": "ct",
+  "area": "A",
+  "target": "A Main",
+  "from": "New Box (A)",
+  "to": {
+   "x": 460.4,
+   "y": 294.4,
+   "level": "upper"
+  },
+  "start": {
+   "x": 273.9,
+   "y": 329.5,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -493.29 1437.96 1688.03;setang -14.23 10.36 0",
+  "purpose": "Blinds players in A Main before CT swings.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/a0bb8136-40bf-46f4-98f4-018b956087d3.mp4?v=1795502450",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/a0bb8136-40bf-46f4-98f4-018b956087d3.webp?v=dffdb97c",
+   "aimImage": "https://media.smokes.fyi/povs/a0bb8136-40bf-46f4-98f4-018b956087d3.webp?v=dffdb97c"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_cache&lineup=a0bb8136-40bf-46f4-98f4-018b956087d3",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 91,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=a0bb8136-40bf-46f4-98f4-018b956087d3",
+    "text": "91 throws in pro matches by 27 teams, including AURORA, B8, FURIA, G2 (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-flash-b-halls-from-heaven-pro",
+  "map": "cache",
+  "type": "flash",
+  "side": "ct",
+  "area": "B",
+  "target": "B Halls",
+  "from": "Heaven",
+  "to": {
+   "x": 489.6,
+   "y": 756.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 302.1,
+   "y": 674.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Walk forward about 1 step, then left-click.",
+  "technique": "Left click",
+  "movement": "Walk forward about 1 step",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -338.53 -458.15 1796.03;setang 20.6 -23.98 0",
+  "purpose": "Blinds T in B Halls for a CT push or hold.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/3e8d74b1-776c-456a-9be5-7cff1d7d9c2f.mp4?v=1795746546",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/3e8d74b1-776c-456a-9be5-7cff1d7d9c2f.webp?v=6c847482",
+   "aimImage": "https://media.smokes.fyi/povs/3e8d74b1-776c-456a-9be5-7cff1d7d9c2f.webp?v=6c847482"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_cache&lineup=3e8d74b1-776c-456a-9be5-7cff1d7d9c2f",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 76,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=3e8d74b1-776c-456a-9be5-7cff1d7d9c2f",
+    "text": "76 throws in pro matches by 32 teams, including AURORA, B8, FAZE, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-flash-b-main-from-tree-room-pro",
+  "map": "cache",
+  "type": "flash",
+  "side": "ct",
+  "area": "B",
+  "target": "B Main",
+  "from": "Tree Room",
+  "to": {
+   "x": 421.3,
+   "y": 717.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 231.0,
+   "y": 749.6,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -729.42 -872.88 1612.03;setang -6.71 9.58 0",
+  "purpose": "Blinds B Main for a retake from the CT side.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/6d7772c7-4cff-4c62-8ef9-3251664ace10.mp4?v=1795747497",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/6d7772c7-4cff-4c62-8ef9-3251664ace10.webp?v=59fa5c59",
+   "aimImage": "https://media.smokes.fyi/povs/6d7772c7-4cff-4c62-8ef9-3251664ace10.webp?v=59fa5c59"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_cache&lineup=6d7772c7-4cff-4c62-8ef9-3251664ace10",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 34,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=6d7772c7-4cff-4c62-8ef9-3251664ace10",
+    "text": "34 throws in pro matches by 32 teams, including AURORA, FALCONS, FAZE, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-flash-garage-from-connector-pro",
+  "map": "cache",
+  "type": "flash",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Garage",
+  "from": "Connector",
+  "to": {
+   "x": 530.4,
+   "y": 543.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 276.2,
+   "y": 585.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward 1 to 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward 1 to 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -480.87 30.40 1664.03;setang 3.12 11.25 0",
+  "purpose": "Blinds T in Garage for a CT mid peek.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/ad6b8b91-7632-4f10-8c0a-a4ff780f1673.mp4?v=1795746614",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/ad6b8b91-7632-4f10-8c0a-a4ff780f1673.webp?v=03795e68",
+   "aimImage": "https://media.smokes.fyi/povs/ad6b8b91-7632-4f10-8c0a-a4ff780f1673.webp?v=03795e68"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_cache&lineup=ad6b8b91-7632-4f10-8c0a-a4ff780f1673",
+   "published": "2026-09-05",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 96,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=ad6b8b91-7632-4f10-8c0a-a4ff780f1673",
+    "text": "96 throws in pro matches by 35 teams, including AURORA, B8, FALCONS, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-he-a-main-from-cubby-pro",
+  "map": "cache",
+  "type": "he",
+  "side": "t",
+  "area": "A",
+  "target": "A Main",
+  "from": "Cubby",
+  "to": {
+   "x": 442.4,
+   "y": 301.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 504.0,
+   "y": 478.1,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward about 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward about 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 771.85 620.30 1700.03;setang -5.81 102.98 0",
+  "purpose": "Damages a CT holding close in A Main or at Forklift.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/17d116e2-9ae5-4851-b20e-c5a37ae5bd11.mp4?v=1795748023",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/17d116e2-9ae5-4851-b20e-c5a37ae5bd11.webp?v=fb2bcc26",
+   "aimImage": "https://media.smokes.fyi/povs/17d116e2-9ae5-4851-b20e-c5a37ae5bd11.webp?v=fb2bcc26"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_cache&lineup=17d116e2-9ae5-4851-b20e-c5a37ae5bd11",
+   "published": "2026-11-04",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 17,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=17d116e2-9ae5-4851-b20e-c5a37ae5bd11",
+    "text": "17 throws in pro matches by 12 teams, including AURORA, FURIA, MOUZ, THE MONGOLZ (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-he-backsite-from-sun-room",
+  "map": "cache",
+  "type": "he",
+  "side": "t",
+  "area": "B",
+  "target": "Backsite",
+  "from": "Sun Room",
+  "to": {
+   "x": 368.4,
+   "y": 851.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 468.9,
+   "y": 854.5,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Align window sill, down to roof",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.1,
+   "throw": 6.2,
+   "result": null
+  },
+  "airTime": 1.7,
+  "setpos": "setpos 579.206055 -1449.968384 1676.265625;setang -39.304512 177.771576 0.000000",
+  "purpose": "Damages a defender at the back of B.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/cache-he-MAhWEX0xII/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/cache-he-MAhWEX0xII/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/cache-he-MAhWEX0xII/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/cache-he-MAhWEX0xII/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/cache-he-MAhWEX0xII/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/cache/hegrenades/backsite-from-sun-room",
+   "published": "2026-06-29",
+   "updated": "2026-06-29",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "Small fixes followed until December 2026. None that I found names this spot. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "cache-he-garage-from-t-spawn-pro",
+  "map": "cache",
+  "type": "he",
+  "side": "t",
+  "area": "Mid",
+  "target": "Garage",
+  "from": "T Spawn",
+  "to": {
+   "x": 519.8,
+   "y": 557.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 684.6,
+   "y": 554.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 1765.56 198.51 1611.98;setang -12.38 -179.12 0",
+  "purpose": "Damages CTs who push into Garage early.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/3f321b2e-a28d-446f-b8a5-134723e7e51c.mp4?v=1795748117",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/3f321b2e-a28d-446f-b8a5-134723e7e51c.webp?v=6317e55e",
+   "aimImage": "https://media.smokes.fyi/povs/3f321b2e-a28d-446f-b8a5-134723e7e51c.webp?v=6317e55e"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_cache&lineup=3f321b2e-a28d-446f-b8a5-134723e7e51c",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 25,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=3f321b2e-a28d-446f-b8a5-134723e7e51c",
+    "text": "25 throws in pro matches by 12 teams, including FAZE, FURIA, VITALITY (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-he-white-box-from-outside-a-pro",
+  "map": "cache",
+  "type": "he",
+  "side": "t",
+  "area": "Mid",
+  "target": "White Box",
+  "from": "Outside A",
+  "to": {
+   "x": 330.0,
+   "y": 510.4,
+   "level": "upper"
+  },
+  "start": {
+   "x": 600.2,
+   "y": 492.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward 1 to 2 steps, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Run forward 1 to 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 1301.19 544.06 1662.05;setang 12.66 -176.24 0",
+  "purpose": "Damages CTs near White Box at the start of a mid take.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/9fede35b-f240-4a0d-8306-328f84fd73d4.mp4?v=1795746427",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/9fede35b-f240-4a0d-8306-328f84fd73d4.webp?v=f136f233",
+   "aimImage": "https://media.smokes.fyi/povs/9fede35b-f240-4a0d-8306-328f84fd73d4.webp?v=f136f233"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_cache&lineup=9fede35b-f240-4a0d-8306-328f84fd73d4",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 148,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=9fede35b-f240-4a0d-8306-328f84fd73d4",
+    "text": "148 throws in pro matches by 35 teams, including AURORA, B8, FAZE, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-he-b-halls-from-heaven-pro",
+  "map": "cache",
+  "type": "he",
+  "side": "ct",
+  "area": "B",
+  "target": "B Halls",
+  "from": "Heaven",
+  "to": {
+   "x": 501.3,
+   "y": 762.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 303.8,
+   "y": 675.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward 1 to 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward 1 to 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -329.36 -463.39 1796.03;setang 20.71 -23.78 0",
+  "purpose": "Damages a group moving through B Halls.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/606f1157-095b-4c7f-917a-3a67d9fb65e1.mp4?v=1795746449",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/606f1157-095b-4c7f-917a-3a67d9fb65e1.webp?v=775122a6",
+   "aimImage": "https://media.smokes.fyi/povs/606f1157-095b-4c7f-917a-3a67d9fb65e1.webp?v=775122a6"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_cache&lineup=606f1157-095b-4c7f-917a-3a67d9fb65e1",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 130,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=606f1157-095b-4c7f-917a-3a67d9fb65e1",
+    "text": "130 throws in pro matches by 39 teams, including AURORA, FALCONS, FAZE, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-he-b-main-from-headshot-pro",
+  "map": "cache",
+  "type": "he",
+  "side": "ct",
+  "area": "B",
+  "target": "B Main",
+  "from": "Headshot",
+  "to": {
+   "x": 433.5,
+   "y": 738.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 322.4,
+   "y": 834.1,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward 1 to 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward 1 to 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -226.89 -1337.40 1660.03;setang -0.7 59.53 0",
+  "purpose": "Damages a group waiting in B Main.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/bb36a2ba-7fb7-40bf-a2f5-ba4381f34172.mp4?v=1795746569",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/bb36a2ba-7fb7-40bf-a2f5-ba4381f34172.webp?v=7418165b",
+   "aimImage": "https://media.smokes.fyi/povs/bb36a2ba-7fb7-40bf-a2f5-ba4381f34172.webp?v=7418165b"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_cache&lineup=bb36a2ba-7fb7-40bf-a2f5-ba4381f34172",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 85,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=bb36a2ba-7fb7-40bf-a2f5-ba4381f34172",
+    "text": "85 throws in pro matches by 37 teams, including AURORA, FAZE, FURIA, G2 (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "cache-he-boost-from-white-box-pro",
+  "map": "cache",
+  "type": "he",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Boost",
+  "from": "White Box",
+  "to": {
+   "x": 557.6,
+   "y": 490.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 324.6,
+   "y": 517.1,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Walk forward about 1 step, then left-click.",
+  "technique": "Left click",
+  "movement": "Walk forward about 1 step",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -214.72 406.10 1608.03;setang -20.06 5.97 0",
+  "purpose": "Damages T players near the boost spot and Garage exit.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/c4481e52-335c-47db-b96a-154ef5c39028.mp4?v=1795502097",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/c4481e52-335c-47db-b96a-154ef5c39028.webp?v=f850cae1",
+   "aimImage": "https://media.smokes.fyi/povs/c4481e52-335c-47db-b96a-154ef5c39028.webp?v=f850cae1"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_cache&lineup=c4481e52-335c-47db-b96a-154ef5c39028",
+   "published": "2026-09-05",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 121,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_cache&lineup=c4481e52-335c-47db-b96a-154ef5c39028",
+    "text": "121 throws in pro matches by 49 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ }
+]

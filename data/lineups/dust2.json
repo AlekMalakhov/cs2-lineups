@@ -1,0 +1,3423 @@
+[
+ {
+  "id": "dust2-smoke-a-cross-from-long-doors",
+  "map": "dust2",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "A Cross",
+  "from": "Long Doors",
+  "to": {
+   "x": 838.9,
+   "y": 244.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 758.2,
+   "y": 556.6,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Align to lamp and wire",
+  "throwText": "Run + Left click throw, release halfway to lamp",
+  "technique": "Left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.6,
+   "aim": 4.0,
+   "throw": 9.2,
+   "result": 15.5
+  },
+  "airTime": 5,
+  "setpos": "setpos 860.031250 790.030640 65.400719;setang -25.430794 43.542336 0.000000",
+  "purpose": "Closes the CT cross during an A Long execute.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-smoke-dBt2lcA3vc/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-smoke-dBt2lcA3vc/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-smoke-dBt2lcA3vc/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-smoke-dBt2lcA3vc/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-smoke-dBt2lcA3vc/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/smokes/a-cross-from-long-doors",
+   "published": "2023-09-04",
+   "updated": "2024-01-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "dust2-smoke-car-from-outside-a-long",
+  "map": "dust2",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "Car",
+  "from": "Outside A Long",
+  "to": {
+   "x": 925.5,
+   "y": 317.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 692.7,
+   "y": 826.1,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at bottom left of tree",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.6,
+   "aim": 3.5,
+   "throw": 6.8,
+   "result": 13.5
+  },
+  "airTime": 6,
+  "setpos": "setpos 572.031250 -395.968750 71.959724;setang -8.224641 66.119392 0.000000",
+  "purpose": "Blocks A Car so the Long push is not shot from behind it.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-smoke-HupX3P0FUE/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-smoke-HupX3P0FUE/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-smoke-HupX3P0FUE/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-smoke-HupX3P0FUE/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-smoke-HupX3P0FUE/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/smokes/car-from-outside-a-long",
+   "published": "2023-09-04",
+   "updated": "2024-01-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "dust2-smoke-cross-from-blue-pro",
+  "map": "dust2",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "Cross",
+  "from": "Blue",
+  "to": {
+   "x": 816.1,
+   "y": 250.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 767.6,
+   "y": 492.7,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 901.46 1070.97 1.04;setang -55.79 82.1 0",
+  "purpose": "Closes the CT cross for an A hit from Long.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/9a58d3a1-63c2-4a66-a8a7-a557b50a0ac8.mp4?v=1795521973",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/9a58d3a1-63c2-4a66-a8a7-a557b50a0ac8.webp?v=fd5bc151",
+   "aimImage": "https://media.smokes.fyi/povs/9a58d3a1-63c2-4a66-a8a7-a557b50a0ac8.webp?v=fd5bc151"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_dust2&lineup=9a58d3a1-63c2-4a66-a8a7-a557b50a0ac8",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 185,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_dust2&lineup=9a58d3a1-63c2-4a66-a8a7-a557b50a0ac8",
+    "text": "185 throws in pro matches by 44 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "dust2-smoke-long-corner-from-outside-a-long",
+  "map": "dust2",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "Long Corner",
+  "from": "Outside A Long",
+  "to": {
+   "x": 844.6,
+   "y": 479.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 710.4,
+   "y": 778.6,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at corner of taxi",
+  "aimText": "Aim at intersection of building and leaf",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.7,
+   "aim": 3.1,
+   "throw": 6.8,
+   "result": 11.8
+  },
+  "airTime": 4.4,
+  "setpos": "setpos 649.568481 -186.747192 61.964893;setang -37.637314 69.328232 0.000000",
+  "purpose": "Covers the exit from Long Doors against players holding Corner.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-smoke-pOy1yKGuae/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-smoke-pOy1yKGuae/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-smoke-pOy1yKGuae/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-smoke-pOy1yKGuae/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-smoke-pOy1yKGuae/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/smokes/long-corner-from-outside-a-long",
+   "published": "2023-09-04",
+   "updated": "2024-01-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "dust2-smoke-short-from-short",
+  "map": "dust2",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "Short",
+  "from": "Short",
+  "to": {
+   "x": 674.1,
+   "y": 239.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 674.1,
+   "y": 407.5,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at top of railing in gap",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.8,
+   "throw": 6.4,
+   "result": 9.0
+  },
+  "airTime": 2,
+  "setpos": "setpos 489.967926 1446.027344 64.415886;setang -6.497169 88.287483 0.000000",
+  "purpose": "Covers A Short for the last steps onto the site.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-smoke-bIBJix167W/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-smoke-bIBJix167W/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-smoke-bIBJix167W/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-smoke-bIBJix167W/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-smoke-bIBJix167W/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/smokes/short-from-short",
+   "published": "2023-09-04",
+   "updated": "2024-01-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 31,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_dust2&lineup=8171bab2-a0e4-4b22-a3d2-bfe81bdb4780",
+    "text": "31 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "The same start and aim appear in recent pro match demos. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "dust2-smoke-b-doors-from-outside-b-tunnels",
+  "map": "dust2",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "B Doors",
+  "from": "Outside B Tunnels",
+  "to": {
+   "x": 258.0,
+   "y": 239.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 260.0,
+   "y": 624.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim in inner corner of large spot",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.3,
+   "throw": 6.7,
+   "result": 15.7
+  },
+  "airTime": 8.3,
+  "setpos": "setpos -1332.023926 491.954468 71.871246;setang -54.965591 88.335632 0.000000",
+  "purpose": "Closes B Doors from outside Tunnels before a B execute.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-smoke-5AlacnUab0/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-smoke-5AlacnUab0/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-smoke-5AlacnUab0/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-smoke-5AlacnUab0/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-smoke-5AlacnUab0/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/smokes/b-doors-from-outside-b-tunnels",
+   "published": "2023-10-31",
+   "updated": "2024-11-02",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "dust2-smoke-b-doors-from-upper-tunnels-a",
+  "map": "dust2",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "B Doors",
+  "from": "Upper Tunnels",
+  "to": {
+   "x": 258.0,
+   "y": 239.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 146.1,
+   "y": 457.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in middle of box",
+  "aimText": "Aim above bottom corner",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.6,
+   "aim": 4.3,
+   "throw": 9.8,
+   "result": 16.8
+  },
+  "airTime": 6.3,
+  "setpos": "setpos -1833.242920 1224.881836 96.114487;setang -66.117722 64.137291 0.000000",
+  "purpose": "Closes B Doors from Upper Tunnels, just before the team steps out.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-smoke-7KwvY4vQcC/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-smoke-7KwvY4vQcC/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-smoke-7KwvY4vQcC/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-smoke-7KwvY4vQcC/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-smoke-7KwvY4vQcC/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/smokes/b-doors-from-upper-tunnels-a",
+   "published": "2023-09-04",
+   "updated": "2024-07-03",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "dust2-smoke-b-lurk-from-upper-tunnels",
+  "map": "dust2",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "B Lurk",
+  "from": "Upper Tunnels",
+  "to": {
+   "x": 141.8,
+   "y": 289.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 161.4,
+   "y": 510.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at edge",
+  "aimText": "Aim below black dot",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.7,
+   "throw": 7.0,
+   "result": 11.2
+  },
+  "airTime": 3.6,
+  "setpos": "setpos -1765.767090 993.935120 101.571411;setang -4.306858 111.906395 0.000000",
+  "purpose": "Hides a player who lurks or steps out of Upper Tunnels toward B.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-smoke-mctcs28uGS/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-smoke-mctcs28uGS/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-smoke-mctcs28uGS/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-smoke-mctcs28uGS/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-smoke-mctcs28uGS/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/smokes/b-lurk-from-upper-tunnels",
+   "published": "2024-05-07",
+   "updated": "2024-05-28",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 122,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_dust2&lineup=053e665b-05b5-4c3d-bc40-a0c4cb699773",
+    "text": "122 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "dust2-smoke-b-site-from-upper-tunnels-pro",
+  "map": "dust2",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "B Site",
+  "from": "Upper Tunnels",
+  "to": {
+   "x": 114.8,
+   "y": 314.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 173.4,
+   "y": 502.7,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -1712.93 1027.29 32.05;setang -12.75 120.58 0",
+  "purpose": "Covers the middle of B so entry players can leave Tunnels.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/959d074c-0195-4882-82af-98b1908bc425.mp4?v=1795764315",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/959d074c-0195-4882-82af-98b1908bc425.webp?v=2e72e3a7",
+   "aimImage": "https://media.smokes.fyi/povs/959d074c-0195-4882-82af-98b1908bc425.webp?v=2e72e3a7"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_dust2&lineup=959d074c-0195-4882-82af-98b1908bc425",
+   "published": "2026-09-05",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 422,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_dust2&lineup=959d074c-0195-4882-82af-98b1908bc425",
+    "text": "422 throws in pro matches by 49 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "dust2-smoke-b-window-from-outside-b-tunnels",
+  "map": "dust2",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "B Window",
+  "from": "Outside B Tunnels",
+  "to": {
+   "x": 260.9,
+   "y": 131.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 260.0,
+   "y": 624.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at left of bottom dot",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.6,
+   "throw": 7.8,
+   "result": 15.6
+  },
+  "airTime": 8.4,
+  "setpos": "setpos -1332.026001 491.966980 72.031250;setang -49.104042 89.166710 0.000000",
+  "purpose": "Blocks B Window before a B execute.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-smoke-MtLiZmb0gQ/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-smoke-MtLiZmb0gQ/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-smoke-MtLiZmb0gQ/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-smoke-MtLiZmb0gQ/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-smoke-MtLiZmb0gQ/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/smokes/b-window-from-outside-b-tunnels",
+   "published": "2023-09-04",
+   "updated": "2026-04-19",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
+  }
+ },
+ {
+  "id": "dust2-smoke-tunnels-entry-from-upper-tunnels",
+  "map": "dust2",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "Tunnels Entry",
+  "from": "Upper Tunnels",
+  "to": {
+   "x": 141.8,
+   "y": 289.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 146.0,
+   "y": 457.7,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in middle of box",
+  "aimText": "Aim between dirts",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.6,
+   "aim": 3.9,
+   "throw": 6.8,
+   "result": 11.4
+  },
+  "airTime": 4,
+  "setpos": "setpos -1833.731812 1225.165527 96.127792;setang -11.397231 119.489494 0.000000",
+  "purpose": "Covers the Tunnel exit so the entry players are harder to see.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-smoke-z131FWWazp/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-smoke-z131FWWazp/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-smoke-z131FWWazp/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-smoke-z131FWWazp/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-smoke-z131FWWazp/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/smokes/tunnels-entry-from-upper-tunnels",
+   "published": "2023-09-04",
+   "updated": "2024-01-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "dust2-smoke-ct-mid-from-xbox-pro",
+  "map": "dust2",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "CT Mid",
+  "from": "Xbox",
+  "to": {
+   "x": 527.3,
+   "y": 233.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 500.2,
+   "y": 430.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -275.03 1345.34 -105.72;setang -8.56 129.92 0",
+  "purpose": "Blocks the CT side behind Mid Doors for a B split or a Short take.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/d2005f59-7559-4f3a-bb17-4e0b498476e7.mp4?v=1795520989",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/d2005f59-7559-4f3a-bb17-4e0b498476e7.webp?v=4b459ba2",
+   "aimImage": "https://media.smokes.fyi/povs/d2005f59-7559-4f3a-bb17-4e0b498476e7.webp?v=4b459ba2"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_dust2&lineup=d2005f59-7559-4f3a-bb17-4e0b498476e7",
+   "published": "2026-09-05",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 817,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_dust2&lineup=d2005f59-7559-4f3a-bb17-4e0b498476e7",
+    "text": "817 throws in pro matches by 61 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "dust2-smoke-ct-spawn-from-top-mid",
+  "map": "dust2",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "CT Spawn",
+  "from": "Top Mid",
+  "to": {
+   "x": 697.0,
+   "y": 241.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 417.0,
+   "y": 623.9,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at edge aligned to dot",
+  "aimText": "Aim at corner",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.6,
+   "throw": 6.3,
+   "result": 14.5
+  },
+  "airTime": 7.5,
+  "setpos": "setpos -641.236572 493.968689 72.578545;setang -23.641596 56.506374 0.000000",
+  "purpose": "Blocks the CT side past Mid Doors for a mid to B split.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-smoke-EqBAJgjJJ6/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-smoke-EqBAJgjJJ6/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-smoke-EqBAJgjJJ6/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-smoke-EqBAJgjJJ6/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-smoke-EqBAJgjJJ6/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/smokes/ct-spawn-from-top-mid",
+   "published": "2024-05-07",
+   "updated": "2024-05-28",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 9,
+    "firstBuild": 14191,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_dust2&lineup=3b395889-9c84-4766-a932-b46bbe510879",
+    "text": "9 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14191 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "dust2-smoke-mid-doors-from-t-spawn",
+  "map": "dust2",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "Mid Doors",
+  "from": "T Spawn",
+  "to": {
+   "x": 465.6,
+   "y": 369.4,
+   "level": "upper"
+  },
+  "start": {
+   "x": 459.9,
+   "y": 886.1,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at line",
+  "aimText": "Aim at dark dot",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.9,
+   "throw": 6.7,
+   "result": 13.1
+  },
+  "airTime": 5.7,
+  "setpos": "setpos -452.659668 -660.031799 174.561096;setang -10.086742 88.501434 0.000000",
+  "purpose": "Blocks the view through Mid Doors so T can cross safely.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-smoke-bye3X5vLuZ/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-smoke-bye3X5vLuZ/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-smoke-bye3X5vLuZ/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-smoke-bye3X5vLuZ/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-smoke-bye3X5vLuZ/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/smokes/mid-doors-from-t-spawn",
+   "published": "2024-05-08",
+   "updated": "2024-05-28",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 116,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_dust2&lineup=88f4c6b0-daf7-45e7-9271-fce157f70209",
+    "text": "116 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "dust2-smoke-xbox-from-t-spawn-corner",
+  "map": "dust2",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "Xbox",
+  "from": "T Spawn Corner",
+  "to": {
+   "x": 492.3,
+   "y": 412.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 494.6,
+   "y": 1000.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Align above antenna and to shadow line",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.5,
+   "throw": 12.4,
+   "result": 17.1
+  },
+  "airTime": 5.4,
+  "setpos": "setpos -299.968750 -1161.931030 136.256561;setang -16.521105 90.546722 0.000000",
+  "purpose": "Covers T from Mid Doors while the team moves to Catwalk.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-smoke-QUSiBuN0RC/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-smoke-QUSiBuN0RC/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-smoke-QUSiBuN0RC/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-smoke-QUSiBuN0RC/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-smoke-QUSiBuN0RC/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/smokes/xbox-from-t-spawn-corner",
+   "published": "2023-09-04",
+   "updated": "2025-01-31",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "dust2-smoke-xbox-from-t-spawn-railing-b",
+  "map": "dust2",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "Xbox",
+  "from": "T Spawn Railing",
+  "to": {
+   "x": 492.3,
+   "y": 412.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 471.0,
+   "y": 975.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at tip of building",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.0,
+   "throw": 7.0,
+   "result": 13.0
+  },
+  "airTime": 5.3,
+  "setpos": "setpos -403.810669 -1051.968628 165.094345;setang -8.511344 87.787804 0.000000",
+  "purpose": "Xbox smoke from the spawn railing, for a Catwalk or Short take.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-smoke-ubTiXKBc2E/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-smoke-ubTiXKBc2E/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-smoke-ubTiXKBc2E/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-smoke-ubTiXKBc2E/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-smoke-ubTiXKBc2E/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/smokes/xbox-from-t-spawn-railing-b",
+   "published": "2024-05-07",
+   "updated": "2024-06-29",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 9,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_dust2&lineup=d43752de-f9bf-4cf7-ad7c-96f618447b82",
+    "text": "9 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "dust2-smoke-a-long-from-elevator-pro",
+  "map": "dust2",
+  "type": "smoke",
+  "side": "ct",
+  "area": "A",
+  "target": "A Long",
+  "from": "Elevator",
+  "to": {
+   "x": 886.6,
+   "y": 414.8,
+   "level": "upper"
+  },
+  "start": {
+   "x": 790.2,
+   "y": 211.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 1000.85 2309.90 22.25;setang -11.58 -48.14 0",
+  "purpose": "Splits A Long so T cannot push straight to the site.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/ffd5905c-97f3-49df-abad-74cc10360ab8.mp4?v=1795679473",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/ffd5905c-97f3-49df-abad-74cc10360ab8.webp?v=6cc181a0",
+   "aimImage": "https://media.smokes.fyi/povs/ffd5905c-97f3-49df-abad-74cc10360ab8.webp?v=6cc181a0"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_dust2&lineup=ffd5905c-97f3-49df-abad-74cc10360ab8",
+   "published": "2026-08-29",
+   "updated": "2026-12-19",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 166,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_dust2&lineup=ffd5905c-97f3-49df-abad-74cc10360ab8",
+    "text": "166 throws in pro matches by 49 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "dust2-smoke-long-doors-from-car",
+  "map": "dust2",
+  "type": "smoke",
+  "side": "ct",
+  "area": "A",
+  "target": "Long Doors",
+  "from": "Car",
+  "to": {
+   "x": 705.6,
+   "y": 561.1,
+   "level": "upper"
+  },
+  "start": {
+   "x": 968.2,
+   "y": 263.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand below taxi sign",
+  "aimText": "Aim at bottom right of window",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 2.2,
+   "aim": 6.6,
+   "throw": 9.6,
+   "result": 15.8
+  },
+  "airTime": 5.5,
+  "setpos": "setpos 1783.865845 2080.022705 67.510422;setang -7.305259 -132.512497 0.000000",
+  "purpose": "Closes Long Doors and delays a Long push.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-smoke-rvINJHyhOX/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-smoke-rvINJHyhOX/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-smoke-rvINJHyhOX/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-smoke-rvINJHyhOX/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-smoke-rvINJHyhOX/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/smokes/long-doors-from-car",
+   "published": "2023-09-04",
+   "updated": "2024-05-22",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "dust2-smoke-long-doors-from-elevator-pro",
+  "map": "dust2",
+  "type": "smoke",
+  "side": "ct",
+  "area": "A",
+  "target": "Long Doors",
+  "from": "Elevator",
+  "to": {
+   "x": 685.9,
+   "y": 588.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 791.1,
+   "y": 195.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Tap W just before the jump, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Tap W just before the jump",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 1004.94 2379.83 29.70;setang -24.6 -100.74 0",
+  "purpose": "Closes Long Doors quickly from the A side.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/afdfa00e-88b2-4958-8bcb-f57dbd245d45.mp4?v=1795521186",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/afdfa00e-88b2-4958-8bcb-f57dbd245d45.webp?v=d3539a21",
+   "aimImage": "https://media.smokes.fyi/povs/afdfa00e-88b2-4958-8bcb-f57dbd245d45.webp?v=d3539a21"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_dust2&lineup=afdfa00e-88b2-4958-8bcb-f57dbd245d45",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 339,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_dust2&lineup=afdfa00e-88b2-4958-8bcb-f57dbd245d45",
+    "text": "339 throws in pro matches by 60 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "dust2-smoke-b-tunnels-from-ct-mid",
+  "map": "dust2",
+  "type": "smoke",
+  "side": "ct",
+  "area": "B",
+  "target": "B Tunnels",
+  "from": "CT Mid",
+  "to": {
+   "x": 110.4,
+   "y": 333.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 486.1,
+   "y": 185.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim between first two door planks",
+  "throwText": "Walk + Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Walk",
+  "chapters": {
+   "start": 0.6,
+   "aim": 4.0,
+   "throw": 6.9,
+   "result": 12.9
+  },
+  "airTime": 4.6,
+  "setpos": "setpos -337.031372 2423.968750 -27.873589;setang -4.921763 -162.729691 0.000000",
+  "purpose": "Closes B Tunnels to delay a B hit.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-smoke-6dZH5zTBd9/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-smoke-6dZH5zTBd9/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-smoke-6dZH5zTBd9/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-smoke-6dZH5zTBd9/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-smoke-6dZH5zTBd9/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/smokes/b-tunnels-from-ct-mid",
+   "published": "2023-09-04",
+   "updated": "2024-06-06",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "dust2-smoke-bottom-mid-from-ct-mid",
+  "map": "dust2",
+  "type": "smoke",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Bottom Mid",
+  "from": "CT Mid",
+  "to": {
+   "x": 475.1,
+   "y": 457.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 486.1,
+   "y": 185.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at tip of scaffolding",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.7,
+   "aim": 4.3,
+   "throw": 7.4,
+   "result": 13.0
+  },
+  "airTime": 5,
+  "setpos": "setpos -337.029907 2423.972168 -27.882072;setang -21.134802 -101.763184 0.000000",
+  "purpose": "Slows T movement from Lower Mid and hides the CT cross.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-smoke-MrTSxptCeA/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-smoke-MrTSxptCeA/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-smoke-MrTSxptCeA/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-smoke-MrTSxptCeA/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-smoke-MrTSxptCeA/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/smokes/bottom-mid-from-ct-mid",
+   "published": "2023-09-04",
+   "updated": "2024-09-11",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "dust2-molotov-a-short-from-catwalk-pro",
+  "map": "dust2",
+  "type": "molotov",
+  "side": "t",
+  "area": "A",
+  "target": "A Short",
+  "from": "Catwalk",
+  "to": {
+   "x": 668.0,
+   "y": 283.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 542.6,
+   "y": 381.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward about 2 steps, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Run forward about 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -88.50 1562.62 0.36;setang -17.21 -37.66 0",
+  "purpose": "Clears Short before T moves up from Catwalk.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/2b2babee-b02c-4a7a-a73f-8704f4dc781b.mp4?v=1795521210",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/2b2babee-b02c-4a7a-a73f-8704f4dc781b.webp?v=6a701680",
+   "aimImage": "https://media.smokes.fyi/povs/2b2babee-b02c-4a7a-a73f-8704f4dc781b.webp?v=6a701680"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_dust2&lineup=2b2babee-b02c-4a7a-a73f-8704f4dc781b",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 346,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_dust2&lineup=2b2babee-b02c-4a7a-a73f-8704f4dc781b",
+    "text": "346 throws in pro matches by 57 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "dust2-molotov-car-from-long-doors",
+  "map": "dust2",
+  "type": "molotov",
+  "side": "t",
+  "area": "A",
+  "target": "Car",
+  "from": "Long Doors",
+  "to": {
+   "x": 952.2,
+   "y": 300.4,
+   "level": "upper"
+  },
+  "start": {
+   "x": 755.4,
+   "y": 556.6,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner on barrel",
+  "aimText": "Aim at top of black square next to door",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.6,
+   "throw": 9.5,
+   "result": 12.2
+  },
+  "airTime": 2,
+  "setpos": "setpos 847.597229 790.031250 111.035896;setang 5.790187 54.692131 0.000000",
+  "purpose": "Clears A Car before T moves up Long.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-molotov-5DagGMIZVm/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-molotov-5DagGMIZVm/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-molotov-5DagGMIZVm/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-molotov-5DagGMIZVm/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-molotov-5DagGMIZVm/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/molotovs/car-from-long-doors",
+   "published": "2023-09-09",
+   "updated": "2024-01-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "dust2-molotov-short-from-lower-tunnel",
+  "map": "dust2",
+  "type": "molotov",
+  "side": "t",
+  "area": "A",
+  "target": "Short",
+  "from": "Lower Tunnel",
+  "to": {
+   "x": 649.4,
+   "y": 394.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 444.3,
+   "y": 422.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in door frame",
+  "aimText": "Aim at corner of box",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.0,
+   "throw": 5.4,
+   "result": 7.9
+  },
+  "airTime": 1.8,
+  "setpos": "setpos -520.888062 1382.028320 -48.270035;setang -6.076642 -2.054506 0.000000",
+  "purpose": "Clears Short from Lower Tunnel before a Catwalk take.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-molotov-OgigK61NYl/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-molotov-OgigK61NYl/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-molotov-OgigK61NYl/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-molotov-OgigK61NYl/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-molotov-OgigK61NYl/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/molotovs/short-from-lower-tunnel",
+   "published": "2023-09-09",
+   "updated": "2024-01-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "dust2-molotov-back-plat-from-upper-tunnels",
+  "map": "dust2",
+  "type": "molotov",
+  "side": "t",
+  "area": "B",
+  "target": "Back Plat",
+  "from": "Upper Tunnels",
+  "to": {
+   "x": 101.8,
+   "y": 43.8,
+   "level": "upper"
+  },
+  "start": {
+   "x": 122.5,
+   "y": 499.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Align to dirt and wood",
+  "throwText": "Run + Left click throw, release on 3rd footstep",
+  "technique": "Left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.5,
+   "throw": 10.2,
+   "result": 13.9
+  },
+  "airTime": 2,
+  "setpos": "setpos -1936.968750 1042.031250 97.756500;setang -15.877525 94.012520 0.000000",
+  "purpose": "Clears Back Plat for a B hit.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-molotov-kPIvLos51d/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-molotov-kPIvLos51d/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-molotov-kPIvLos51d/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-molotov-kPIvLos51d/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-molotov-kPIvLos51d/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/molotovs/back-plat-from-upper-tunnels",
+   "published": "2023-09-12",
+   "updated": "2024-01-19",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "dust2-molotov-xbox-from-suicide-pro",
+  "map": "dust2",
+  "type": "molotov",
+  "side": "t",
+  "area": "Mid",
+  "target": "Xbox",
+  "from": "Suicide",
+  "to": {
+   "x": 530.9,
+   "y": 400.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 449.0,
+   "y": 811.5,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward 1 to 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward 1 to 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -500.60 -331.39 0.39;setang -15.53 78.98 0",
+  "purpose": "Burns the Xbox area early so CTs cannot take Catwalk or mid.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/edd0323f-1e43-42e8-b77a-b73caa990f2f.mp4?v=1795764250",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/edd0323f-1e43-42e8-b77a-b73caa990f2f.webp?v=6fbf7410",
+   "aimImage": "https://media.smokes.fyi/povs/edd0323f-1e43-42e8-b77a-b73caa990f2f.webp?v=6fbf7410"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_dust2&lineup=edd0323f-1e43-42e8-b77a-b73caa990f2f",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 623,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_dust2&lineup=edd0323f-1e43-42e8-b77a-b73caa990f2f",
+    "text": "623 throws in pro matches by 59 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "dust2-molotov-a-site-from-ct-spawn",
+  "map": "dust2",
+  "type": "molotov",
+  "side": "ct",
+  "area": "A",
+  "target": "A Site",
+  "from": "CT Spawn",
+  "to": {
+   "x": 823.7,
+   "y": 177.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 682.4,
+   "y": 265.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at frame",
+  "aimText": "Aim at tip of building",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.6,
+   "aim": 3.9,
+   "throw": 7.2,
+   "result": 9.5
+  },
+  "airTime": 1.7,
+  "setpos": "setpos 526.742676 2072.028320 -52.278702;setang -23.171230 31.832676 0.000000",
+  "purpose": "Denies the A plant or clears default for a retake.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-molotov-flRAehR8VZ/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-molotov-flRAehR8VZ/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-molotov-flRAehR8VZ/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-molotov-flRAehR8VZ/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-molotov-flRAehR8VZ/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/molotovs/a-site-from-ct-spawn",
+   "published": "2023-09-09",
+   "updated": "2024-01-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "dust2-molotov-blue-from-long-corner-pro",
+  "map": "dust2",
+  "type": "molotov",
+  "side": "ct",
+  "area": "A",
+  "target": "Blue",
+  "from": "Long Corner",
+  "to": {
+   "x": 699.5,
+   "y": 491.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 893.5,
+   "y": 408.7,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward about 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward about 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 1455.40 1440.74 -10.11;setang -12.62 -132.59 0",
+  "purpose": "Burns the Blue side of Long to stop T leaving Doors.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/89ac53d9-35f4-4b77-92df-11ef16f2173c.mp4?v=1795522068",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/89ac53d9-35f4-4b77-92df-11ef16f2173c.webp?v=266d1852",
+   "aimImage": "https://media.smokes.fyi/povs/89ac53d9-35f4-4b77-92df-11ef16f2173c.webp?v=266d1852"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_dust2&lineup=89ac53d9-35f4-4b77-92df-11ef16f2173c",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 214,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_dust2&lineup=89ac53d9-35f4-4b77-92df-11ef16f2173c",
+    "text": "214 throws in pro matches by 52 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "dust2-molotov-b-tunnels-from-ct-mid-pro",
+  "map": "dust2",
+  "type": "molotov",
+  "side": "ct",
+  "area": "B",
+  "target": "B Tunnels",
+  "from": "CT Mid",
+  "to": {
+   "x": 110.7,
+   "y": 367.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 339.4,
+   "y": 187.6,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward about 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward about 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -982.76 2413.43 -7.45;setang -13.5 -147.39 0",
+  "purpose": "Burns the Tunnel exit and delays a B hit.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/f9660079-0a25-4e93-98c9-7680b78680ea.mp4?v=1795521236",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/f9660079-0a25-4e93-98c9-7680b78680ea.webp?v=ef814959",
+   "aimImage": "https://media.smokes.fyi/povs/f9660079-0a25-4e93-98c9-7680b78680ea.webp?v=ef814959"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_dust2&lineup=f9660079-0a25-4e93-98c9-7680b78680ea",
+   "published": "2026-11-14",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 316,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_dust2&lineup=f9660079-0a25-4e93-98c9-7680b78680ea",
+    "text": "316 throws in pro matches by 64 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "dust2-molotov-under-b-window-from-scaffolding",
+  "map": "dust2",
+  "type": "molotov",
+  "side": "ct",
+  "area": "B",
+  "target": "Under B Window",
+  "from": "Scaffolding",
+  "to": {
+   "x": 224.7,
+   "y": 113.8,
+   "level": "upper"
+  },
+  "start": {
+   "x": 273.2,
+   "y": 150.7,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at middle of shadow",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.0,
+   "throw": 8.8,
+   "result": 11.5
+  },
+  "airTime": 2,
+  "setpos": "setpos -1273.968750 2575.968750 128.820557;setang 0.807917 10.789516 0.000000",
+  "purpose": "Clears the spot under B Window for a retake.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-molotov-LqvfCjoIgj/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-molotov-LqvfCjoIgj/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-molotov-LqvfCjoIgj/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-molotov-LqvfCjoIgj/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-molotov-LqvfCjoIgj/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/molotovs/under-b-window-from-scaffolding",
+   "published": "2023-09-09",
+   "updated": "2024-01-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "dust2-molotov-catwalk-from-mid-doors",
+  "map": "dust2",
+  "type": "molotov",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Catwalk",
+  "from": "Mid Doors",
+  "to": {
+   "x": 517.0,
+   "y": 445.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 500.0,
+   "y": 333.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at corner on door",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.7,
+   "aim": 4.6,
+   "throw": 7.2,
+   "result": 9.9
+  },
+  "airTime": 2,
+  "setpos": "setpos -276.031250 1772.968750 -42.401443;setang -13.207148 -138.329758 0.000000",
+  "purpose": "Stops a fast Catwalk push.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-molotov-XvKJUZZRT2/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-molotov-XvKJUZZRT2/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-molotov-XvKJUZZRT2/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-molotov-XvKJUZZRT2/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-molotov-XvKJUZZRT2/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/molotovs/catwalk-from-mid-doors",
+   "published": "2023-09-09",
+   "updated": "2024-01-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "dust2-flash-a-long-from-outside-long",
+  "map": "dust2",
+  "type": "flash",
+  "side": "t",
+  "area": "A",
+  "target": "A Long",
+  "from": "Outside Long",
+  "to": {
+   "x": 803.7,
+   "y": 654.4,
+   "level": "upper"
+  },
+  "start": {
+   "x": 645.4,
+   "y": 823.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at edge of wall",
+  "aimText": "Aim at bottom left of palm tree",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.6,
+   "aim": 3.8,
+   "throw": 7.6,
+   "result": null
+  },
+  "airTime": 1.6,
+  "setpos": "setpos 363.968750 -383.960327 66.726570;setang -7.039104 49.579628 0.000000",
+  "purpose": "Blinds CTs on Long before T goes through the doors.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-flashbang-fxo3zoHNk1/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-flashbang-fxo3zoHNk1/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-flashbang-fxo3zoHNk1/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-flashbang-fxo3zoHNk1/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-flashbang-fxo3zoHNk1/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/flashbangs/a-long-from-outside-long",
+   "published": "2023-09-08",
+   "updated": "2023-11-10",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
+  }
+ },
+ {
+  "id": "dust2-flash-a-site-from-a-short",
+  "map": "dust2",
+  "type": "flash",
+  "side": "t",
+  "area": "A",
+  "target": "A Site",
+  "from": "A Short",
+  "to": {
+   "x": 731.3,
+   "y": 236.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 620.8,
+   "y": 391.6,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at edge of wall",
+  "aimText": "Aim at bottom tip of lamp",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.6,
+   "aim": 3.3,
+   "throw": 7.2,
+   "result": null
+  },
+  "airTime": 1.6,
+  "setpos": "setpos 255.464340 1515.969482 65.383614;setang -28.613382 61.013706 0.000000",
+  "purpose": "Entry flash over the A site for a team coming from Short.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-flashbang-1H3gN2pWsa/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-flashbang-1H3gN2pWsa/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-flashbang-1H3gN2pWsa/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-flashbang-1H3gN2pWsa/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-flashbang-1H3gN2pWsa/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/flashbangs/a-site-from-a-short",
+   "published": "2023-09-07",
+   "updated": "2023-11-10",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
+  }
+ },
+ {
+  "id": "dust2-flash-a-site-from-short",
+  "map": "dust2",
+  "type": "flash",
+  "side": "t",
+  "area": "A",
+  "target": "A Site",
+  "from": "Short",
+  "to": {
+   "x": 617.0,
+   "y": 153.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 674.1,
+   "y": 294.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Align to left edge of pillar and top of roof",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.6,
+   "aim": 4.5,
+   "throw": 9.2,
+   "result": null
+  },
+  "airTime": 1.6,
+  "setpos": "setpos 489.969879 1943.968750 160.050995;setang -28.848478 112.415390 0.000000",
+  "purpose": "Second entry flash over the A site, from a corner on Short.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-flashbang-RjWY4iDvQy/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-flashbang-RjWY4iDvQy/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-flashbang-RjWY4iDvQy/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-flashbang-RjWY4iDvQy/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-flashbang-RjWY4iDvQy/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/flashbangs/a-site-from-short",
+   "published": "2023-09-08",
+   "updated": "2023-11-10",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
+  }
+ },
+ {
+  "id": "dust2-flash-pit-from-outside-long-pro",
+  "map": "dust2",
+  "type": "flash",
+  "side": "t",
+  "area": "A",
+  "target": "Pit",
+  "from": "Outside Long",
+  "to": {
+   "x": 794.1,
+   "y": 629.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 645.4,
+   "y": 824.1,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Tap W just before the jump, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Tap W just before the jump",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 363.96 -387.19 8.38;setang -6.56 52.21 0",
+  "purpose": "Blinds Pit and Corner before T leaves Long Doors.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/5cf4d2c2-8c06-4227-b5af-b3d0357f4a3c.mp4?v=1795521011",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/5cf4d2c2-8c06-4227-b5af-b3d0357f4a3c.webp?v=8e36aa71",
+   "aimImage": "https://media.smokes.fyi/povs/5cf4d2c2-8c06-4227-b5af-b3d0357f4a3c.webp?v=8e36aa71"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_dust2&lineup=5cf4d2c2-8c06-4227-b5af-b3d0357f4a3c",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 712,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_dust2&lineup=5cf4d2c2-8c06-4227-b5af-b3d0357f4a3c",
+    "text": "712 throws in pro matches by 63 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "dust2-flash-b-plat-from-upper-tunnels-pro",
+  "map": "dust2",
+  "type": "flash",
+  "side": "t",
+  "area": "B",
+  "target": "B Plat",
+  "from": "Upper Tunnels",
+  "to": {
+   "x": 69.3,
+   "y": 200.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 131.3,
+   "y": 465.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward about 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward about 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -1898.18 1192.99 31.10;setang -10.87 101.95 0",
+  "purpose": "Blinds the B Plat side before T leaves Tunnels.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/28278a48-e9ee-49f3-abea-2dd6b9e06e76.mp4?v=1795764400",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/28278a48-e9ee-49f3-abea-2dd6b9e06e76.webp?v=819f2f21",
+   "aimImage": "https://media.smokes.fyi/povs/28278a48-e9ee-49f3-abea-2dd6b9e06e76.webp?v=819f2f21"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_dust2&lineup=28278a48-e9ee-49f3-abea-2dd6b9e06e76",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 160,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_dust2&lineup=28278a48-e9ee-49f3-abea-2dd6b9e06e76",
+    "text": "160 throws in pro matches by 47 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "dust2-flash-b-site-from-upper-tunnels-b",
+  "map": "dust2",
+  "type": "flash",
+  "side": "t",
+  "area": "B",
+  "target": "B Site",
+  "from": "Upper Tunnels",
+  "to": {
+   "x": 109.4,
+   "y": 313.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 163.7,
+   "y": 494.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at bricks",
+  "aimText": "Aim at top right of arch",
+  "throwText": "Run + Left click throw",
+  "technique": "Left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.8,
+   "aim": 5.0,
+   "throw": 8.5,
+   "result": null
+  },
+  "airTime": 1.6,
+  "setpos": "setpos -1755.888306 1064.031250 96.814697;setang -19.773165 117.607086 0.000000",
+  "purpose": "Blinds the B anchor as T leaves Upper Tunnels.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-flashbang-la4c2Ujuhf/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-flashbang-la4c2Ujuhf/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-flashbang-la4c2Ujuhf/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-flashbang-la4c2Ujuhf/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-flashbang-la4c2Ujuhf/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/flashbangs/b-site-from-upper-tunnels-b",
+   "published": "2023-09-07",
+   "updated": "2024-05-07",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "dust2-flash-mid-doors-from-xbox",
+  "map": "dust2",
+  "type": "flash",
+  "side": "t",
+  "area": "Mid",
+  "target": "Mid Doors",
+  "from": "Xbox",
+  "to": {
+   "x": 465.6,
+   "y": 359.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 500.2,
+   "y": 430.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at box corner",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.6,
+   "aim": 2.8,
+   "throw": 5.5,
+   "result": null
+  },
+  "airTime": 1.6,
+  "setpos": "setpos -275.028809 1343.400635 -58.953842;setang -36.408710 61.362038 0.000000",
+  "purpose": "Pops at Mid Doors for a T peek from Xbox.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-flashbang-zEshp8bhmP/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-flashbang-zEshp8bhmP/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-flashbang-zEshp8bhmP/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-flashbang-zEshp8bhmP/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-flashbang-zEshp8bhmP/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/flashbangs/mid-doors-from-xbox",
+   "published": "2023-09-08",
+   "updated": "2023-11-10",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
+  }
+ },
+ {
+  "id": "dust2-flash-a-long-from-ct-cross",
+  "map": "dust2",
+  "type": "flash",
+  "side": "ct",
+  "area": "A",
+  "target": "A Long",
+  "from": "CT Cross",
+  "to": {
+   "x": 869.4,
+   "y": 272.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 804.2,
+   "y": 272.9,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand to right of street sign",
+  "aimText": "Aim at middle of line/wire cover",
+  "throwText": "Run + Left click throw",
+  "technique": "Left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.7,
+   "aim": 5.3,
+   "throw": 9.8,
+   "result": null
+  },
+  "airTime": 1.6,
+  "setpos": "setpos 1062.572021 2038.028687 65.760681;setang -42.486073 -177.904205 0.000000",
+  "purpose": "Helps CT take the Long fight from Cross.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-flashbang-zGlAo2SYvZ/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-flashbang-zGlAo2SYvZ/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-flashbang-zGlAo2SYvZ/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-flashbang-zGlAo2SYvZ/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-flashbang-zGlAo2SYvZ/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/flashbangs/a-long-from-ct-cross",
+   "published": "2023-09-08",
+   "updated": "2023-11-10",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "dust2-flash-long-corner-from-cross-pro",
+  "map": "dust2",
+  "type": "flash",
+  "side": "ct",
+  "area": "A",
+  "target": "Long Corner",
+  "from": "Cross",
+  "to": {
+   "x": 870.9,
+   "y": 440.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 848.2,
+   "y": 272.9,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 1256.22 2038.05 2.01;setang -42.5 -81.64 0",
+  "purpose": "Blinds T at Long Corner. The most used flash on Dust II in this source.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/9d9b74af-7ea7-4996-a9e2-2f48f0a3f55e.mp4?v=1795520956",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/9d9b74af-7ea7-4996-a9e2-2f48f0a3f55e.webp?v=d1a91907",
+   "aimImage": "https://media.smokes.fyi/povs/9d9b74af-7ea7-4996-a9e2-2f48f0a3f55e.webp?v=d1a91907"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_dust2&lineup=9d9b74af-7ea7-4996-a9e2-2f48f0a3f55e",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 865,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_dust2&lineup=9d9b74af-7ea7-4996-a9e2-2f48f0a3f55e",
+    "text": "865 throws in pro matches by 58 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "dust2-flash-pit-from-cross-pro",
+  "map": "dust2",
+  "type": "flash",
+  "side": "ct",
+  "area": "A",
+  "target": "Pit",
+  "from": "Cross",
+  "to": {
+   "x": 920.0,
+   "y": 497.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 847.2,
+   "y": 272.5,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 1251.83 2039.79 1.95;setang -12.38 -73.2 0",
+  "purpose": "Blinds T holding Pit for a CT retake of Long.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/57f961ba-7471-4640-b3dc-dd78ecd6972a.mp4?v=1795521904",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/57f961ba-7471-4640-b3dc-dd78ecd6972a.webp?v=f80dd849",
+   "aimImage": "https://media.smokes.fyi/povs/57f961ba-7471-4640-b3dc-dd78ecd6972a.webp?v=f80dd849"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_dust2&lineup=57f961ba-7471-4640-b3dc-dd78ecd6972a",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 209,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_dust2&lineup=57f961ba-7471-4640-b3dc-dd78ecd6972a",
+    "text": "209 throws in pro matches by 51 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "dust2-flash-b-site-from-ct-mid",
+  "map": "dust2",
+  "type": "flash",
+  "side": "ct",
+  "area": "B",
+  "target": "B Site",
+  "from": "CT Mid",
+  "to": {
+   "x": 228.5,
+   "y": 239.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 433.2,
+   "y": 263.5,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at edge of wall",
+  "aimText": "Align to door gap and wire",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.6,
+   "aim": 3.5,
+   "throw": 9.7,
+   "result": null
+  },
+  "airTime": 1.6,
+  "setpos": "setpos -569.968811 2079.815674 -55.366653;setang -35.947418 170.926895 0.000000",
+  "purpose": "Blinds the B site for a retake through Doors or Window.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-flashbang-hvcI73urxV/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-flashbang-hvcI73urxV/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-flashbang-hvcI73urxV/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-flashbang-hvcI73urxV/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-flashbang-hvcI73urxV/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/flashbangs/b-site-from-ct-mid",
+   "published": "2023-09-06",
+   "updated": "2023-11-10",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
+  }
+ },
+ {
+  "id": "dust2-he-back-plat-from-upper-tunnels",
+  "map": "dust2",
+  "type": "he",
+  "side": "t",
+  "area": "B",
+  "target": "Back Plat",
+  "from": "Upper Tunnels",
+  "to": {
+   "x": 98.0,
+   "y": 41.8,
+   "level": "upper"
+  },
+  "start": {
+   "x": 122.5,
+   "y": 499.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Align to dirt and top of light",
+  "throwText": "Run + Left click throw",
+  "technique": "Left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.6,
+   "aim": 5.0,
+   "throw": 12.8,
+   "result": null
+  },
+  "airTime": 1.7,
+  "setpos": "setpos -1936.912354 1042.031250 97.757339;setang -14.833755 93.931503 0.000000",
+  "purpose": "Damages a player on Back Plat.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-he-t27wNMjp7J/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-he-t27wNMjp7J/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-he-t27wNMjp7J/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-he-t27wNMjp7J/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-he-t27wNMjp7J/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/hegrenades/back-plat-from-upper-tunnels",
+   "published": "2023-09-09",
+   "updated": "2024-01-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "dust2-he-mid-doors-from-xbox",
+  "map": "dust2",
+  "type": "he",
+  "side": "t",
+  "area": "Mid",
+  "target": "Mid Doors",
+  "from": "Xbox",
+  "to": {
+   "x": 464.6,
+   "y": 370.4,
+   "level": "upper"
+  },
+  "start": {
+   "x": 500.2,
+   "y": 430.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at box corner",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.6,
+   "aim": 3.4,
+   "throw": 6.2,
+   "result": null
+  },
+  "airTime": 1.7,
+  "setpos": "setpos -275.031250 1345.404907 -58.621597;setang -37.308636 59.882946 0.000000",
+  "purpose": "Damages CTs crossing behind Mid Doors.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-he-ja63UffcqG/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-he-ja63UffcqG/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-he-ja63UffcqG/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-he-ja63UffcqG/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-he-ja63UffcqG/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/hegrenades/mid-doors-from-xbox",
+   "published": "2023-09-09",
+   "updated": "2024-06-28",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "dust2-he-long-doors-from-long-corner-pro",
+  "map": "dust2",
+  "type": "he",
+  "side": "ct",
+  "area": "A",
+  "target": "Long Doors",
+  "from": "Long Corner",
+  "to": {
+   "x": 716.6,
+   "y": 623.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 880.2,
+   "y": 436.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward 1 to 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward 1 to 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 1397.05 1317.28 -8.79;setang -8.65 -142.08 0",
+  "purpose": "Damages T players coming through Long Doors.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/7b817530-de52-472e-9450-2d3c1db78f71.mp4?v=1795522240",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/7b817530-de52-472e-9450-2d3c1db78f71.webp?v=806d8b2b",
+   "aimImage": "https://media.smokes.fyi/povs/7b817530-de52-472e-9450-2d3c1db78f71.webp?v=806d8b2b"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_dust2&lineup=7b817530-de52-472e-9450-2d3c1db78f71",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 164,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_dust2&lineup=7b817530-de52-472e-9450-2d3c1db78f71",
+    "text": "164 throws in pro matches by 60 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "dust2-he-b-main-from-b-site",
+  "map": "dust2",
+  "type": "he",
+  "side": "ct",
+  "area": "B",
+  "target": "B Main",
+  "from": "B Site",
+  "to": {
+   "x": 110.4,
+   "y": 398.8,
+   "level": "upper"
+  },
+  "start": {
+   "x": 184.8,
+   "y": 114.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand next to box",
+  "aimText": "Aim above top of door arch",
+  "throwText": "Run + Left click throw",
+  "technique": "Left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 1.5,
+   "aim": 6.5,
+   "throw": 11.1,
+   "result": null
+  },
+  "airTime": 1.7,
+  "setpos": "setpos -1662.777588 2737.276855 74.789261;setang -12.276122 -108.706360 0.000000",
+  "purpose": "Damages a group waiting in B Tunnels.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/dust2-he-H8IQJi6tVb/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/dust2-he-H8IQJi6tVb/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/dust2-he-H8IQJi6tVb/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/dust2-he-H8IQJi6tVb/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/dust2-he-H8IQJi6tVb/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/dust2/hegrenades/b-main-from-b-site",
+   "published": "2023-09-09",
+   "updated": "2024-01-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "I found no patch note that changes this area after the video was published. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "dust2-he-lower-tunnels-from-a-short-pro",
+  "map": "dust2",
+  "type": "he",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Lower Tunnels",
+  "from": "A Short",
+  "to": {
+   "x": 330.5,
+   "y": 420.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 648.3,
+   "y": 387.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Walk forward about 1 step, then left-click.",
+  "technique": "Left click",
+  "movement": "Walk forward about 1 step",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 376.73 1532.89 2.51;setang 2.44 -174.02 0",
+  "purpose": "Damages T players in Lower Tunnels.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/d87dcf8b-439e-4a5c-a3a7-71cfce2d4ad9.mp4?v=1795522164",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/d87dcf8b-439e-4a5c-a3a7-71cfce2d4ad9.webp?v=f3347690",
+   "aimImage": "https://media.smokes.fyi/povs/d87dcf8b-439e-4a5c-a3a7-71cfce2d4ad9.webp?v=f3347690"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_dust2&lineup=d87dcf8b-439e-4a5c-a3a7-71cfce2d4ad9",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 187,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_dust2&lineup=d87dcf8b-439e-4a5c-a3a7-71cfce2d4ad9",
+    "text": "187 throws in pro matches by 51 teams, including AURORA, B8, FALCONS, FAZE (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "dust2-he-mid-doors-from-ct-mid-pro",
+  "map": "dust2",
+  "type": "he",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Mid Doors",
+  "from": "CT Mid",
+  "to": {
+   "x": 470.2,
+   "y": 372.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 542.4,
+   "y": 236.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward about 2 steps, then left + right-click.",
+  "technique": "Left + right click",
+  "movement": "Run forward about 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -89.51 2200.41 -126.48;setang -29.27 -137.3 0",
+  "purpose": "Damages T players crossing at Mid Doors and Xbox.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/cf7eb09c-91ac-4a69-bc3d-bf5efabafff1.mp4?v=1795521035",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/cf7eb09c-91ac-4a69-bc3d-bf5efabafff1.webp?v=75be6176",
+   "aimImage": "https://media.smokes.fyi/povs/cf7eb09c-91ac-4a69-bc3d-bf5efabafff1.webp?v=75be6176"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_dust2&lineup=cf7eb09c-91ac-4a69-bc3d-bf5efabafff1",
+   "published": "2026-11-14",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 652,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_dust2&lineup=cf7eb09c-91ac-4a69-bc3d-bf5efabafff1",
+    "text": "652 throws in pro matches by 51 teams, including B8, FALCONS, FAZE, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ }
+]

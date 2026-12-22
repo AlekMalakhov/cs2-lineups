@@ -1,0 +1,472 @@
+[
+ {
+  "id": "back-plat",
+  "name": "Back Plat",
+  "aliases": [],
+  "area": "B",
+  "level": "upper",
+  "x": 99,
+  "y": 40,
+  "major": true
+ },
+ {
+  "id": "back-site-b",
+  "name": "Back Site (B)",
+  "aliases": [],
+  "area": "B",
+  "level": "upper",
+  "x": 196,
+  "y": 90,
+  "major": false
+ },
+ {
+  "id": "b-plat",
+  "name": "B Plat",
+  "aliases": [
+   "Platform"
+  ],
+  "area": "B",
+  "level": "upper",
+  "x": 125,
+  "y": 136,
+  "major": true
+ },
+ {
+  "id": "b-window",
+  "name": "B Window",
+  "aliases": [
+   "Window"
+  ],
+  "area": "B",
+  "level": "upper",
+  "x": 264,
+  "y": 132,
+  "major": true
+ },
+ {
+  "id": "scaffolding",
+  "name": "Scaffolding",
+  "aliases": [],
+  "area": "CT",
+  "level": "upper",
+  "x": 317,
+  "y": 130,
+  "major": false
+ },
+ {
+  "id": "big-box",
+  "name": "Big Box",
+  "aliases": [],
+  "area": "B",
+  "level": "upper",
+  "x": 153,
+  "y": 198,
+  "major": false
+ },
+ {
+  "id": "b-doors",
+  "name": "B Doors",
+  "aliases": [],
+  "area": "B",
+  "level": "upper",
+  "x": 264,
+  "y": 235,
+  "major": true
+ },
+ {
+  "id": "ct-mid",
+  "name": "CT Mid",
+  "aliases": [],
+  "area": "CT",
+  "level": "upper",
+  "x": 401,
+  "y": 224,
+  "major": true
+ },
+ {
+  "id": "fence",
+  "name": "Fence",
+  "aliases": [],
+  "area": "B",
+  "level": "upper",
+  "x": 74,
+  "y": 239,
+  "major": false
+ },
+ {
+  "id": "b-car",
+  "name": "B Car",
+  "aliases": [
+   "Car"
+  ],
+  "area": "B",
+  "level": "upper",
+  "x": 200,
+  "y": 310,
+  "major": true
+ },
+ {
+  "id": "closet",
+  "name": "Closet",
+  "aliases": [],
+  "area": "B",
+  "level": "upper",
+  "x": 187,
+  "y": 365,
+  "major": false
+ },
+ {
+  "id": "goose",
+  "name": "Goose",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 815,
+  "y": 53,
+  "major": true
+ },
+ {
+  "id": "barrels",
+  "name": "Barrels",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 860,
+  "y": 87,
+  "major": false
+ },
+ {
+  "id": "ninja",
+  "name": "Ninja",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 680,
+  "y": 111,
+  "major": false
+ },
+ {
+  "id": "a-plat",
+  "name": "A Plat",
+  "aliases": [
+   "A default",
+   "Default"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 732,
+  "y": 149,
+  "major": true
+ },
+ {
+  "id": "a-ramp",
+  "name": "A Ramp",
+  "aliases": [
+   "Ramp"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 892,
+  "y": 160,
+  "major": true
+ },
+ {
+  "id": "elevator",
+  "name": "Elevator",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 770,
+  "y": 201,
+  "major": false
+ },
+ {
+  "id": "cross",
+  "name": "Cross",
+  "aliases": [
+   "A cross"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 836,
+  "y": 245,
+  "major": true
+ },
+ {
+  "id": "a-car",
+  "name": "A Car",
+  "aliases": [
+   "Car"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 943,
+  "y": 277,
+  "major": true
+ },
+ {
+  "id": "a-short",
+  "name": "A Short",
+  "aliases": [
+   "Short"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 644,
+  "y": 278,
+  "major": true
+ },
+ {
+  "id": "stairs",
+  "name": "Stairs",
+  "aliases": [
+   "Short stairs"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 636,
+  "y": 356,
+  "major": false
+ },
+ {
+  "id": "mid-doors",
+  "name": "Mid Doors",
+  "aliases": [
+   "Doors"
+  ],
+  "area": "Mid",
+  "level": "upper",
+  "x": 467,
+  "y": 369,
+  "major": true
+ },
+ {
+  "id": "xbox",
+  "name": "Xbox",
+  "aliases": [
+   "Box"
+  ],
+  "area": "Mid",
+  "level": "upper",
+  "x": 493,
+  "y": 410,
+  "major": true
+ },
+ {
+  "id": "lower-tunnels",
+  "name": "Lower Tunnels",
+  "aliases": [
+   "Lower",
+   "Lower B"
+  ],
+  "area": "Mid",
+  "level": "upper",
+  "x": 377,
+  "y": 412,
+  "major": true
+ },
+ {
+  "id": "upper-tunnels",
+  "name": "Upper Tunnels",
+  "aliases": [
+   "Upper",
+   "Upper B"
+  ],
+  "area": "B",
+  "level": "upper",
+  "x": 172,
+  "y": 474,
+  "major": true
+ },
+ {
+  "id": "catwalk",
+  "name": "Catwalk",
+  "aliases": [
+   "Cat",
+   "Short"
+  ],
+  "area": "Mid",
+  "level": "upper",
+  "x": 522,
+  "y": 483,
+  "major": true
+ },
+ {
+  "id": "mid",
+  "name": "Mid",
+  "aliases": [],
+  "area": "Mid",
+  "level": "upper",
+  "x": 471,
+  "y": 508,
+  "major": true
+ },
+ {
+  "id": "a-long",
+  "name": "A Long",
+  "aliases": [
+   "Long"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 883,
+  "y": 361,
+  "major": true
+ },
+ {
+  "id": "long-corner",
+  "name": "Long Corner",
+  "aliases": [
+   "Corner"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 851,
+  "y": 465,
+  "major": true
+ },
+ {
+  "id": "blue",
+  "name": "Blue",
+  "aliases": [
+   "Blue container"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 743,
+  "y": 474,
+  "major": false
+ },
+ {
+  "id": "long-doors",
+  "name": "Long Doors",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 708,
+  "y": 630,
+  "major": true
+ },
+ {
+  "id": "side-pit",
+  "name": "Side Pit",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 804,
+  "y": 628,
+  "major": false
+ },
+ {
+  "id": "pit",
+  "name": "Pit",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 883,
+  "y": 619,
+  "major": true
+ },
+ {
+  "id": "pit-plat",
+  "name": "Pit Plat",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 946,
+  "y": 609,
+  "major": false
+ },
+ {
+  "id": "right-side-mid",
+  "name": "Right Side Mid",
+  "aliases": [],
+  "area": "Mid",
+  "level": "upper",
+  "x": 414,
+  "y": 641,
+  "major": false
+ },
+ {
+  "id": "top-mid",
+  "name": "Top Mid",
+  "aliases": [],
+  "area": "Mid",
+  "level": "upper",
+  "x": 542,
+  "y": 647,
+  "major": true
+ },
+ {
+  "id": "outside-long",
+  "name": "Outside Long",
+  "aliases": [],
+  "area": "T",
+  "level": "upper",
+  "x": 698,
+  "y": 711,
+  "major": true
+ },
+ {
+  "id": "outside-tunnels",
+  "name": "Outside Tunnels",
+  "aliases": [],
+  "area": "T",
+  "level": "upper",
+  "x": 187,
+  "y": 649,
+  "major": true
+ },
+ {
+  "id": "suicide",
+  "name": "Suicide",
+  "aliases": [],
+  "area": "Mid",
+  "level": "upper",
+  "x": 463,
+  "y": 765,
+  "major": false
+ },
+ {
+  "id": "t-ramp",
+  "name": "T Ramp",
+  "aliases": [],
+  "area": "T",
+  "level": "upper",
+  "x": 123,
+  "y": 822,
+  "major": false
+ },
+ {
+  "id": "t-plat",
+  "name": "T Plat",
+  "aliases": [
+   "Soccer"
+  ],
+  "area": "T",
+  "level": "upper",
+  "x": 251,
+  "y": 822,
+  "major": false
+ },
+ {
+  "id": "t-spawn",
+  "name": "T Spawn",
+  "aliases": [],
+  "area": "T",
+  "level": "upper",
+  "x": 392,
+  "y": 916,
+  "major": true
+ },
+ {
+  "id": "ct-spawn",
+  "name": "CT Spawn",
+  "aliases": [],
+  "area": "CT",
+  "level": "upper",
+  "x": 595,
+  "y": 207,
+  "major": true
+ }
+]

@@ -1,0 +1,437 @@
+[
+ {
+  "id": "temple",
+  "name": "Temple",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 354,
+  "y": 158,
+  "major": true
+ },
+ {
+  "id": "plat",
+  "name": "Plat",
+  "aliases": [
+   "Platform"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 178,
+  "y": 204,
+  "major": false
+ },
+ {
+  "id": "back-site-a",
+  "name": "Back Site (A)",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 248,
+  "y": 202,
+  "major": false
+ },
+ {
+  "id": "ct-lane",
+  "name": "CT Lane",
+  "aliases": [],
+  "area": "CT",
+  "level": "upper",
+  "x": 413,
+  "y": 218,
+  "major": false
+ },
+ {
+  "id": "big-box",
+  "name": "Big Box",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 232,
+  "y": 258,
+  "major": true
+ },
+ {
+  "id": "triple",
+  "name": "Triple",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 347,
+  "y": 271,
+  "major": true
+ },
+ {
+  "id": "boost-a",
+  "name": "Boost (A)",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 228,
+  "y": 344,
+  "major": false
+ },
+ {
+  "id": "a-main",
+  "name": "A Main",
+  "aliases": [
+   "Main"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 183,
+  "y": 403,
+  "major": true
+ },
+ {
+  "id": "a-long",
+  "name": "A Long",
+  "aliases": [
+   "Main hall"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 202,
+  "y": 464,
+  "major": true
+ },
+ {
+  "id": "donut",
+  "name": "Donut",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 317,
+  "y": 467,
+  "major": true
+ },
+ {
+  "id": "outside-a",
+  "name": "Outside A",
+  "aliases": [],
+  "area": "T",
+  "level": "upper",
+  "x": 237,
+  "y": 622,
+  "major": true
+ },
+ {
+  "id": "split",
+  "name": "Split",
+  "aliases": [],
+  "area": "T",
+  "level": "upper",
+  "x": 314,
+  "y": 683,
+  "major": false
+ },
+ {
+  "id": "t-stairs",
+  "name": "T Stairs",
+  "aliases": [],
+  "area": "T",
+  "level": "upper",
+  "x": 424,
+  "y": 758,
+  "major": true
+ },
+ {
+  "id": "ct-connector",
+  "name": "CT Connector",
+  "aliases": [
+   "Connector"
+  ],
+  "area": "CT",
+  "level": "upper",
+  "x": 515,
+  "y": 273,
+  "major": false
+ },
+ {
+  "id": "red-room",
+  "name": "Red Room",
+  "aliases": [
+   "House",
+   "Red"
+  ],
+  "area": "Mid",
+  "level": "upper",
+  "x": 488,
+  "y": 354,
+  "major": true
+ },
+ {
+  "id": "top-mid",
+  "name": "Top Mid",
+  "aliases": [],
+  "area": "Mid",
+  "level": "upper",
+  "x": 488,
+  "y": 419,
+  "major": true
+ },
+ {
+  "id": "cubby-mid",
+  "name": "Cubby (Mid)",
+  "aliases": [],
+  "area": "Mid",
+  "level": "upper",
+  "x": 548,
+  "y": 472,
+  "major": false
+ },
+ {
+  "id": "mid",
+  "name": "Mid",
+  "aliases": [],
+  "area": "Mid",
+  "level": "upper",
+  "x": 494,
+  "y": 531,
+  "major": true
+ },
+ {
+  "id": "elbow",
+  "name": "Elbow",
+  "aliases": [],
+  "area": "Mid",
+  "level": "upper",
+  "x": 395,
+  "y": 574,
+  "major": true
+ },
+ {
+  "id": "bottom-mid",
+  "name": "Bottom Mid",
+  "aliases": [
+   "T mid"
+  ],
+  "area": "Mid",
+  "level": "upper",
+  "x": 438,
+  "y": 580,
+  "major": true
+ },
+ {
+  "id": "xbox",
+  "name": "Xbox",
+  "aliases": [],
+  "area": "Mid",
+  "level": "upper",
+  "x": 524,
+  "y": 585,
+  "major": false
+ },
+ {
+  "id": "catwalk",
+  "name": "Catwalk",
+  "aliases": [
+   "Cat",
+   "Window"
+  ],
+  "area": "Mid",
+  "level": "upper",
+  "x": 574,
+  "y": 588,
+  "major": true
+ },
+ {
+  "id": "jaguar",
+  "name": "Jaguar",
+  "aliases": [
+   "Lamp room"
+  ],
+  "area": "Mid",
+  "level": "upper",
+  "x": 642,
+  "y": 534,
+  "major": true
+ },
+ {
+  "id": "dark",
+  "name": "Dark",
+  "aliases": [],
+  "area": "B",
+  "level": "upper",
+  "x": 679,
+  "y": 493,
+  "major": false
+ },
+ {
+  "id": "cave",
+  "name": "Cave",
+  "aliases": [
+   "Side room"
+  ],
+  "area": "B",
+  "level": "upper",
+  "x": 679,
+  "y": 419,
+  "major": true
+ },
+ {
+  "id": "cubby-b",
+  "name": "Cubby (B)",
+  "aliases": [],
+  "area": "B",
+  "level": "upper",
+  "x": 727,
+  "y": 496,
+  "major": false
+ },
+ {
+  "id": "wood",
+  "name": "Wood",
+  "aliases": [],
+  "area": "B",
+  "level": "upper",
+  "x": 727,
+  "y": 539,
+  "major": false
+ },
+ {
+  "id": "b-lane",
+  "name": "B Lane",
+  "aliases": [
+   "Construction",
+   "Lane"
+  ],
+  "area": "B",
+  "level": "upper",
+  "x": 697,
+  "y": 595,
+  "major": true
+ },
+ {
+  "id": "back-halls",
+  "name": "Back Halls",
+  "aliases": [
+   "B alley"
+  ],
+  "area": "CT",
+  "level": "upper",
+  "x": 789,
+  "y": 265,
+  "major": false
+ },
+ {
+  "id": "b-short",
+  "name": "B Short",
+  "aliases": [
+   "Short"
+  ],
+  "area": "B",
+  "level": "upper",
+  "x": 725,
+  "y": 319,
+  "major": true
+ },
+ {
+  "id": "b-long",
+  "name": "B Long",
+  "aliases": [
+   "Long"
+  ],
+  "area": "B",
+  "level": "upper",
+  "x": 837,
+  "y": 320,
+  "major": true
+ },
+ {
+  "id": "pillar",
+  "name": "Pillar",
+  "aliases": [],
+  "area": "B",
+  "level": "upper",
+  "x": 751,
+  "y": 421,
+  "major": true
+ },
+ {
+  "id": "b-ramp",
+  "name": "B Ramp",
+  "aliases": [
+   "Ramp"
+  ],
+  "area": "B",
+  "level": "upper",
+  "x": 839,
+  "y": 520,
+  "major": true
+ },
+ {
+  "id": "boost-b",
+  "name": "Boost (B)",
+  "aliases": [],
+  "area": "B",
+  "level": "upper",
+  "x": 816,
+  "y": 560,
+  "major": false
+ },
+ {
+  "id": "b-doors",
+  "name": "B Doors",
+  "aliases": [
+   "Doors"
+  ],
+  "area": "B",
+  "level": "upper",
+  "x": 807,
+  "y": 627,
+  "major": true
+ },
+ {
+  "id": "ruins",
+  "name": "Ruins",
+  "aliases": [
+   "Outside B"
+  ],
+  "area": "T",
+  "level": "upper",
+  "x": 800,
+  "y": 708,
+  "major": true
+ },
+ {
+  "id": "tunnel",
+  "name": "Tunnel",
+  "aliases": [],
+  "area": "T",
+  "level": "upper",
+  "x": 618,
+  "y": 797,
+  "major": true
+ },
+ {
+  "id": "water",
+  "name": "Water",
+  "aliases": [],
+  "area": "T",
+  "level": "upper",
+  "x": 713,
+  "y": 804,
+  "major": true
+ },
+ {
+  "id": "t-spawn",
+  "name": "T Spawn",
+  "aliases": [],
+  "area": "T",
+  "level": "upper",
+  "x": 497,
+  "y": 883,
+  "major": true
+ },
+ {
+  "id": "ct-spawn",
+  "name": "CT Spawn",
+  "aliases": [],
+  "area": "CT",
+  "level": "upper",
+  "x": 518,
+  "y": 153,
+  "major": true
+ }
+]

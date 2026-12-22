@@ -1,0 +1,322 @@
+[
+ {
+  "id": "beach",
+  "name": "Beach",
+  "aliases": [],
+  "area": "CT",
+  "level": "upper",
+  "x": 500,
+  "y": 135,
+  "major": true
+ },
+ {
+  "id": "tunnel",
+  "name": "Tunnel",
+  "aliases": [],
+  "area": "CT",
+  "level": "upper",
+  "x": 612,
+  "y": 252,
+  "major": true
+ },
+ {
+  "id": "heaven-hell",
+  "name": "Heaven / Hell",
+  "aliases": [
+   "Heaven",
+   "Hell"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 716,
+  "y": 219,
+  "major": true
+ },
+ {
+  "id": "back-site-a",
+  "name": "Back Site (A)",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 800,
+  "y": 215,
+  "major": false
+ },
+ {
+  "id": "fountain",
+  "name": "Fountain",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 857,
+  "y": 288,
+  "major": false
+ },
+ {
+  "id": "sniper",
+  "name": "Sniper",
+  "aliases": [
+   "Sniper's nest"
+  ],
+  "area": "CT",
+  "level": "upper",
+  "x": 317,
+  "y": 284,
+  "major": false
+ },
+ {
+  "id": "cave",
+  "name": "Cave",
+  "aliases": [],
+  "area": "B",
+  "level": "upper",
+  "x": 362,
+  "y": 341,
+  "major": false
+ },
+ {
+  "id": "b-connector",
+  "name": "B Connector",
+  "aliases": [
+   "B con"
+  ],
+  "area": "CT",
+  "level": "upper",
+  "x": 517,
+  "y": 335,
+  "major": true
+ },
+ {
+  "id": "ct",
+  "name": "CT",
+  "aliases": [],
+  "area": "CT",
+  "level": "upper",
+  "x": 294,
+  "y": 417,
+  "major": true
+ },
+ {
+  "id": "temple",
+  "name": "Temple",
+  "aliases": [
+   "Palace"
+  ],
+  "area": "B",
+  "level": "upper",
+  "x": 425,
+  "y": 417,
+  "major": true
+ },
+ {
+  "id": "a-connector",
+  "name": "A Connector",
+  "aliases": [
+   "A con",
+   "Camera"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 637,
+  "y": 386,
+  "major": true
+ },
+ {
+  "id": "plat",
+  "name": "Plat",
+  "aliases": [
+   "Platform",
+   "Walkway"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 704,
+  "y": 376,
+  "major": true
+ },
+ {
+  "id": "a-main",
+  "name": "A Main",
+  "aliases": [
+   "Main"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 847,
+  "y": 425,
+  "major": true
+ },
+ {
+  "id": "window",
+  "name": "Window",
+  "aliases": [],
+  "area": "Mid",
+  "level": "upper",
+  "x": 519,
+  "y": 482,
+  "major": true
+ },
+ {
+  "id": "back-site-b",
+  "name": "Back Site (B)",
+  "aliases": [],
+  "area": "B",
+  "level": "upper",
+  "x": 409,
+  "y": 492,
+  "major": true
+ },
+ {
+  "id": "e-box",
+  "name": "E-Box",
+  "aliases": [
+   "Electric box",
+   "Connector (in-game name)"
+  ],
+  "area": "B",
+  "level": "upper",
+  "x": 400,
+  "y": 594,
+  "major": true
+ },
+ {
+  "id": "b-main",
+  "name": "B Main",
+  "aliases": [],
+  "area": "B",
+  "level": "upper",
+  "x": 235,
+  "y": 567,
+  "major": true
+ },
+ {
+  "id": "pillar",
+  "name": "Pillar",
+  "aliases": [],
+  "area": "B",
+  "level": "upper",
+  "x": 309,
+  "y": 567,
+  "major": true
+ },
+ {
+  "id": "b-long",
+  "name": "B Long",
+  "aliases": [],
+  "area": "B",
+  "level": "upper",
+  "x": 284,
+  "y": 643,
+  "major": false
+ },
+ {
+  "id": "ruins",
+  "name": "Ruins",
+  "aliases": [],
+  "area": "T",
+  "level": "upper",
+  "x": 352,
+  "y": 765,
+  "major": true
+ },
+ {
+  "id": "bridge",
+  "name": "Bridge",
+  "aliases": [
+   "Mid"
+  ],
+  "area": "Mid",
+  "level": "upper",
+  "x": 508,
+  "y": 600,
+  "major": true
+ },
+ {
+  "id": "mid-doors",
+  "name": "Mid Doors",
+  "aliases": [
+   "Doors"
+  ],
+  "area": "Mid",
+  "level": "upper",
+  "x": 578,
+  "y": 504,
+  "major": true
+ },
+ {
+  "id": "canals",
+  "name": "Canals",
+  "aliases": [
+   "Canal"
+  ],
+  "area": "Mid",
+  "level": "upper",
+  "x": 582,
+  "y": 600,
+  "major": true
+ },
+ {
+  "id": "water",
+  "name": "Water",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 718,
+  "y": 500,
+  "major": true
+ },
+ {
+  "id": "top-mid",
+  "name": "Top Mid",
+  "aliases": [
+   "T mid"
+  ],
+  "area": "Mid",
+  "level": "upper",
+  "x": 488,
+  "y": 683,
+  "major": true
+ },
+ {
+  "id": "t-stairs",
+  "name": "T Stairs",
+  "aliases": [],
+  "area": "T",
+  "level": "upper",
+  "x": 682,
+  "y": 657,
+  "major": false
+ },
+ {
+  "id": "alley",
+  "name": "Alley",
+  "aliases": [
+   "Street"
+  ],
+  "area": "T",
+  "level": "upper",
+  "x": 639,
+  "y": 755,
+  "major": true
+ },
+ {
+  "id": "t-spawn",
+  "name": "T Spawn",
+  "aliases": [],
+  "area": "T",
+  "level": "upper",
+  "x": 484,
+  "y": 931,
+  "major": true
+ },
+ {
+  "id": "ct-spawn",
+  "name": "CT Spawn",
+  "aliases": [],
+  "area": "CT",
+  "level": "upper",
+  "x": 431,
+  "y": 223,
+  "major": true
+ }
+]

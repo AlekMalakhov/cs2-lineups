@@ -1,0 +1,4192 @@
+[
+ {
+  "id": "inferno-smoke-a-long-from-alt-mid-pro",
+  "map": "inferno",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "A Long",
+  "from": "Alt Mid",
+  "to": {
+   "x": 722.2,
+   "y": 560.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 570.4,
+   "y": 787.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 707.92 11.92 79.95;setang -53.32 48.18 0",
+  "purpose": "Blocks the Long side so the team can cross mid toward Short or the site.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/4942e63d-688e-4027-a8a2-d7cc2b3f0471.mp4?v=1795681818",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/4942e63d-688e-4027-a8a2-d7cc2b3f0471.webp?v=01dcf848",
+   "aimImage": "https://media.smokes.fyi/povs/4942e63d-688e-4027-a8a2-d7cc2b3f0471.webp?v=01dcf848"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_inferno&lineup=4942e63d-688e-4027-a8a2-d7cc2b3f0471",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 124,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=4942e63d-688e-4027-a8a2-d7cc2b3f0471",
+    "text": "124 throws in pro matches by 20 teams, including B8, FALCONS, FURIA, MOUZ (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-smoke-arch-from-alt-mid",
+  "map": "inferno",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "Arch",
+  "from": "Alt Mid",
+  "to": {
+   "x": 797.8,
+   "y": 515.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 590.6,
+   "y": 849.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Crouch, align to left of \"V\" and gutter, uncrouch",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.6,
+   "aim": 4.6,
+   "throw": 13.2,
+   "result": 22.4
+  },
+  "airTime": 8.5,
+  "setpos": "setpos 807.031250 -290.968750 153.034042;setang -55.324913 56.475582 0.000000",
+  "purpose": "Closes Arch and slows CT rotations from spawn during an A execute.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-smoke-ByTtdpC7XM/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-smoke-ByTtdpC7XM/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-smoke-ByTtdpC7XM/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-smoke-ByTtdpC7XM/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-smoke-ByTtdpC7XM/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/smokes/arch-from-alt-mid",
+   "published": "2023-09-16",
+   "updated": "2024-04-21",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
+  }
+ },
+ {
+  "id": "inferno-smoke-arch-from-bottom-mid",
+  "map": "inferno",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "Arch",
+  "from": "Bottom Mid",
+  "to": {
+   "x": 797.8,
+   "y": 515.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 468.0,
+   "y": 701.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at gutter between wire and notch",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.2,
+   "throw": 9.3,
+   "result": 20.2
+  },
+  "airTime": 10.2,
+  "setpos": "setpos 205.968750 434.031250 146.031250;setang -59.160416 20.501640 0.000000",
+  "purpose": "Closes Arch from Bottom Mid, before the team commits to A.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-smoke-jvorlkMg1S/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-smoke-jvorlkMg1S/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-smoke-jvorlkMg1S/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-smoke-jvorlkMg1S/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-smoke-jvorlkMg1S/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/smokes/arch-from-bottom-mid",
+   "published": "2024-04-16",
+   "updated": "2024-04-16",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 45,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=f0a32126-d199-4c75-900f-ff3da5011991",
+    "text": "45 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-smoke-arches-from-mid",
+  "map": "inferno",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "Arches",
+  "from": "Mid",
+  "to": {
+   "x": 719.6,
+   "y": 582.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 598.2,
+   "y": 644.5,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at left of wood/middle of truck",
+  "aimText": "Aim 45° from top of line",
+  "throwText": "Run + Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.6,
+   "aim": 3.9,
+   "throw": 7.2,
+   "result": 12.6
+  },
+  "airTime": 4.2,
+  "setpos": "setpos 844.308533 711.968750 160.031250;setang -7.477009 -44.133900 0.000000",
+  "purpose": "Closes the Long and Arch side so T can cross mid.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-smoke-5qWZ8MUYZh/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-smoke-5qWZ8MUYZh/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-smoke-5qWZ8MUYZh/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-smoke-5qWZ8MUYZh/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-smoke-5qWZ8MUYZh/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/smokes/arches-from-mid",
+   "published": "2023-09-16",
+   "updated": "2024-01-20",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
+  }
+ },
+ {
+  "id": "inferno-smoke-boiler-from-alt-mid",
+  "map": "inferno",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "Boiler",
+  "from": "Alt Mid",
+  "to": {
+   "x": 713.0,
+   "y": 721.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 574.7,
+   "y": 740.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at middle of window",
+  "aimText": "Aim between windows",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.6,
+   "aim": 3.5,
+   "throw": 7.2,
+   "result": 11.8
+  },
+  "airTime": 4,
+  "setpos": "setpos 729.031494 243.912567 155.573914;setang -19.713053 41.695580 0.000000",
+  "purpose": "Covers the area outside Boiler so the team can leave Apartments or cross to Short.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-smoke-M8clAgezGq/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-smoke-M8clAgezGq/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-smoke-M8clAgezGq/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-smoke-M8clAgezGq/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-smoke-M8clAgezGq/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/smokes/boiler-from-alt-mid",
+   "published": "2023-09-16",
+   "updated": "2024-01-20",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
+  }
+ },
+ {
+  "id": "inferno-smoke-library-from-alt-mid",
+  "map": "inferno",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "Library",
+  "from": "Alt Mid",
+  "to": {
+   "x": 935.4,
+   "y": 561.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 590.6,
+   "y": 849.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at top right of door frame",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.6,
+   "aim": 3.9,
+   "throw": 8.6,
+   "result": 17.5
+  },
+  "airTime": 8.2,
+  "setpos": "setpos 807.031250 -290.968750 153.031250;setang -48.684139 40.793961 0.000000",
+  "purpose": "Blocks Library, one of the main angles onto the A site and Long.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-smoke-G1sPcgBbK0/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-smoke-G1sPcgBbK0/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-smoke-G1sPcgBbK0/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-smoke-G1sPcgBbK0/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-smoke-G1sPcgBbK0/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/smokes/library-from-alt-mid",
+   "published": "2023-09-18",
+   "updated": "2024-01-20",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
+  }
+ },
+ {
+  "id": "inferno-smoke-library-from-bottom-mid",
+  "map": "inferno",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "Library",
+  "from": "Bottom Mid",
+  "to": {
+   "x": 935.4,
+   "y": 561.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 468.0,
+   "y": 701.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at gray box on antenna",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.5,
+   "throw": 6.3,
+   "result": 13.5
+  },
+  "airTime": 6.5,
+  "setpos": "setpos 205.968750 434.031250 146.031250;setang -32.961338 18.015720 0.000000",
+  "purpose": "Blocks Library from Bottom Mid for an early A split.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-smoke-zkVzks05M0/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-smoke-zkVzks05M0/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-smoke-zkVzks05M0/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-smoke-zkVzks05M0/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-smoke-zkVzks05M0/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/smokes/library-from-bottom-mid",
+   "published": "2024-05-04",
+   "updated": "2025-02-25",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 104,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=ffd9cd7f-5a48-4b6a-8c11-4aecf9ca67e6",
+    "text": "104 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-smoke-moto-from-alt-mid",
+  "map": "inferno",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "Moto",
+  "from": "Alt Mid",
+  "to": {
+   "x": 894.9,
+   "y": 611.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 574.7,
+   "y": 752.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at right of garage door",
+  "aimText": "Aim at bottom of wood to left of window",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.3,
+   "throw": 9.2,
+   "result": 19.4
+  },
+  "airTime": 9.5,
+  "setpos": "setpos 729.032532 183.914368 154.538345;setang -56.059471 23.410418 0.000000",
+  "purpose": "Blocks Moto so players taking A Short and the site are not shot from the far side.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-smoke-pIccMstcPL/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-smoke-pIccMstcPL/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-smoke-pIccMstcPL/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-smoke-pIccMstcPL/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-smoke-pIccMstcPL/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/smokes/moto-from-alt-mid",
+   "published": "2023-09-15",
+   "updated": "2025-02-25",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "The patch notes after publication do not list this area. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "inferno-smoke-moto-from-boiler",
+  "map": "inferno",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "Moto",
+  "from": "Boiler",
+  "to": {
+   "x": 894.9,
+   "y": 611.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 689.3,
+   "y": 727.1,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at doorframe",
+  "aimText": "Aim at dark spot",
+  "throwText": "Jump + Left+Right click throw",
+  "technique": "Jump throw, left + right click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.8,
+   "throw": 8.4,
+   "result": 14.9
+  },
+  "airTime": 5.8,
+  "setpos": "setpos 1290.793457 307.031342 193.371246;setang -16.204338 25.962173 0.000000",
+  "purpose": "Blocks Moto from the Boiler doorway once T controls Apartments.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-smoke-eDNUDqdPmz/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-smoke-eDNUDqdPmz/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-smoke-eDNUDqdPmz/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-smoke-eDNUDqdPmz/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-smoke-eDNUDqdPmz/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/smokes/moto-from-boiler",
+   "published": "2025-05-07",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Published after the last large change to this area that I found."
+  }
+ },
+ {
+  "id": "inferno-smoke-pit-from-alt-mid",
+  "map": "inferno",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "Pit",
+  "from": "Alt Mid",
+  "to": {
+   "x": 945.8,
+   "y": 812.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 464.3,
+   "y": 830.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim 45° to top right of \"A\"",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.0,
+   "throw": 5.2,
+   "result": 12.6
+  },
+  "airTime": 6.8,
+  "setpos": "setpos 187.968750 -197.968750 131.306793;setang -22.096590 3.939515 0.000000",
+  "purpose": "Covers the site from Pit during an A execute.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-smoke-mTMBhbR0iR/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-smoke-mTMBhbR0iR/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-smoke-mTMBhbR0iR/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-smoke-mTMBhbR0iR/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-smoke-mTMBhbR0iR/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/smokes/pit-from-alt-mid",
+   "published": "2023-09-18",
+   "updated": "2024-06-29",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
+  }
+ },
+ {
+  "id": "inferno-smoke-banana-from-t-spawn-pro",
+  "map": "inferno",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "Banana",
+  "from": "T Spawn",
+  "to": {
+   "x": 463.9,
+   "y": 434.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 146.9,
+   "y": 761.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Tap W just before the jump, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Tap W just before the jump",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -1367.12 141.04 -56.64;setang -46.49 39.05 0",
+  "purpose": "Lands deeper in Banana for a faster early take of the area.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/5b8cca6a-6ead-4626-8cd8-cef0caf71482.mp4?v=1795777114",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/5b8cca6a-6ead-4626-8cd8-cef0caf71482.webp?v=8321bf21",
+   "aimImage": "https://media.smokes.fyi/povs/5b8cca6a-6ead-4626-8cd8-cef0caf71482.webp?v=8321bf21"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_inferno&lineup=5b8cca6a-6ead-4626-8cd8-cef0caf71482",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 162,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=5b8cca6a-6ead-4626-8cd8-cef0caf71482",
+    "text": "162 throws in pro matches by 31 teams, including AURORA, B8, FALCONS, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-smoke-bottom-banana-from-t-spawn-pro",
+  "map": "inferno",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "Bottom Banana",
+  "from": "T Spawn",
+  "to": {
+   "x": 443.5,
+   "y": 534.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 250.6,
+   "y": 697.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -858.97 450.64 -26.10;setang -0.81 31.62 0",
+  "purpose": "Covers the first steps into Banana so T can take the lower half without being seen from the top.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/aac70927-a7c8-4a28-a8ad-a3ea69a59360.mp4?v=1795546157",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/aac70927-a7c8-4a28-a8ad-a3ea69a59360.webp?v=811d7c82",
+   "aimImage": "https://media.smokes.fyi/povs/aac70927-a7c8-4a28-a8ad-a3ea69a59360.webp?v=811d7c82"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_inferno&lineup=aac70927-a7c8-4a28-a8ad-a3ea69a59360",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 218,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=aac70927-a7c8-4a28-a8ad-a3ea69a59360",
+    "text": "218 throws in pro matches by 35 teams, including AURORA, B8, FURIA, G2 (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-smoke-ct-boost-from-logs",
+  "map": "inferno",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "CT Boost",
+  "from": "Logs",
+  "to": {
+   "x": 619.7,
+   "y": 239.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 450.5,
+   "y": 464.5,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Align carefully to left tip and arch",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 5.2,
+   "throw": 11.1,
+   "result": 17.0
+  },
+  "airTime": 5.3,
+  "setpos": "setpos 120.585335 1593.893433 169.637329;setang -33.206631 59.099628 0.000000",
+  "purpose": "Blocks the CT Boost angle over B while the team moves up from Logs.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-smoke-VCVX6g8WOr/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-smoke-VCVX6g8WOr/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-smoke-VCVX6g8WOr/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-smoke-VCVX6g8WOr/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-smoke-VCVX6g8WOr/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/smokes/ct-boost-from-logs",
+   "published": "2024-01-10",
+   "updated": "2024-01-23",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 13,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=95c89ea4-8001-42fa-819d-28943f0ff399",
+    "text": "13 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-smoke-coffins-from-banana-b",
+  "map": "inferno",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "Coffins",
+  "from": "Banana",
+  "to": {
+   "x": 525.4,
+   "y": 141.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 501.3,
+   "y": 450.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim between the two cracks in wall, then a bit right",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.5,
+   "throw": 12.5,
+   "result": 17.5
+  },
+  "airTime": 4.3,
+  "setpos": "setpos 369.498260 1664.064087 196.596329;setang -1.258356 82.267311 0.000000",
+  "purpose": "Blocks Coffins for a B execute. This is a newer lineup, published after the 2025 B changes.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-smoke-vTGxzPpPDo/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-smoke-vTGxzPpPDo/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-smoke-vTGxzPpPDo/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-smoke-vTGxzPpPDo/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-smoke-vTGxzPpPDo/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/smokes/coffins-from-banana-b",
+   "published": "2025-11-05",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Published after the last large change to this area that I found."
+  }
+ },
+ {
+  "id": "inferno-smoke-coffins-from-car-pro",
+  "map": "inferno",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "Coffins",
+  "from": "Car",
+  "to": {
+   "x": 518.0,
+   "y": 137.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 523.7,
+   "y": 378.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then jump and left + right-click.",
+  "technique": "Jump throw, left + right click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 479.03 2016.95 136.17;setang -43.12 86.2 0",
+  "purpose": "Blocks Coffins for a B execute from Car.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/8590d41c-6c2b-4f26-a938-b604c03df096.mp4?v=1795546511",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/8590d41c-6c2b-4f26-a938-b604c03df096.webp?v=b9cd093c",
+   "aimImage": "https://media.smokes.fyi/povs/8590d41c-6c2b-4f26-a938-b604c03df096.webp?v=b9cd093c"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_inferno&lineup=8590d41c-6c2b-4f26-a938-b604c03df096",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 123,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=8590d41c-6c2b-4f26-a938-b604c03df096",
+    "text": "123 throws in pro matches by 34 teams, including AURORA, B8, FALCONS, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-smoke-coffins-from-half-wall-a",
+  "map": "inferno",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "Coffins",
+  "from": "Half Wall",
+  "to": {
+   "x": 525.4,
+   "y": 141.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 512.4,
+   "y": 430.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Crouch, aim in orange of \"B\"",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 2.9,
+   "throw": 6.3,
+   "result": 13.6
+  },
+  "airTime": 6.5,
+  "setpos": "setpos 423.931122 1761.745117 198.031235;setang -18.792429 87.284302 0.000000",
+  "purpose": "Blocks Coffins so players leaving Banana only face the front of the site.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-smoke-Fomlq5TPso/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-smoke-Fomlq5TPso/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-smoke-Fomlq5TPso/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-smoke-Fomlq5TPso/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-smoke-Fomlq5TPso/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/smokes/coffins-from-half-wall-a",
+   "published": "2023-09-15",
+   "updated": "2024-04-10",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 3,
+    "firstBuild": 14176,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=bb9702fc-d92a-4228-a675-cad8d8a3c4e0",
+    "text": "3 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "The same start and aim appear in recent pro match demos. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14176 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-smoke-top-mid-from-t-spawn",
+  "map": "inferno",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "Top Mid",
+  "from": "T Spawn",
+  "to": {
+   "x": 642.3,
+   "y": 682.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 301.4,
+   "y": 671.5,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at railing",
+  "aimText": "Aim at lower flower pot",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.8,
+   "throw": 6.9,
+   "result": 13.7
+  },
+  "airTime": 6.1,
+  "setpos": "setpos -610.028625 579.423340 38.562355;setang -43.230850 -1.628497 0.000000",
+  "purpose": "Gives early cover for a crossing at Top Mid.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-smoke-Yh2HU8M4Vy/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-smoke-Yh2HU8M4Vy/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-smoke-Yh2HU8M4Vy/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-smoke-Yh2HU8M4Vy/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-smoke-Yh2HU8M4Vy/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/smokes/top-mid-from-t-spawn",
+   "published": "2023-09-16",
+   "updated": "2024-01-20",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
+  }
+ },
+ {
+  "id": "inferno-smoke-b-entrance-from-ct",
+  "map": "inferno",
+  "type": "smoke",
+  "side": "ct",
+  "area": "B",
+  "target": "B Entrance",
+  "from": "CT",
+  "to": {
+   "x": 584.8,
+   "y": 303.4,
+   "level": "upper"
+  },
+  "start": {
+   "x": 720.2,
+   "y": 180.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at brick/light pole",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.4,
+   "throw": 8.6,
+   "result": 13.3
+  },
+  "airTime": 4.1,
+  "setpos": "setpos 1441.968628 2983.968750 192.032013;setang -16.613552 -148.700287 0.000000",
+  "purpose": "Closes the Banana entrance and delays a B hit.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-smoke-xW7r3rJT5R/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-smoke-xW7r3rJT5R/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-smoke-xW7r3rJT5R/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-smoke-xW7r3rJT5R/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-smoke-xW7r3rJT5R/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/smokes/b-entrance-from-ct",
+   "published": "2023-09-16",
+   "updated": "2024-06-29",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
+  }
+ },
+ {
+  "id": "inferno-smoke-b-entrance-from-ct-pro",
+  "map": "inferno",
+  "type": "smoke",
+  "side": "ct",
+  "area": "B",
+  "target": "B Entrance",
+  "from": "CT",
+  "to": {
+   "x": 585.9,
+   "y": 330.8,
+   "level": "upper"
+  },
+  "start": {
+   "x": 628.3,
+   "y": 223.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 991.55 2775.34 131.90;setang 2.88 -127.33 0",
+  "purpose": "Closes the top of Banana when T is ready to hit B, and buys time for rotations.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/ac2697ef-9533-4bd8-b8f4-afffd3eccf51.mp4?v=1795546123",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/ac2697ef-9533-4bd8-b8f4-afffd3eccf51.webp?v=cab0e4d6",
+   "aimImage": "https://media.smokes.fyi/povs/ac2697ef-9533-4bd8-b8f4-afffd3eccf51.webp?v=cab0e4d6"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_inferno&lineup=ac2697ef-9533-4bd8-b8f4-afffd3eccf51",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 253,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=ac2697ef-9533-4bd8-b8f4-afffd3eccf51",
+    "text": "253 throws in pro matches by 43 teams, including AURORA, B8, FALCONS, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-smoke-bottom-banana-from-ct-spawn-pro",
+  "map": "inferno",
+  "type": "smoke",
+  "side": "ct",
+  "area": "B",
+  "target": "Bottom Banana",
+  "from": "CT Spawn",
+  "to": {
+   "x": 453.3,
+   "y": 580.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 841.4,
+   "y": 399.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 2035.97 1914.94 140.23;setang -38.48 -158.04 0",
+  "purpose": "Stops the first T push through lower Banana right after the round starts.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/cfa0e651-0444-4406-99c5-e44c6a382a50.mp4?v=1795776879",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/cfa0e651-0444-4406-99c5-e44c6a382a50.webp?v=073f26e0",
+   "aimImage": "https://media.smokes.fyi/povs/cfa0e651-0444-4406-99c5-e44c6a382a50.webp?v=073f26e0"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_inferno&lineup=cfa0e651-0444-4406-99c5-e44c6a382a50",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 590,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=cfa0e651-0444-4406-99c5-e44c6a382a50",
+    "text": "590 throws in pro matches by 50 teams, including AURORA, B8, FALCONS, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-smoke-half-wall-from-ct-spawn-pro",
+  "map": "inferno",
+  "type": "smoke",
+  "side": "ct",
+  "area": "B",
+  "target": "Half Wall",
+  "from": "CT Spawn",
+  "to": {
+   "x": 504.3,
+   "y": 421.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 943.8,
+   "y": 286.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 2537.60 2468.36 128.66;setang -24.5 -168.36 0",
+  "purpose": "Splits Banana from CT spawn so T cannot run straight to the top.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/1c37539b-06e0-4bc9-8d50-242aa0b313c1.mp4?v=1795546474",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/1c37539b-06e0-4bc9-8d50-242aa0b313c1.webp?v=1816bc91",
+   "aimImage": "https://media.smokes.fyi/povs/1c37539b-06e0-4bc9-8d50-242aa0b313c1.webp?v=1816bc91"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_inferno&lineup=1c37539b-06e0-4bc9-8d50-242aa0b313c1",
+   "published": "2026-08-29",
+   "updated": "2026-12-11",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 118,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=1c37539b-06e0-4bc9-8d50-242aa0b313c1",
+    "text": "118 throws in pro matches by 27 teams, including AURORA, B8, FALCONS, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-smoke-bottom-mid-from-ct-spawn-2",
+  "map": "inferno",
+  "type": "smoke",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Bottom Mid",
+  "from": "CT Spawn 2",
+  "to": {
+   "x": 516.9,
+   "y": 673.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 934.7,
+   "y": 363.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Spawn #2",
+  "aimText": "Aim at tip of roof",
+  "throwText": "W + Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.5,
+   "throw": 7.5,
+   "result": 14.5
+  },
+  "airTime": 6.3,
+  "setpos": "setpos 2493.000732 2090.000732 196.272720;setang -29.400927 -140.113419 0.000000",
+  "purpose": "Early Bottom Mid smoke from this exact CT spawn. It slows T mid control.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-smoke-khejmQfra9/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-smoke-khejmQfra9/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-smoke-khejmQfra9/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-smoke-khejmQfra9/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-smoke-khejmQfra9/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/smokes/bottom-mid-from-ct-spawn-2",
+   "published": "2026-04-19",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 65,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=48267c76-ea22-45a4-973f-b48396baaad0",
+    "text": "65 throws in pro matches use this start and aim (Smokes.fyi count)."
+   },
+   {
+    "source": "VSEM PRAC / setpos.gg",
+    "url": "https://setpos.gg/inferno/mid/ct5",
+    "text": "Jimpphat threw it at BLAST Open Porto 2026, round 4."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-smoke-bottom-mid-from-ct-spawn-4",
+  "map": "inferno",
+  "type": "smoke",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Bottom Mid",
+  "from": "CT Spawn 4",
+  "to": {
+   "x": 516.9,
+   "y": 673.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 915.1,
+   "y": 365.5,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Spawn #4",
+  "aimText": "Aim at tip of building",
+  "throwText": "W + Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.8,
+   "throw": 8.4,
+   "result": 15.3
+  },
+  "airTime": 6.1,
+  "setpos": "setpos 2397.000000 2079.000000 196.637955;setang -27.160704 -140.273193 0.000000",
+  "purpose": "Early Bottom Mid smoke from this exact CT spawn. It slows T mid control.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-smoke-kC3t00uG2a/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-smoke-kC3t00uG2a/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-smoke-kC3t00uG2a/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-smoke-kC3t00uG2a/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-smoke-kC3t00uG2a/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/smokes/bottom-mid-from-ct-spawn-4",
+   "published": "2026-04-19",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 4,
+    "firstBuild": 14194,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=255539c1-3d69-4a58-bea3-dc50501a99d8",
+    "text": "4 throws in pro matches use this start and aim (Smokes.fyi count)."
+   },
+   {
+    "source": "VSEM PRAC / setpos.gg",
+    "url": "https://setpos.gg/inferno/mid/ct3",
+    "text": "hoolig4n threw it at FISSURE Playground 3, round 21."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14194 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-smoke-bottom-mid-from-ct-spawn-5",
+  "map": "inferno",
+  "type": "smoke",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Bottom Mid",
+  "from": "CT Spawn 5",
+  "to": {
+   "x": 516.9,
+   "y": 673.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 906.1,
+   "y": 386.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Spawn #5",
+  "aimText": "Aim at top corner of 2nd plank",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 5.4,
+   "throw": 10.4,
+   "result": 17.8
+  },
+  "airTime": 6.8,
+  "setpos": "setpos 2353.000000 1977.000000 199.129700;setang -34.669601 -139.965347 0.000000",
+  "purpose": "Early Bottom Mid smoke from this exact CT spawn. It slows T mid control.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-smoke-8QnwQEjbCK/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-smoke-8QnwQEjbCK/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-smoke-8QnwQEjbCK/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-smoke-8QnwQEjbCK/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-smoke-8QnwQEjbCK/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/smokes/bottom-mid-from-ct-spawn-5",
+   "published": "2026-04-19",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
+  }
+ },
+ {
+  "id": "inferno-smoke-bottom-mid-from-ct-spawn-6",
+  "map": "inferno",
+  "type": "smoke",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Bottom Mid",
+  "from": "CT Spawn 6",
+  "to": {
+   "x": 516.9,
+   "y": 673.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 893.7,
+   "y": 376.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Spawn #6",
+  "aimText": "Aim at middle of crack",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.8,
+   "throw": 9.2,
+   "result": 16.1
+  },
+  "airTime": 6.2,
+  "setpos": "setpos 2292.060059 2027.689941 199.468201;setang -27.917839 -138.836105 0.000000",
+  "purpose": "Early Bottom Mid smoke from this exact CT spawn. It slows T mid control.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-smoke-DUNByPn5nX/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-smoke-DUNByPn5nX/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-smoke-DUNByPn5nX/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-smoke-DUNByPn5nX/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-smoke-DUNByPn5nX/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/smokes/bottom-mid-from-ct-spawn-6",
+   "published": "2026-04-19",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "VSEM PRAC / setpos.gg",
+    "url": "https://setpos.gg/inferno/mid/ct1",
+    "text": "oontoma threw it at Urban Riga Open Season 7, round 19."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
+  }
+ },
+ {
+  "id": "inferno-smoke-top-mid-from-ct-spawn",
+  "map": "inferno",
+  "type": "smoke",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Top Mid",
+  "from": "CT Spawn",
+  "to": {
+   "x": 642.3,
+   "y": 682.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 946.8,
+   "y": 342.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at edge of building",
+  "aimText": "Aim 1/3rd of the way of round support",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.3,
+   "throw": 8.2,
+   "result": 15.9
+  },
+  "airTime": 7.1,
+  "setpos": "setpos 2552.343018 2193.372559 200.897049;setang -25.738585 -125.363625 0.000000",
+  "purpose": "Slows an early mid push and hides CT movement to A.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-smoke-AWr3PkVWhL/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-smoke-AWr3PkVWhL/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-smoke-AWr3PkVWhL/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-smoke-AWr3PkVWhL/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-smoke-AWr3PkVWhL/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/smokes/top-mid-from-ct-spawn",
+   "published": "2023-09-16",
+   "updated": "2024-06-01",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
+  }
+ },
+ {
+  "id": "inferno-molotov-pit-from-short",
+  "map": "inferno",
+  "type": "molotov",
+  "side": "t",
+  "area": "A",
+  "target": "Pit",
+  "from": "Short",
+  "to": {
+   "x": 945.8,
+   "y": 813.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 695.7,
+   "y": 746.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Align to corner",
+  "aimText": "Aim at rock",
+  "throwText": "Run + Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.1,
+   "throw": 8.1,
+   "result": 11.2
+  },
+  "airTime": 2,
+  "setpos": "setpos 1322.028442 213.208298 201.955109;setang 12.511370 -23.254187 0.000000",
+  "purpose": "Forces a defender out of Pit during an A take.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-molotov-IBIGUgU8Xr/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-molotov-IBIGUgU8Xr/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-molotov-IBIGUgU8Xr/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-molotov-IBIGUgU8Xr/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-molotov-IBIGUgU8Xr/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/molotovs/pit-from-short",
+   "published": "2024-03-21",
+   "updated": "2024-03-22",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
+  }
+ },
+ {
+  "id": "inferno-molotov-quad-from-top-mid",
+  "map": "inferno",
+  "type": "molotov",
+  "side": "t",
+  "area": "A",
+  "target": "Quad",
+  "from": "Top Mid",
+  "to": {
+   "x": 721.5,
+   "y": 788.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 657.8,
+   "y": 669.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at middle of garage door",
+  "aimText": "Aim at roof support",
+  "throwText": "Run + Left click throw, release after a step",
+  "technique": "Left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.9,
+   "aim": 5.3,
+   "throw": 7.8,
+   "result": 10.6
+  },
+  "airTime": 2,
+  "setpos": "setpos 1136.347900 587.968750 179.430145;setang -19.877815 -44.787476 0.000000",
+  "purpose": "Clears Quad before T commits to A Short.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-molotov-T6cGtdwJ5q/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-molotov-T6cGtdwJ5q/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-molotov-T6cGtdwJ5q/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-molotov-T6cGtdwJ5q/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-molotov-T6cGtdwJ5q/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/molotovs/quad-from-top-mid",
+   "published": "2023-09-20",
+   "updated": "2024-01-20",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "The patch notes after publication do not list this area. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "inferno-molotov-b-entrance-from-logs-pro",
+  "map": "inferno",
+  "type": "molotov",
+  "side": "t",
+  "area": "B",
+  "target": "B Entrance",
+  "from": "Logs",
+  "to": {
+   "x": 595.3,
+   "y": 323.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 430.7,
+   "y": 500.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 23.57 1419.25 106.31;setang -17.0 46.98 0",
+  "purpose": "Pushes CTs back from the top of Banana so T can step up.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/f3f1e987-6aba-4344-b071-42d1d3922b77.mp4?v=1795777149",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/f3f1e987-6aba-4344-b071-42d1d3922b77.webp?v=399d83e6",
+   "aimImage": "https://media.smokes.fyi/povs/f3f1e987-6aba-4344-b071-42d1d3922b77.webp?v=399d83e6"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_inferno&lineup=f3f1e987-6aba-4344-b071-42d1d3922b77",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 150,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=f3f1e987-6aba-4344-b071-42d1d3922b77",
+    "text": "150 throws in pro matches by 37 teams, including AURORA, B8, FALCONS, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-molotov-car-from-t-ramp-pro",
+  "map": "inferno",
+  "type": "molotov",
+  "side": "t",
+  "area": "B",
+  "target": "Car",
+  "from": "T Ramp",
+  "to": {
+   "x": 517.3,
+   "y": 382.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 446.4,
+   "y": 621.7,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward about 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward about 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 100.23 823.81 80.03;setang -13.52 84.97 0",
+  "purpose": "Forces CTs away from Car during the early Banana fight.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/539bff43-a446-4c3c-92b6-4162a05b9ed9.mp4?v=1795776931",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/539bff43-a446-4c3c-92b6-4162a05b9ed9.webp?v=8fd604ee",
+   "aimImage": "https://media.smokes.fyi/povs/539bff43-a446-4c3c-92b6-4162a05b9ed9.webp?v=8fd604ee"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_inferno&lineup=539bff43-a446-4c3c-92b6-4162a05b9ed9",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 259,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=539bff43-a446-4c3c-92b6-4162a05b9ed9",
+    "text": "259 throws in pro matches by 48 teams, including AURORA, B8, FALCONS, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-molotov-dark-from-sandbags",
+  "map": "inferno",
+  "type": "molotov",
+  "side": "t",
+  "area": "B",
+  "target": "Dark",
+  "from": "Sandbags",
+  "to": {
+   "x": 439.6,
+   "y": 151.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 561.2,
+   "y": 406.1,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim bottom left part of \"H\"",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.9,
+   "throw": 9.0,
+   "result": 11.7
+  },
+  "airTime": 2,
+  "setpos": "setpos 662.971741 1880.031738 233.871246;setang 4.225121 115.140633 0.000000",
+  "purpose": "Clears Dark, a common B anchor position.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-molotov-v64TJKL7Lp/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-molotov-v64TJKL7Lp/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-molotov-v64TJKL7Lp/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-molotov-v64TJKL7Lp/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-molotov-v64TJKL7Lp/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/molotovs/dark-from-sandbags",
+   "published": "2025-02-14",
+   "updated": "2025-02-24",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
+  }
+ },
+ {
+  "id": "inferno-molotov-new-box-from-car",
+  "map": "inferno",
+  "type": "molotov",
+  "side": "t",
+  "area": "B",
+  "target": "New Box",
+  "from": "Car",
+  "to": {
+   "x": 433.0,
+   "y": 252.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 523.7,
+   "y": 378.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Align to bottom of spot and bottom of line",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 2.9,
+   "throw": 11.8,
+   "result": 11.5
+  },
+  "airTime": 1.8,
+  "setpos": "setpos 479.274414 2017.968750 200.031311;setang -10.588449 123.033058 0.000000",
+  "purpose": "Forces the player off New Box before the team steps on B.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-molotov-0WL2z5ksjl/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-molotov-0WL2z5ksjl/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-molotov-0WL2z5ksjl/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-molotov-0WL2z5ksjl/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-molotov-0WL2z5ksjl/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/molotovs/new-box-from-car",
+   "published": "2023-09-18",
+   "updated": "2025-01-28",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 111,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=a22c331f-6ba2-4003-af33-6c9c1b63ba3b",
+    "text": "111 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "The same start and aim appear in recent pro match demos. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-molotov-oranges-from-car",
+  "map": "inferno",
+  "type": "molotov",
+  "side": "t",
+  "area": "B",
+  "target": "Oranges",
+  "from": "Car",
+  "to": {
+   "x": 506.5,
+   "y": 279.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 523.7,
+   "y": 378.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner of chair",
+  "aimText": "Aim at bottom right corner of pipe",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.0,
+   "throw": 7.1,
+   "result": 10.2
+  },
+  "airTime": 2,
+  "setpos": "setpos 479.274414 2017.968750 200.031281;setang -37.574696 136.296204 0.000000",
+  "purpose": "Clears both Orange boxes near the site entrance.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-molotov-UuliLgImkv/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-molotov-UuliLgImkv/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-molotov-UuliLgImkv/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-molotov-UuliLgImkv/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-molotov-UuliLgImkv/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/molotovs/oranges-from-car",
+   "published": "2023-10-24",
+   "updated": "2024-05-28",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
+  }
+ },
+ {
+  "id": "inferno-molotov-light-room-from-boiler-pro",
+  "map": "inferno",
+  "type": "molotov",
+  "side": "ct",
+  "area": "A",
+  "target": "Light Room",
+  "from": "Boiler",
+  "to": {
+   "x": 631.0,
+   "y": 815.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 686.1,
+   "y": 727.1,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 1274.94 307.03 129.53;setang -17.73 -109.42 0",
+  "purpose": "Stops T from moving through Apartments for a few seconds.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/44dec457-657d-42cb-aa59-b7d7728eebdd.mp4?v=1795777047",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/44dec457-657d-42cb-aa59-b7d7728eebdd.webp?v=a43317df",
+   "aimImage": "https://media.smokes.fyi/povs/44dec457-657d-42cb-aa59-b7d7728eebdd.webp?v=a43317df"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_inferno&lineup=44dec457-657d-42cb-aa59-b7d7728eebdd",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 219,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=44dec457-657d-42cb-aa59-b7d7728eebdd",
+    "text": "219 throws in pro matches by 42 teams, including AURORA, B8, FALCONS, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-molotov-mini-pit-from-short",
+  "map": "inferno",
+  "type": "molotov",
+  "side": "both",
+  "area": "A",
+  "target": "Mini Pit",
+  "from": "Short",
+  "to": {
+   "x": 861.0,
+   "y": 839.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 781.9,
+   "y": 808.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand on flower pot",
+  "aimText": "Aim above wood near edge of wall",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.7,
+   "aim": 4.7,
+   "throw": 7.2,
+   "result": 9.7
+  },
+  "airTime": 1.8,
+  "setpos": "setpos 1744.540405 -89.968750 206.031250;setang 7.865791 55.336044 0.000000",
+  "purpose": "Clears Mini Pit under Balcony, a close hiding spot that is hard to check. Works for execute or retake.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-molotov-UTTbkr1K2w/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-molotov-UTTbkr1K2w/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-molotov-UTTbkr1K2w/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-molotov-UTTbkr1K2w/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-molotov-UTTbkr1K2w/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/molotovs/mini-pit-from-short",
+   "published": "2023-09-18",
+   "updated": "2024-01-20",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
+  }
+ },
+ {
+  "id": "inferno-molotov-banana-from-top-banana",
+  "map": "inferno",
+  "type": "molotov",
+  "side": "ct",
+  "area": "B",
+  "target": "Banana",
+  "from": "Top Banana",
+  "to": {
+   "x": 461.3,
+   "y": 524.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 583.5,
+   "y": 355.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand roughly at tip of shadow",
+  "aimText": "Aim at right of flower pot",
+  "throwText": "Run + Left click throw",
+  "technique": "Left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.7,
+   "aim": 4.0,
+   "throw": 6.7,
+   "result": 9.3
+  },
+  "airTime": 1.6,
+  "setpos": "setpos 772.065491 2129.185547 200.031311;setang -5.238741 -144.064240 0.000000",
+  "purpose": "Denies Banana control for the early part of the round.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-molotov-MlqSqIhKzZ/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-molotov-MlqSqIhKzZ/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-molotov-MlqSqIhKzZ/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-molotov-MlqSqIhKzZ/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-molotov-MlqSqIhKzZ/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/molotovs/banana-from-top-banana",
+   "published": "2023-09-20",
+   "updated": "2024-01-20",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
+  }
+ },
+ {
+  "id": "inferno-molotov-car-from-ct-pro",
+  "map": "inferno",
+  "type": "molotov",
+  "side": "ct",
+  "area": "B",
+  "target": "Car",
+  "from": "CT",
+  "to": {
+   "x": 531.6,
+   "y": 386.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 607.5,
+   "y": 249.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 889.89 2648.04 140.08;setang -10.03 -111.63 0",
+  "purpose": "Forces T away from Car during a CT Banana hold.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/0f68c4ca-ffba-4d59-a205-3d0ff985321d.mp4?v=1795546392",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/0f68c4ca-ffba-4d59-a205-3d0ff985321d.webp?v=4162847b",
+   "aimImage": "https://media.smokes.fyi/povs/0f68c4ca-ffba-4d59-a205-3d0ff985321d.webp?v=4162847b"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_inferno&lineup=0f68c4ca-ffba-4d59-a205-3d0ff985321d",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 157,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=0f68c4ca-ffba-4d59-a205-3d0ff985321d",
+    "text": "157 throws in pro matches by 27 teams, including AURORA, FALCONS, FURIA, G2 (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-molotov-half-wall-from-coffins-pro",
+  "map": "inferno",
+  "type": "molotov",
+  "side": "ct",
+  "area": "B",
+  "target": "Half Wall",
+  "from": "Coffins",
+  "to": {
+   "x": 492.0,
+   "y": 435.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 535.6,
+   "y": 158.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 537.22 3094.03 213.03;setang 7.85 -98.81 0",
+  "purpose": "Delays T in the middle of Banana, thrown safely from the site.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/b35d47ee-b790-4530-8a13-388fe087dfbc.mp4?v=1795546576",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/b35d47ee-b790-4530-8a13-388fe087dfbc.webp?v=618b9282",
+   "aimImage": "https://media.smokes.fyi/povs/b35d47ee-b790-4530-8a13-388fe087dfbc.webp?v=618b9282"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_inferno&lineup=b35d47ee-b790-4530-8a13-388fe087dfbc",
+   "published": "2026-11-14",
+   "updated": "2026-12-11",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 111,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=b35d47ee-b790-4530-8a13-388fe087dfbc",
+    "text": "111 throws in pro matches by 29 teams, including AURORA, FALCONS, FURIA, G2 (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-molotov-logs-from-b-entrance-pro",
+  "map": "inferno",
+  "type": "molotov",
+  "side": "ct",
+  "area": "B",
+  "target": "Logs",
+  "from": "B Entrance",
+  "to": {
+   "x": 410.8,
+   "y": 503.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 599.7,
+   "y": 315.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward 1 to 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward 1 to 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 851.31 2325.68 136.03;setang -6.71 -130.84 0",
+  "purpose": "Forces T away from Logs early in the round.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/72f08469-bef0-479f-b732-3e7ffa31d716.mp4?v=1795546356",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/72f08469-bef0-479f-b732-3e7ffa31d716.webp?v=4d354336",
+   "aimImage": "https://media.smokes.fyi/povs/72f08469-bef0-479f-b732-3e7ffa31d716.webp?v=4d354336"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_inferno&lineup=72f08469-bef0-479f-b732-3e7ffa31d716",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 152,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=72f08469-bef0-479f-b732-3e7ffa31d716",
+    "text": "152 throws in pro matches by 50 teams, including AURORA, B8, FALCONS, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-flash-balcony-from-apts",
+  "map": "inferno",
+  "type": "flash",
+  "side": "t",
+  "area": "A",
+  "target": "Balcony",
+  "from": "Apartments",
+  "to": {
+   "x": 853.4,
+   "y": 882.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 748.2,
+   "y": 866.9,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at wood pillar",
+  "aimText": "Crouch, aim at left window",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 2.9,
+   "throw": 5.5,
+   "result": null
+  },
+  "airTime": 1.6,
+  "setpos": "setpos 1579.335571 -377.968750 320.031250;setang -24.480705 -30.092890 0.000000",
+  "purpose": "Blinds players watching Balcony as T leaves Apartments.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-flashbang-pEiJokiX7m/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-flashbang-pEiJokiX7m/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-flashbang-pEiJokiX7m/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-flashbang-pEiJokiX7m/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-flashbang-pEiJokiX7m/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/flashbangs/balcony-from-apts",
+   "published": "2023-09-19",
+   "updated": "2023-11-10",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
+  }
+ },
+ {
+  "id": "inferno-flash-light-room-from-alt-mid-pro",
+  "map": "inferno",
+  "type": "flash",
+  "side": "t",
+  "area": "A",
+  "target": "Light Room",
+  "from": "Alt Mid",
+  "to": {
+   "x": 670.6,
+   "y": 788.4,
+   "level": "upper"
+  },
+  "start": {
+   "x": 449.3,
+   "y": 799.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 114.44 -45.92 45.03;setang 1.54 2.48 0",
+  "purpose": "Blinds CTs in the Apartments rooms before T moves up from Alt Mid.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/69e67886-2761-42f2-aa83-eeb81f74ba68.mp4?v=1795777333",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/69e67886-2761-42f2-aa83-eeb81f74ba68.webp?v=0c80cbd0",
+   "aimImage": "https://media.smokes.fyi/povs/69e67886-2761-42f2-aa83-eeb81f74ba68.webp?v=0c80cbd0"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_inferno&lineup=69e67886-2761-42f2-aa83-eeb81f74ba68",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 64,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=69e67886-2761-42f2-aa83-eeb81f74ba68",
+    "text": "64 throws in pro matches by 26 teams, including AURORA, FALCONS, FURIA, G2 (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-flash-mini-pit-from-boiler-pro",
+  "map": "inferno",
+  "type": "flash",
+  "side": "t",
+  "area": "A",
+  "target": "Mini Pit",
+  "from": "Boiler",
+  "to": {
+   "x": 866.5,
+   "y": 815.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 695.9,
+   "y": 746.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 1323.11 212.61 138.03;setang -8.02 -21.99 0",
+  "purpose": "Blinds Pit and Mini Pit before T leaves the Boiler area.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/ff17c522-8101-4575-ae86-f27b5217e374.mp4?v=1795547376",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/ff17c522-8101-4575-ae86-f27b5217e374.webp?v=caabf1d6",
+   "aimImage": "https://media.smokes.fyi/povs/ff17c522-8101-4575-ae86-f27b5217e374.webp?v=caabf1d6"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_inferno&lineup=ff17c522-8101-4575-ae86-f27b5217e374",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 64,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=ff17c522-8101-4575-ae86-f27b5217e374",
+    "text": "64 throws in pro matches by 15 teams, including AURORA, MOUZ, NAVI, THE MONGOLZ (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-flash-banana-from-t-spawn",
+  "map": "inferno",
+  "type": "flash",
+  "side": "t",
+  "area": "B",
+  "target": "Banana",
+  "from": "T Spawn",
+  "to": {
+   "x": 441.5,
+   "y": 585.4,
+   "level": "upper"
+  },
+  "start": {
+   "x": 289.3,
+   "y": 685.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at edge of wall",
+  "aimText": "Aim above dirt in arch",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.0,
+   "throw": 8.8,
+   "result": null
+  },
+  "airTime": 1.6,
+  "setpos": "setpos -669.545898 512.407532 34.815399;setang -12.982107 43.010071 0.000000",
+  "purpose": "Blinds CTs holding Banana before T moves up.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-flashbang-oTBicgHKcG/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-flashbang-oTBicgHKcG/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-flashbang-oTBicgHKcG/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-flashbang-oTBicgHKcG/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-flashbang-oTBicgHKcG/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/flashbangs/banana-from-t-spawn",
+   "published": "2023-09-20",
+   "updated": "2024-05-06",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
+  }
+ },
+ {
+  "id": "inferno-flash-bottom-banana-from-t-ramp-pro",
+  "map": "inferno",
+  "type": "flash",
+  "side": "t",
+  "area": "B",
+  "target": "Bottom Banana",
+  "from": "T Ramp",
+  "to": {
+   "x": 439.2,
+   "y": 550.4,
+   "level": "upper"
+  },
+  "start": {
+   "x": 349.4,
+   "y": 635.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then jump and left + right-click.",
+  "technique": "Jump throw, left + right click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -374.84 758.49 4.38;setang -25.99 43.14 0",
+  "purpose": "High flash over the first Banana corner for T players taking early control.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/90e5a374-1be9-4171-b1a0-087b6bf6c486.mp4?v=1795892571",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/90e5a374-1be9-4171-b1a0-087b6bf6c486.webp?v=eb127e86",
+   "aimImage": "https://media.smokes.fyi/povs/90e5a374-1be9-4171-b1a0-087b6bf6c486.webp?v=eb127e86"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_inferno&lineup=90e5a374-1be9-4171-b1a0-087b6bf6c486",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 424,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=90e5a374-1be9-4171-b1a0-087b6bf6c486",
+    "text": "424 throws in pro matches by 43 teams, including AURORA, B8, FALCONS, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-flash-ct-from-half-wall-pro",
+  "map": "inferno",
+  "type": "flash",
+  "side": "t",
+  "area": "B",
+  "target": "CT",
+  "from": "Half Wall",
+  "to": {
+   "x": 611.4,
+   "y": 244.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 519.2,
+   "y": 415.6,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 457.26 1833.33 136.03;setang -23.74 61.69 0",
+  "purpose": "Blinds the CT entrance of B as T moves onto the site.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/caa78b7e-5550-47d3-a6af-98a800f9362e.mp4?v=1795546624",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/caa78b7e-5550-47d3-a6af-98a800f9362e.webp?v=3e0e75f8",
+   "aimImage": "https://media.smokes.fyi/povs/caa78b7e-5550-47d3-a6af-98a800f9362e.webp?v=3e0e75f8"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_inferno&lineup=caa78b7e-5550-47d3-a6af-98a800f9362e",
+   "published": "2026-10-26",
+   "updated": "2026-12-19",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 96,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=caa78b7e-5550-47d3-a6af-98a800f9362e",
+    "text": "96 throws in pro matches by 27 teams, including AURORA, B8, FALCONS, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-flash-half-wall-from-t-ramp-pro",
+  "map": "inferno",
+  "type": "flash",
+  "side": "t",
+  "area": "B",
+  "target": "Half Wall",
+  "from": "T Ramp",
+  "to": {
+   "x": 506.5,
+   "y": 410.4,
+   "level": "upper"
+  },
+  "start": {
+   "x": 437.4,
+   "y": 600.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 56.50 928.30 82.03;setang -19.27 70.02 0",
+  "purpose": "Blinds CTs in the middle of Banana for a T push.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/a65f5c7c-e8cc-4377-bfcc-1f1bebb75efa.mp4?v=1796342834",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/a65f5c7c-e8cc-4377-bfcc-1f1bebb75efa.webp?v=f4addf95",
+   "aimImage": "https://media.smokes.fyi/povs/a65f5c7c-e8cc-4377-bfcc-1f1bebb75efa.webp?v=f4addf95"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_inferno&lineup=a65f5c7c-e8cc-4377-bfcc-1f1bebb75efa",
+   "published": "2026-12-03",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 175,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=a65f5c7c-e8cc-4377-bfcc-1f1bebb75efa",
+    "text": "175 throws in pro matches by 39 teams, including AURORA, B8, FALCONS, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-flash-top-mid-from-underpass",
+  "map": "inferno",
+  "type": "flash",
+  "side": "t",
+  "area": "Mid",
+  "target": "Top Mid",
+  "from": "Underpass",
+  "to": {
+   "x": 697.9,
+   "y": 685.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 485.7,
+   "y": 657.5,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim between top of chimney and wall",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.6,
+   "aim": 3.3,
+   "throw": 6.2,
+   "result": null
+  },
+  "airTime": 1.6,
+  "setpos": "setpos 292.988708 648.044922 75.770920;setang -18.219749 -8.623450 0.000000",
+  "purpose": "Blinds CTs at Top Mid before T pushes up from Underpass.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-flashbang-DbbgaLj8Fy/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-flashbang-DbbgaLj8Fy/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-flashbang-DbbgaLj8Fy/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-flashbang-DbbgaLj8Fy/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-flashbang-DbbgaLj8Fy/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/flashbangs/top-mid-from-underpass",
+   "published": "2023-09-19",
+   "updated": "2024-07-03",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "The patch notes after publication do not list this area. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "inferno-flash-short-from-pit",
+  "map": "inferno",
+  "type": "flash",
+  "side": "ct",
+  "area": "A",
+  "target": "Short",
+  "from": "Pit",
+  "to": {
+   "x": 729.0,
+   "y": 760.4,
+   "level": "upper"
+  },
+  "start": {
+   "x": 924.9,
+   "y": 835.9,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at tip of roof",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.6,
+   "aim": 3.3,
+   "throw": 7.3,
+   "result": null
+  },
+  "airTime": 1.6,
+  "setpos": "setpos 2445.031250 -226.031250 162.775665;setang -10.608932 158.623093 0.000000",
+  "purpose": "Helps a Pit player fight a push out of A Short.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-flashbang-mFpDfFG9me/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-flashbang-mFpDfFG9me/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-flashbang-mFpDfFG9me/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-flashbang-mFpDfFG9me/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-flashbang-mFpDfFG9me/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/flashbangs/short-from-pit",
+   "published": "2023-09-19",
+   "updated": "2023-11-10",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 14,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=06d0c518-301a-429e-8ccb-3ee493eb7a1c",
+    "text": "14 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "The same start and aim appear in recent pro match demos. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-flash-car-from-coffins-pro",
+  "map": "inferno",
+  "type": "flash",
+  "side": "ct",
+  "area": "B",
+  "target": "Car",
+  "from": "Coffins",
+  "to": {
+   "x": 548.6,
+   "y": 358.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 535.5,
+   "y": 158.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 537.17 3094.06 213.03;setang -19.23 -86.52 0",
+  "purpose": "Blinds T players at Car before CT peeks or takes Banana back.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/ebf46d2d-dbe0-45b8-b82c-ce8fc7280985.mp4?v=1795546278",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/ebf46d2d-dbe0-45b8-b82c-ce8fc7280985.webp?v=6eddc98b",
+   "aimImage": "https://media.smokes.fyi/povs/ebf46d2d-dbe0-45b8-b82c-ce8fc7280985.webp?v=6eddc98b"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_inferno&lineup=ebf46d2d-dbe0-45b8-b82c-ce8fc7280985",
+   "published": "2026-09-05",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 192,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=ebf46d2d-dbe0-45b8-b82c-ce8fc7280985",
+    "text": "192 throws in pro matches by 43 teams, including AURORA, B8, FALCONS, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-flash-half-wall-from-ct-pro",
+  "map": "inferno",
+  "type": "flash",
+  "side": "ct",
+  "area": "B",
+  "target": "Half Wall",
+  "from": "CT",
+  "to": {
+   "x": 500.0,
+   "y": 431.8,
+   "level": "upper"
+  },
+  "start": {
+   "x": 602.2,
+   "y": 294.9,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 863.92 2424.80 140.08;setang -11.38 -122.12 0",
+  "purpose": "Supports a CT fight for the top of Banana.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/40500ead-75d4-4a58-811a-1e73b702406f.mp4?v=1795546950",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/40500ead-75d4-4a58-811a-1e73b702406f.webp?v=e64ba849",
+   "aimImage": "https://media.smokes.fyi/povs/40500ead-75d4-4a58-811a-1e73b702406f.webp?v=e64ba849"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_inferno&lineup=40500ead-75d4-4a58-811a-1e73b702406f",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 95,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=40500ead-75d4-4a58-811a-1e73b702406f",
+    "text": "95 throws in pro matches by 21 teams, including AURORA, FALCONS, FURIA, G2 (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-flash-top-banana-from-ct",
+  "map": "inferno",
+  "type": "flash",
+  "side": "ct",
+  "area": "B",
+  "target": "Top Banana",
+  "from": "CT",
+  "to": {
+   "x": 512.2,
+   "y": 340.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 660.2,
+   "y": 218.7,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at edge of wall",
+  "aimText": "Aim between border tips",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.6,
+   "throw": 8.0,
+   "result": null
+  },
+  "airTime": 1.6,
+  "setpos": "setpos 1148.031250 2798.269043 189.269714;setang -29.862030 -146.876907 0.000000",
+  "purpose": "Supports a CT peek or retake into the top of Banana.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-flashbang-WKlPfFPtJo/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-flashbang-WKlPfFPtJo/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-flashbang-WKlPfFPtJo/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-flashbang-WKlPfFPtJo/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-flashbang-WKlPfFPtJo/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/flashbangs/top-banana-from-ct",
+   "published": "2023-09-19",
+   "updated": "2023-11-10",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
+  }
+ },
+ {
+  "id": "inferno-he-ct-from-half-wall-pro",
+  "map": "inferno",
+  "type": "he",
+  "side": "t",
+  "area": "B",
+  "target": "CT",
+  "from": "Half Wall",
+  "to": {
+   "x": 619.4,
+   "y": 228.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 513.7,
+   "y": 427.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 430.30 1773.87 226.03;setang 15.21 62.08 0",
+  "purpose": "Damages CTs who rotate or hold near the CT entrance of B.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/1b816306-e5f3-4f5c-94e6-f895d69fb4cf.mp4?v=1795575128",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/1b816306-e5f3-4f5c-94e6-f895d69fb4cf.webp?v=652cb0c9",
+   "aimImage": "https://media.smokes.fyi/povs/1b816306-e5f3-4f5c-94e6-f895d69fb4cf.webp?v=652cb0c9"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_inferno&lineup=1b816306-e5f3-4f5c-94e6-f895d69fb4cf",
+   "published": "2026-11-14",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 30,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=1b816306-e5f3-4f5c-94e6-f895d69fb4cf",
+    "text": "30 throws in pro matches by 18 teams, including AURORA, G2, NAVI, THE MONGOLZ (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-he-car-from-t-ramp-pro",
+  "map": "inferno",
+  "type": "he",
+  "side": "t",
+  "area": "B",
+  "target": "Car",
+  "from": "T Ramp",
+  "to": {
+   "x": 530.6,
+   "y": 371.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 433.5,
+   "y": 612.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward 1 to 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward 1 to 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 37.27 869.29 80.76;setang -15.25 70.8 0",
+  "purpose": "Damages a CT fighting from Car early in the round.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/a888c168-2b74-4158-83db-33e4ed8634b9.mp4?v=1795777710",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/a888c168-2b74-4158-83db-33e4ed8634b9.webp?v=58cb7406",
+   "aimImage": "https://media.smokes.fyi/povs/a888c168-2b74-4158-83db-33e4ed8634b9.webp?v=58cb7406"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_inferno&lineup=a888c168-2b74-4158-83db-33e4ed8634b9",
+   "published": "2026-11-02",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 48,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=a888c168-2b74-4158-83db-33e4ed8634b9",
+    "text": "48 throws in pro matches by 49 teams, including AURORA, B8, FALCONS, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-he-first-orange-from-car",
+  "map": "inferno",
+  "type": "he",
+  "side": "t",
+  "area": "B",
+  "target": "First Orange",
+  "from": "Car",
+  "to": {
+   "x": 519.7,
+   "y": 280.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 523.7,
+   "y": 378.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at dirt on lamp",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.0,
+   "throw": 6.0,
+   "result": null
+  },
+  "airTime": 1.7,
+  "setpos": "setpos 479.274414 2017.968750 200.031235;setang -41.575798 90.457634 0.000000",
+  "purpose": "Damages an anchor behind First Orange.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-he-XLK5J11FzL/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-he-XLK5J11FzL/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-he-XLK5J11FzL/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-he-XLK5J11FzL/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-he-XLK5J11FzL/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/hegrenades/first-orange-from-car",
+   "published": "2023-09-20",
+   "updated": "2023-11-10",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
+  }
+ },
+ {
+  "id": "inferno-he-apps-stairs-from-boiler-pro",
+  "map": "inferno",
+  "type": "he",
+  "side": "ct",
+  "area": "A",
+  "target": "Apps Stairs",
+  "from": "Boiler",
+  "to": {
+   "x": 671.2,
+   "y": 932.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 683.9,
+   "y": 725.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 1264.09 316.63 129.17;setang -11.62 -93.1 0",
+  "purpose": "Damages players coming up the Apartments stairs.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/9d78984e-f850-4453-a3d2-e7b25be73f23.mp4?v=1795777740",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/9d78984e-f850-4453-a3d2-e7b25be73f23.webp?v=28f91cc6",
+   "aimImage": "https://media.smokes.fyi/povs/9d78984e-f850-4453-a3d2-e7b25be73f23.webp?v=28f91cc6"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_inferno&lineup=9d78984e-f850-4453-a3d2-e7b25be73f23",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 47,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=9d78984e-f850-4453-a3d2-e7b25be73f23",
+    "text": "47 throws in pro matches by 27 teams, including AURORA, FALCONS, FURIA, G2 (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-he-car-from-dark",
+  "map": "inferno",
+  "type": "he",
+  "side": "ct",
+  "area": "B",
+  "target": "Car",
+  "from": "Dark",
+  "to": {
+   "x": 515.0,
+   "y": 378.8,
+   "level": "upper"
+  },
+  "start": {
+   "x": 462.6,
+   "y": 173.6,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at wheelbarrow",
+  "aimText": "Aim at intersection of lines",
+  "throwText": "Run + Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.6,
+   "aim": 4.3,
+   "throw": 7.5,
+   "result": null
+  },
+  "airTime": 1.7,
+  "setpos": "setpos 179.626282 3019.592529 224.742493;setang -13.320687 -76.303009 0.000000",
+  "purpose": "Damages T players stacked at Car.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/inferno-he-AnIGABQWFM/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/inferno-he-AnIGABQWFM/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/inferno-he-AnIGABQWFM/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/inferno-he-AnIGABQWFM/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/inferno-he-AnIGABQWFM/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/inferno/hegrenades/car-from-dark",
+   "published": "2023-09-20",
+   "updated": "2025-02-05",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "Inferno geometry in this area changed after the video was published (updates of 31 March 2025 and later)."
+  }
+ },
+ {
+  "id": "inferno-he-half-wall-from-ct-pro",
+  "map": "inferno",
+  "type": "he",
+  "side": "ct",
+  "area": "B",
+  "target": "Half Wall",
+  "from": "CT",
+  "to": {
+   "x": 501.8,
+   "y": 410.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 624.1,
+   "y": 220.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward 1 to 2 steps, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Run forward 1 to 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 971.33 2790.74 133.14;setang 4.75 -118.67 0",
+  "purpose": "Damages T players at Half Wall before they reach the site.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/d47cded2-db28-4e68-93be-4141bc7798ae.mp4?v=1795546244",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/d47cded2-db28-4e68-93be-4141bc7798ae.webp?v=75c6008e",
+   "aimImage": "https://media.smokes.fyi/povs/d47cded2-db28-4e68-93be-4141bc7798ae.webp?v=75c6008e"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_inferno&lineup=d47cded2-db28-4e68-93be-4141bc7798ae",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 199,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=d47cded2-db28-4e68-93be-4141bc7798ae",
+    "text": "199 throws in pro matches by 38 teams, including AURORA, B8, FALCONS, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "inferno-he-logs-from-b-entrance-pro",
+  "map": "inferno",
+  "type": "he",
+  "side": "ct",
+  "area": "B",
+  "target": "Logs",
+  "from": "B Entrance",
+  "to": {
+   "x": 451.0,
+   "y": 509.8,
+   "level": "upper"
+  },
+  "start": {
+   "x": 603.5,
+   "y": 301.7,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward about 2 steps, then left + right-click.",
+  "technique": "Left + right click",
+  "movement": "Run forward about 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 870.23 2391.46 136.03;setang -19.34 -126.62 0",
+  "purpose": "Early damage on T players taking cover at Logs.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/86ee09fc-a3d1-4764-adbf-5e203046b21c.mp4?v=1795546183",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/86ee09fc-a3d1-4764-adbf-5e203046b21c.webp?v=eb1a7f29",
+   "aimImage": "https://media.smokes.fyi/povs/86ee09fc-a3d1-4764-adbf-5e203046b21c.webp?v=eb1a7f29"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_inferno&lineup=86ee09fc-a3d1-4764-adbf-5e203046b21c",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 232,
+    "firstBuild": 14174,
+    "lastBuild": 14202,
+    "url": "https://www.smokes.fyi/?map=de_inferno&lineup=86ee09fc-a3d1-4764-adbf-5e203046b21c",
+    "text": "232 throws in pro matches by 44 teams, including AURORA, B8, FALCONS, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14202 (August to December 2026)."
+  }
+ }
+]

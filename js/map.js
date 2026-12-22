@@ -1,0 +1,186 @@
+import { GLYPH } from './icons.js';
+
+const NS = 'http://www.w3.org/2000/svg';
+const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const reach = { min: 1, max: 7 };
+
+/**
+ * Radar with pan and zoom. Marks are placed in screen pixels, so labels and pins
+ * keep one readable size while the radar underneath scales.
+ */
+export class Radar {
+  constructor(svg, box, onPick) {
+    this.svg = svg; this.box = box; this.onPick = onPick;
+    svg.innerHTML = '<g class="img"></g><g class="marks"></g>';
+    this.img = svg.firstChild; this.marks = svg.lastChild;
+    this.zoom = 1; this.dx = 0; this.dy = 0; this.scene = null;
+    this.pointers = new Map(); this.moved = 0;
+    new ResizeObserver(() => this.draw()).observe(box);
+    this.bind();
+  }
+
+  setMap(map, level) {
+    const src = map.radar[level];
+    if (this.src !== src) {
+      this.src = src;
+      this.img.innerHTML = `<image href="${esc(src)}" width="1024" height="1024"/>`;
+    }
+    if (this.mapId !== map.id) { this.mapId = map.id; this.bounds = map.bounds; this.zoom = 1; this.dx = this.dy = 0; }
+  }
+
+  show(scene) { this.scene = scene; this.draw(); }
+  reset() { this.zoom = 1; this.dx = this.dy = 0; this.draw(); }
+
+  geometry() {
+    const W = this.box.clientWidth, H = this.box.clientHeight;
+    const [x0, y0, x1, y1] = this.bounds;
+    const top = 58, side = W < 600 ? 6 : 26, low = W < 600 ? 8 : 34;
+    const fit = Math.min((W - side * 2) / (x1 - x0), (H - top - low) / (y1 - y0));
+    const k = fit * this.zoom;
+    return {
+      W, H, k,
+      ox: W / 2 - (x0 + x1) / 2 * k + this.dx,
+      oy: top + (H - top - low) / 2 - (y0 + y1) / 2 * k + this.dy,
+    };
+  }
+
+  clamp() {
+    const { W, H } = this.geometry(), m = this.zoom - 1;
+    this.dx = Math.max(-W * m / 2 - 40 * m, Math.min(W * m / 2 + 40 * m, this.dx));
+    this.dy = Math.max(-H * m / 2 - 40 * m, Math.min(H * m / 2 + 40 * m, this.dy));
+  }
+
+  zoomAt(f, px, py) {
+    const z = Math.max(reach.min, Math.min(reach.max, this.zoom * f));
+    const g = this.geometry(), r = z / this.zoom;
+    if (r === 1) return;
+    const wx = (px - g.ox) / g.k, wy = (py - g.oy) / g.k;
+    this.zoom = z;
+    const n = this.geometry();
+    this.dx += px - (n.ox + wx * n.k);
+    this.dy += py - (n.oy + wy * n.k);
+    this.clamp(); this.draw();
+  }
+
+  bind() {
+    const b = this.box, at = e => { const r = b.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+    b.addEventListener('wheel', e => { e.preventDefault(); this.zoomAt(Math.exp(-e.deltaY * (e.deltaMode ? .05 : .0018)), ...at(e)); }, { passive: false });
+    b.addEventListener('pointerdown', e => {
+      if (e.target.closest('.zoom')) return;
+      this.pointers.set(e.pointerId, at(e));
+      if (this.pointers.size === 1) this.moved = 0;
+    });
+    b.addEventListener('pointermove', e => {
+      const last = this.pointers.get(e.pointerId);
+      if (!last) return;
+      const now = at(e), all = [...this.pointers.entries()];
+      if (all.length === 2) {
+        const other = all.find(([id]) => id !== e.pointerId)[1];
+        const d0 = Math.hypot(last[0] - other[0], last[1] - other[1]), d1 = Math.hypot(now[0] - other[0], now[1] - other[1]);
+        this.pointers.set(e.pointerId, now); this.moved = 99;
+        if (d0 > 0) this.zoomAt(d1 / d0, (now[0] + other[0]) / 2, (now[1] + other[1]) / 2);
+        return;
+      }
+      const mx = now[0] - last[0], my = now[1] - last[1];
+      this.moved += Math.abs(mx) + Math.abs(my);
+      if (this.moved < 6) return;
+      if (!b.hasPointerCapture(e.pointerId)) b.setPointerCapture(e.pointerId);
+      this.pointers.set(e.pointerId, now);
+      b.classList.add('drag');
+      this.dx += mx; this.dy += my; this.clamp(); this.draw();
+    });
+    const up = e => { this.pointers.delete(e.pointerId); if (!this.pointers.size) b.classList.remove('drag'); };
+    ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(t => b.addEventListener(t, up));
+    b.addEventListener('click', e => {
+      if (this.moved >= 6) return;
+      const m = e.target.closest('[data-pick]');
+      if (m) this.onPick(m.dataset.pick);
+    });
+    this.svg.addEventListener('keydown', e => {
+      const m = e.target.closest('[data-pick]');
+      if (m && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); this.onPick(m.dataset.pick); }
+    });
+  }
+
+  draw() {
+    if (!this.scene || !this.bounds || !this.box.clientWidth) return;
+    const g = this.geometry(), s = this.scene;
+    // At full view one finger scrolls the page; once zoomed in it moves the map.
+    this.box.classList.toggle('zoomed', this.zoom > 1.01);
+    this.svg.setAttribute('viewBox', `0 0 ${g.W} ${g.H}`);
+    this.img.setAttribute('transform', `translate(${g.ox} ${g.oy}) scale(${g.k})`);
+    this.img.style.opacity = s.path ? .75 : 1;
+    const P = p => [g.ox + p.x * g.k, g.oy + p.y * g.k];
+    const taken = [], free = r => taken.every(t => r[0] > t[2] || r[2] < t[0] || r[1] > t[3] || r[3] < t[1]);
+    const focus = document.activeElement?.closest?.('.marks [data-pick]')?.dataset.pick;
+    let out = '', pins = '';
+
+    if (s.path) {
+      const { from, to, type } = s.path, [ax, ay] = P(from), [bx, by] = P(to);
+      const bend = Math.min(60, Math.hypot(bx - ax, by - ay) * .14);
+      const len = Math.hypot(bx - ax, by - ay) || 1;
+      const mx = (ax + bx) / 2 + (by - ay) / len * bend, my = (ay + by) / 2 - (bx - ax) / len * bend;
+      const other = p => p.level === s.level ? 1 : .55;
+      pins += `<g class="pin ${type}"><path class="path" style="stroke:var(--k)" d="M${ax} ${ay}Q${mx} ${my} ${bx} ${by}"/>
+        <circle class="start" style="stroke:var(--k);opacity:${other(from)}" cx="${ax}" cy="${ay}" r="7"/><circle cx="${ax}" cy="${ay}" r="2.5" style="fill:var(--k)"/></g>` + pin(bx, by, type, 1, 'on', '', 'Landing spot');
+      taken.push([ax - 10, ay - 10, ax + 10, ay + 10], [bx - 15, by - 15, bx + 15, by + 15]);
+      for (const [t, x, y] of [['Throw', ax, ay], ['Lands', bx, by]]) {
+        const above = t === 'Throw' ? ay > by : by >= ay ? false : true;
+        const ty = y + (t === 'Throw' ? (above ? 24 : -13) : (above ? -19 : 30));
+        pins += `<g class="lab"><text x="${x}" y="${ty}" font-size="15" stroke-width="4">${t}</text></g>`;
+        taken.push([x - 20, ty - 13, x + 20, ty + 4]);
+      }
+    }
+
+    if (s.lineups) {
+      const groups = [];
+      for (const l of s.lineups) {
+        if (l.to.level !== s.level) continue;
+        const [x, y] = P(l.to), c = groups.find(q => Math.hypot(q.x - x, q.y - y) < 25);
+        c ? c.items.push(l) : groups.push({ x, y, items: [l] });
+      }
+      for (const c of groups) {
+        const n = c.items.length, types = new Set(c.items.map(l => l.type));
+        const label = n === 1 ? `${c.items[0].target} from ${c.items[0].from}` : `${n} lineups at ${[...new Set(c.items.map(l => l.target))].slice(0, 2).join(', ')}`;
+        const on = s.picked && c.items.some(l => s.picked.has(l.id));
+        pins += pin(c.x, c.y, types.size === 1 ? c.items[0].type : 'mixed', n, on ? 'on' : s.picked ? 'dimmed' : '', c.items.map(l => l.id).join(' '), label);
+        taken.push([c.x - 15, c.y - 15, c.x + 17, c.y + 15]);
+      }
+    }
+
+    if (s.callouts) {
+      const quiet = s.quiet, order = s.callouts.filter(c => c.level === s.level)
+        .sort((a, b) => (b.id === s.active) - (a.id === s.active) || b.major - a.major);
+      for (const c of order) {
+        if (quiet && !c.major) continue;
+        const [x, y] = P(c), size = c.major ? (g.W < 600 ? 15 : 17) : (g.W < 600 ? 13.5 : 14.5);
+        const w = c.name.length * size * .43 / 2 + 3, on = c.id === s.active;
+        let ty = null;
+        for (const cy of quiet ? [y + size * .35] : [y - 7, y + size + 5]) {
+          const r = [x - w, cy - size * .8, x + w, cy + 3];
+          if (free(r)) { ty = cy; taken.push(r); break; }
+        }
+        if (quiet) {
+          if (ty !== null) out += `<g class="lab minor" style="pointer-events:none;opacity:.8"><text x="${x}" y="${ty}" font-size="${size - 1.5}" stroke-width="3.5">${esc(c.name)}</text></g>`;
+          continue;
+        }
+        const dot = ty === null && !on;
+        out += `<g class="lab ${c.major ? '' : 'minor'} ${on ? 'on' : ''} ${dot ? 'dot' : ''}" data-pick="${esc(c.id)}" tabindex="0" role="button" aria-label="${esc([c.name, ...c.aliases].join(', '))}">
+          <circle class="hit" cx="${x}" cy="${y}" r="13"/><circle cx="${x}" cy="${y}" r="${on ? 5 : c.major ? 3.2 : 2.5}" stroke-width="1.5"/>
+          <text x="${x}" y="${ty ?? y - 7}" font-size="${size}" stroke-width="4">${esc(c.name)}</text></g>`;
+      }
+    }
+    if (s.ring) { const [x, y] = P(s.ring); pins += `<circle class="spot" cx="${x}" cy="${y}" r="17"/>`; }
+    this.marks.innerHTML = out + pins;
+    if (focus) this.marks.querySelector(`[data-pick="${CSS.escape(focus)}"]`)?.focus({ preventScroll: true });
+  }
+}
+
+function pin(x, y, type, n, cls, pick, label) {
+  const attrs = pick ? `data-pick="${esc(pick)}" tabindex="0" role="button" aria-label="${esc(label)}"` : `aria-label="${esc(label)}"`;
+  const inner = type === 'mixed'
+    ? `<text class="num" x="${x}" y="${y + 4.5}" style="fill:var(--text);font-size:13px">${n}</text>`
+    : `<g class="g" transform="translate(${x - 9} ${y - 9}) scale(.75)">${GLYPH[type]}</g>` +
+      (n > 1 ? `<circle class="n" cx="${x + 11}" cy="${y - 10}" r="7.5"/><text x="${x + 11}" y="${y - 6.2}">${n}</text>` : '');
+  return `<g class="pin ${type} ${cls}" ${attrs}><title>${esc(label)}</title><circle class="bg" cx="${x}" cy="${y}" r="13"/>${inner}</g>`;
+}

@@ -1,0 +1,4771 @@
+[
+ {
+  "id": "anubis-smoke-connector-from-t-upper",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "Connector",
+  "from": "T Upper",
+  "to": {
+   "x": 645.2,
+   "y": 387.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 780.7,
+   "y": 528.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at edge of wall",
+  "aimText": "Aim at top of arch",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.2,
+   "throw": 7.4,
+   "result": 11.4
+  },
+  "airTime": 3.5,
+  "setpos": "setpos 1279.321045 571.968872 65.788254;setang -11.477298 125.519043 0.000000",
+  "purpose": "Closes A Connector during a move from T Upper to A.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-smoke-Qoj34RwWIE/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-smoke-Qoj34RwWIE/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-smoke-Qoj34RwWIE/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-smoke-Qoj34RwWIE/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-smoke-Qoj34RwWIE/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/smokes/connector-from-t-upper",
+   "published": "2023-11-18",
+   "updated": "2024-01-23",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 44,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=76123a95-bbe8-4910-b112-3ccc9ae360be",
+    "text": "44 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "The same start and aim appear in recent pro match demos. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-smoke-heaven-from-water",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "Heaven",
+  "from": "Water",
+  "to": {
+   "x": 732.2,
+   "y": 222.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 768.2,
+   "y": 543.9,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at middle of right edge of red square",
+  "throwText": "Walk + Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Walk",
+  "chapters": {
+   "start": 0.6,
+   "aim": 3.6,
+   "throw": 6.6,
+   "result": 12.3
+  },
+  "airTime": 4.5,
+  "setpos": "setpos 1213.968750 489.045380 -87.968750;setang -4.613713 96.961205 0.000000",
+  "purpose": "Blocks Heaven during an A hit from Water.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-smoke-kmlXeKSDJM/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-smoke-kmlXeKSDJM/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-smoke-kmlXeKSDJM/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-smoke-kmlXeKSDJM/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-smoke-kmlXeKSDJM/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/smokes/heaven-from-water",
+   "published": "2023-09-14",
+   "updated": "2024-01-19",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
+  }
+ },
+ {
+  "id": "anubis-smoke-heaven-from-water-b",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "Heaven",
+  "from": "Water",
+  "to": {
+   "x": 732.2,
+   "y": 222.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 755.9,
+   "y": 520.7,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at edge of box",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.1,
+   "throw": 8.8,
+   "result": 13.6
+  },
+  "airTime": 4.1,
+  "setpos": "setpos 1149.968750 610.031250 -124.833618;setang -4.418572 93.985794 0.000000",
+  "purpose": "Blocks Heaven during an A hit from Water, from a corner that is easy to find.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-smoke-JbhR4dxPHd/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-smoke-JbhR4dxPHd/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-smoke-JbhR4dxPHd/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-smoke-JbhR4dxPHd/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-smoke-JbhR4dxPHd/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/smokes/heaven-from-water-b",
+   "published": "2023-11-18",
+   "updated": "2024-01-23",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 49,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=800c183f-d0fc-4015-9941-81c264996d75",
+    "text": "49 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-smoke-heaven-from-water-pro",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "Heaven",
+  "from": "Water",
+  "to": {
+   "x": 733.1,
+   "y": 202.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 675.9,
+   "y": 519.5,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 732.05 615.97 -143.69;setang -0.26 77.47 0",
+  "purpose": "Blocks Heaven and the site edge for an A hit from Water.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/3e15a0e1-8dff-49cb-9aa6-f41cfdc93c55.mp4?v=1795486741",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/3e15a0e1-8dff-49cb-9aa6-f41cfdc93c55.webp?v=26edc094",
+   "aimImage": "https://media.smokes.fyi/povs/3e15a0e1-8dff-49cb-9aa6-f41cfdc93c55.webp?v=26edc094"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_anubis&lineup=3e15a0e1-8dff-49cb-9aa6-f41cfdc93c55",
+   "published": "2026-09-05",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 77,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=3e15a0e1-8dff-49cb-9aa6-f41cfdc93c55",
+    "text": "77 throws in pro matches by 22 teams, including FALCONS, G2, NAVI, SPIRIT (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-smoke-platform-from-water",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "t",
+  "area": "A",
+  "target": "Platform",
+  "from": "Water",
+  "to": {
+   "x": 711.5,
+   "y": 333.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 755.9,
+   "y": 520.7,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at crack at wall",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.0,
+   "throw": 9.2,
+   "result": 14.5
+  },
+  "airTime": 4.5,
+  "setpos": "setpos 1149.968750 610.031250 -124.833618;setang -5.441439 117.796814 0.000000",
+  "purpose": "Blocks the Platform for players coming up from Water.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-smoke-9m7ZJDVzDW/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-smoke-9m7ZJDVzDW/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-smoke-9m7ZJDVzDW/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-smoke-9m7ZJDVzDW/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-smoke-9m7ZJDVzDW/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/smokes/platform-from-water",
+   "published": "2023-11-18",
+   "updated": "2024-04-27",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
+  }
+ },
+ {
+  "id": "anubis-smoke-b-site-from-ruins-b",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "B Site",
+  "from": "Ruins",
+  "to": {
+   "x": 295.0,
+   "y": 489.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 251.9,
+   "y": 685.6,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at leaves",
+  "aimText": "Aim in V of leaves",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.8,
+   "throw": 10.0,
+   "result": 16.8
+  },
+  "airTime": 6.2,
+  "setpos": "setpos -1481.198608 -250.755493 160.065094;setang -36.715527 54.939030 0.000000",
+  "purpose": "Covers the centre of B so T can enter and plant.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-smoke-8oCpEq4LnY/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-smoke-8oCpEq4LnY/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-smoke-8oCpEq4LnY/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-smoke-8oCpEq4LnY/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-smoke-8oCpEq4LnY/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/smokes/b-site-from-ruins-b",
+   "published": "2023-11-18",
+   "updated": "2024-05-04",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "The patch notes for the January 2026 rework do not list this area. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "anubis-smoke-b-site-from-ruins",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "B Site",
+  "from": "Ruins",
+  "to": {
+   "x": 295.0,
+   "y": 489.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 292.7,
+   "y": 697.9,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at bottom of 3rd decoration",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.5,
+   "throw": 8.0,
+   "result": 14.5
+  },
+  "airTime": 5.8,
+  "setpos": "setpos -1267.970581 -314.813599 68.040695;setang -25.042871 86.642555 0.000000",
+  "purpose": "Lands on the CT side of B and hides the team as it leaves B Main.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-smoke-lhSKBRkXS1/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-smoke-lhSKBRkXS1/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-smoke-lhSKBRkXS1/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-smoke-lhSKBRkXS1/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-smoke-lhSKBRkXS1/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/smokes/b-site-from-ruins",
+   "published": "2023-11-18",
+   "updated": "2024-01-23",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 59,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=51a4bf10-63b7-4802-8d78-f3c3055953a0",
+    "text": "59 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-smoke-b-site-from-t-spawn",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "B Site",
+  "from": "T Spawn",
+  "to": {
+   "x": 295.0,
+   "y": 489.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 359.1,
+   "y": 898.9,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim to bottom left of hieroglyph",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.1,
+   "throw": 7.2,
+   "result": 13.4
+  },
+  "airTime": 5.4,
+  "setpos": "setpos -921.329590 -1364.302246 121.646515;setang -12.921065 100.223221 0.000000",
+  "purpose": "CT-side B smoke thrown from T spawn, so it is ready when the team reaches B Main.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-smoke-g4Qwh78VHD/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-smoke-g4Qwh78VHD/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-smoke-g4Qwh78VHD/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-smoke-g4Qwh78VHD/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-smoke-g4Qwh78VHD/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/smokes/b-site-from-t-spawn",
+   "published": "2024-03-21",
+   "updated": "2024-03-22",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 56,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=97698ef8-8b70-40e5-864b-c17a46df1420",
+    "text": "56 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-smoke-ct-from-ruins",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "CT",
+  "from": "Ruins",
+  "to": {
+   "x": 302.0,
+   "y": 451.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 282.5,
+   "y": 731.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim between last decorations",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 5.1,
+   "throw": 8.9,
+   "result": 14.8
+  },
+  "airTime": 5.2,
+  "setpos": "setpos -1321.326416 -491.967651 161.128159;setang -35.326256 80.217430 0.000000",
+  "purpose": "Blocks the CT entrance to B during an execute.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-smoke-AYQkrOmc0o/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-smoke-AYQkrOmc0o/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-smoke-AYQkrOmc0o/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-smoke-AYQkrOmc0o/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-smoke-AYQkrOmc0o/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/smokes/ct-from-ruins",
+   "published": "2023-11-18",
+   "updated": "2024-01-23",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 14,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=ae12e432-7c53-4543-9176-14bb14055f9d",
+    "text": "14 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-smoke-ebox-from-ruins",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "E-Box",
+  "from": "Ruins",
+  "to": {
+   "x": 363.3,
+   "y": 575.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 341.0,
+   "y": 676.1,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in middle of door",
+  "aimText": "Align to line and leaf",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.7,
+   "throw": 9.9,
+   "result": 17.2
+  },
+  "airTime": 6.7,
+  "setpos": "setpos -1016.031250 -201.272644 64.031250;setang -48.091095 126.990288 0.000000",
+  "purpose": "Closes E-Box so the B hit is not flanked from mid.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-smoke-irru6YOyDc/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-smoke-irru6YOyDc/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-smoke-irru6YOyDc/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-smoke-irru6YOyDc/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-smoke-irru6YOyDc/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/smokes/ebox-from-ruins",
+   "published": "2023-11-18",
+   "updated": "2024-04-23",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
+  }
+ },
+ {
+  "id": "anubis-smoke-temple-from-ruins",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "Temple",
+  "from": "Ruins",
+  "to": {
+   "x": 354.4,
+   "y": 429.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 298.3,
+   "y": 703.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at edge of first step",
+  "aimText": "Aim at first decoration",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.8,
+   "throw": 8.3,
+   "result": 14.2
+  },
+  "airTime": 5.3,
+  "setpos": "setpos -1239.052979 -343.731262 86.569489;setang -46.649673 73.841736 0.000000",
+  "purpose": "Blocks Temple during a B execute.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-smoke-wXzMjIi9M8/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-smoke-wXzMjIi9M8/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-smoke-wXzMjIi9M8/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-smoke-wXzMjIi9M8/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-smoke-wXzMjIi9M8/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/smokes/temple-from-ruins",
+   "published": "2023-11-18",
+   "updated": "2025-02-22",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "The patch notes for the January 2026 rework do not list this area. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "anubis-smoke-temple-from-ruins-b",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "t",
+  "area": "B",
+  "target": "Temple",
+  "from": "Ruins",
+  "to": {
+   "x": 354.4,
+   "y": 429.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 323.6,
+   "y": 728.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at last decoration",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 5.1,
+   "throw": 8.3,
+   "result": 14.3
+  },
+  "airTime": 5.5,
+  "setpos": "setpos -1106.814697 -473.968750 120.031250;setang -38.589817 83.659729 0.000000",
+  "purpose": "Blocks Temple during a B execute, from a second Ruins position.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-smoke-rsA5JpZMH4/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-smoke-rsA5JpZMH4/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-smoke-rsA5JpZMH4/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-smoke-rsA5JpZMH4/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-smoke-rsA5JpZMH4/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/smokes/temple-from-ruins-b",
+   "published": "2023-11-18",
+   "updated": "2024-01-23",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 4,
+    "firstBuild": 14174,
+    "lastBuild": 14197,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=d286afad-97df-4bf4-b154-fc8c3bc8da39",
+    "text": "4 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14197 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-smoke-e-box-from-alley-pro",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "E-Box",
+  "from": "Alley",
+  "to": {
+   "x": 421.8,
+   "y": 604.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 696.2,
+   "y": 783.9,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 837.97 -763.96 -5.39;setang -13.63 151.86 0",
+  "purpose": "Closes the passage between mid and B so rotations take longer.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/2e70dffb-12ab-4f12-847b-41231ba712e0.mp4?v=1795486456",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/2e70dffb-12ab-4f12-847b-41231ba712e0.webp?v=353b86e1",
+   "aimImage": "https://media.smokes.fyi/povs/2e70dffb-12ab-4f12-847b-41231ba712e0.webp?v=353b86e1"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_anubis&lineup=2e70dffb-12ab-4f12-847b-41231ba712e0",
+   "published": "2026-08-29",
+   "updated": "2026-12-16",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 137,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=2e70dffb-12ab-4f12-847b-41231ba712e0",
+    "text": "137 throws in pro matches by 33 teams, including AURORA, FALCONS, FAZE, G2 (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-smoke-canals-from-t-spawn",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "E-Box",
+  "from": "T Spawn",
+  "to": {
+   "x": 458.3,
+   "y": 607.8,
+   "level": "upper"
+  },
+  "start": {
+   "x": 478.1,
+   "y": 968.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at middle pillar",
+  "aimText": "Aim at bottom left corner of sheet",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.6,
+   "aim": 3.6,
+   "throw": 6.0,
+   "result": 13.6
+  },
+  "airTime": 6.9,
+  "setpos": "setpos -300.266479 -1725.968750 69.240417;setang -16.695263 96.087639 0.000000",
+  "purpose": "Closes the E-Box side of Connector so T can cross Bridge.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-smoke-0MzIjwXEIJ/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-smoke-0MzIjwXEIJ/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-smoke-0MzIjwXEIJ/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-smoke-0MzIjwXEIJ/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-smoke-0MzIjwXEIJ/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/smokes/canals-from-t-spawn",
+   "published": "2023-09-14",
+   "updated": "2024-04-09",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
+  }
+ },
+ {
+  "id": "anubis-smoke-mid-b-door-from-street",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "Mid B Door",
+  "from": "Street",
+  "to": {
+   "x": 547.3,
+   "y": 337.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 696.2,
+   "y": 775.1,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand between phones",
+  "aimText": "Aim at 4th square",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.6,
+   "throw": 7.9,
+   "result": 16.2
+  },
+  "airTime": 7.6,
+  "setpos": "setpos 837.971619 -717.942871 52.031250;setang -33.082863 107.762024 0.000000",
+  "purpose": "Closes the mid door toward B and slows rotations.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-smoke-Uc2dqMbjkm/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-smoke-Uc2dqMbjkm/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-smoke-Uc2dqMbjkm/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-smoke-Uc2dqMbjkm/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-smoke-Uc2dqMbjkm/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/smokes/mid-b-door-from-street",
+   "published": "2023-11-18",
+   "updated": "2024-01-23",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
+  }
+ },
+ {
+  "id": "anubis-smoke-top-mid-from-outside-mid",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "Top Mid",
+  "from": "Outside Mid",
+  "to": {
+   "x": 520.6,
+   "y": 494.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 419.7,
+   "y": 758.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim in middle of grate",
+  "throwText": "Jump + Left+Right click throw",
+  "technique": "Jump throw, left + right click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.9,
+   "throw": 7.8,
+   "result": 14.6
+  },
+  "airTime": 6.1,
+  "setpos": "setpos -604.998108 -630.957642 128.031250;setang -13.350159 65.598106 0.000000",
+  "purpose": "Mid smoke from just outside mid when a spawn smoke was not possible.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-smoke-WUx8aE8rB6/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-smoke-WUx8aE8rB6/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-smoke-WUx8aE8rB6/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-smoke-WUx8aE8rB6/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-smoke-WUx8aE8rB6/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/smokes/top-mid-from-outside-mid",
+   "published": "2024-03-10",
+   "updated": "2024-04-03",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 4,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=7bf3218f-d0ff-4e6b-96d1-7ea184d81dec",
+    "text": "4 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-smoke-top-mid-from-t-spawn",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "Top Mid",
+  "from": "T Spawn",
+  "to": {
+   "x": 512.7,
+   "y": 551.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 478.3,
+   "y": 967.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at middle pillar",
+  "aimText": "Aim to top left of wood pole",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.8,
+   "throw": 8.2,
+   "result": 13.3
+  },
+  "airTime": 6.5,
+  "setpos": "setpos -299.209717 -1723.965454 65.871246;setang -8.480664 80.715805 0.000000",
+  "purpose": "Covers T from CTs watching mid from past the doors.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-smoke-RPRA6boGge/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-smoke-RPRA6boGge/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-smoke-RPRA6boGge/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-smoke-RPRA6boGge/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-smoke-RPRA6boGge/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/smokes/top-mid-from-t-spawn",
+   "published": "2023-09-14",
+   "updated": "2025-02-22",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
+  }
+ },
+ {
+  "id": "anubis-smoke-top-mid-from-t-spawn-3",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "Top Mid",
+  "from": "T Spawn 3",
+  "to": {
+   "x": 520.6,
+   "y": 494.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 490.8,
+   "y": 925.5,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Spawn #3",
+  "aimText": "Aim to bottom right corner of wood beam",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 5.4,
+   "throw": 10.6,
+   "result": 18.0
+  },
+  "airTime": 6.7,
+  "setpos": "setpos -234.000000 -1503.079956 52.031311;setang -18.665470 86.210915 0.000000",
+  "purpose": "Fast mid smoke from this exact spawn, against CTs looking through the doors.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-smoke-oKqpFCPVN1/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-smoke-oKqpFCPVN1/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-smoke-oKqpFCPVN1/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-smoke-oKqpFCPVN1/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-smoke-oKqpFCPVN1/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/smokes/top-mid-from-t-spawn-3",
+   "published": "2024-04-16",
+   "updated": "2024-07-19",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "VSEM PRAC / setpos.gg",
+    "url": "https://setpos.gg/anubis/mid/t7",
+    "text": "GeGo threw it at Tipsport Open Cup 2, round 7."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
+  }
+ },
+ {
+  "id": "anubis-smoke-top-mid-from-t-spawn-6",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "Top Mid",
+  "from": "T Spawn 6",
+  "to": {
+   "x": 520.6,
+   "y": 494.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 477.4,
+   "y": 945.6,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Spawn #6",
+  "aimText": "Aim at bottom right corner of wood above door",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 5.4,
+   "throw": 10.2,
+   "result": 16.9
+  },
+  "airTime": 6,
+  "setpos": "setpos -304.000000 -1608.000000 52.031311;setang -9.865526 84.608383 0.000000",
+  "purpose": "Fast mid smoke from this exact spawn, against CTs looking through the doors.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-smoke-IHwVdkkfag/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-smoke-IHwVdkkfag/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-smoke-IHwVdkkfag/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-smoke-IHwVdkkfag/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-smoke-IHwVdkkfag/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/smokes/top-mid-from-t-spawn-6",
+   "published": "2024-04-16",
+   "updated": "2024-07-19",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 5,
+    "firstBuild": 14176,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=abd83875-f6bb-44f4-9476-fc8c1e870dac",
+    "text": "5 throws in pro matches use this start and aim (Smokes.fyi count)."
+   },
+   {
+    "source": "VSEM PRAC / setpos.gg",
+    "url": "https://setpos.gg/anubis/mid/t5",
+    "text": "jackasmo threw it at Stake Pulse Beat II, round 10."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14176 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-smoke-window-from-t-spawn",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "t",
+  "area": "Mid",
+  "target": "Window (Mid Doors)",
+  "from": "T Spawn",
+  "to": {
+   "x": 583.9,
+   "y": 558.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 520.4,
+   "y": 886.6,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at edge",
+  "aimText": "Aim at corner",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.8,
+   "throw": 7.3,
+   "result": 14.9
+  },
+  "airTime": 6.9,
+  "setpos": "setpos -79.719116 -1300.031250 66.031250;setang -28.746363 83.544029 0.000000",
+  "purpose": "Blocks the window that looks over the mid crossing.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-smoke-Do44jH3aiI/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-smoke-Do44jH3aiI/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-smoke-Do44jH3aiI/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-smoke-Do44jH3aiI/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-smoke-Do44jH3aiI/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/smokes/window-from-t-spawn",
+   "published": "2026-04-19",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 20,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=9a3d76ed-4b7c-4e02-a5ca-bde5cd933f34",
+    "text": "20 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "The same start and aim appear in recent pro match demos. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-smoke-a-main-from-ct-spawn",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "ct",
+  "area": "A",
+  "target": "A Main",
+  "from": "CT Spawn",
+  "to": {
+   "x": 789.6,
+   "y": 471.8,
+   "level": "upper"
+  },
+  "start": {
+   "x": 365.1,
+   "y": 224.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Align to top right of brick and top of building",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.3,
+   "throw": 8.5,
+   "result": 17.1
+  },
+  "airTime": 7.9,
+  "setpos": "setpos -890.438171 2157.357178 80.056595;setang -22.649691 -31.568838 0.000000",
+  "purpose": "Delays an A Main hit from CT spawn.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-smoke-i0V3IGxV72/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-smoke-i0V3IGxV72/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-smoke-i0V3IGxV72/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-smoke-i0V3IGxV72/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-smoke-i0V3IGxV72/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/smokes/a-main-from-ct-spawn",
+   "published": "2023-11-18",
+   "updated": "2024-01-23",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "The patch notes for the January 2026 rework do not list this area. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "anubis-smoke-a-main-from-fountain-pro",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "ct",
+  "area": "A",
+  "target": "A Main",
+  "from": "Fountain",
+  "to": {
+   "x": 791.8,
+   "y": 472.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 841.2,
+   "y": 336.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward 1 to 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward 1 to 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 1594.81 1569.67 -151.97;setang 0.67 -84.63 0",
+  "purpose": "Closes the A Main door and delays an A hit.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/c37bacbe-e1af-4714-ab41-c4ace127831c.mp4?v=1795730398",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/c37bacbe-e1af-4714-ab41-c4ace127831c.webp?v=cb76313a",
+   "aimImage": "https://media.smokes.fyi/povs/c37bacbe-e1af-4714-ab41-c4ace127831c.webp?v=cb76313a"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_anubis&lineup=c37bacbe-e1af-4714-ab41-c4ace127831c",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 54,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=c37bacbe-e1af-4714-ab41-c4ace127831c",
+    "text": "54 throws in pro matches by 31 teams, including AURORA, FALCONS, FAZE, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-smoke-t-stairs-from-ct-spawn-pro",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "ct",
+  "area": "A",
+  "target": "T Stairs",
+  "from": "CT Spawn",
+  "to": {
+   "x": 691.4,
+   "y": 652.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 428.4,
+   "y": 217.6,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -560.00 2192.00 26.62;setang -35.54 -59.32 0",
+  "purpose": "Slows T on the stairs to Water, thrown right from CT spawn.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/6f118a32-da3b-491d-9b94-a94d633253fc.mp4?v=1795486494",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/6f118a32-da3b-491d-9b94-a94d633253fc.webp?v=2d4341c4",
+   "aimImage": "https://media.smokes.fyi/povs/6f118a32-da3b-491d-9b94-a94d633253fc.webp?v=2d4341c4"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_anubis&lineup=6f118a32-da3b-491d-9b94-a94d633253fc",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 91,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=6f118a32-da3b-491d-9b94-a94d633253fc",
+    "text": "91 throws in pro matches by 31 teams, including AURORA, FALCONS, G2, NAVI (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-smoke-b-main-from-b-site-pro",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "ct",
+  "area": "B",
+  "target": "B Main",
+  "from": "B Site",
+  "to": {
+   "x": 231.4,
+   "y": 571.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 346.5,
+   "y": 480.7,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Walk forward about 1 step, then left-click.",
+  "technique": "Left click",
+  "movement": "Walk forward about 1 step",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -987.18 818.89 -3.97;setang 3.82 -163.71 0",
+  "purpose": "Closes the B Main exit during a hold or when T shows B.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/03e8db71-49e3-4743-afb1-46b91cd2ed20.mp4?v=1795486605",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/03e8db71-49e3-4743-afb1-46b91cd2ed20.webp?v=be57268b",
+   "aimImage": "https://media.smokes.fyi/povs/03e8db71-49e3-4743-afb1-46b91cd2ed20.webp?v=be57268b"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_anubis&lineup=03e8db71-49e3-4743-afb1-46b91cd2ed20",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 81,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=03e8db71-49e3-4743-afb1-46b91cd2ed20",
+    "text": "81 throws in pro matches by 34 teams, including AURORA, FALCONS, FURIA, G2 (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-smoke-b-main-from-ct-spawn",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "ct",
+  "area": "B",
+  "target": "B Main",
+  "from": "CT Spawn",
+  "to": {
+   "x": 235.7,
+   "y": 568.1,
+   "level": "upper"
+  },
+  "start": {
+   "x": 465.0,
+   "y": 185.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at top right of brick/where lines meet",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 5.1,
+   "throw": 11.9,
+   "result": 19.2
+  },
+  "airTime": 6.5,
+  "setpos": "setpos -368.944580 2360.893311 88.031494;setang -19.499245 -119.051476 0.000000",
+  "purpose": "Delays a B Main hit from CT spawn.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-smoke-bfJHfp6fMc/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-smoke-bfJHfp6fMc/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-smoke-bfJHfp6fMc/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-smoke-bfJHfp6fMc/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-smoke-bfJHfp6fMc/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/smokes/b-main-from-ct-spawn",
+   "published": "2023-11-21",
+   "updated": "2024-01-23",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "The patch notes for the January 2026 rework do not list this area. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "anubis-smoke-bridge-from-a-connector-pro",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Bridge",
+  "from": "A Connector",
+  "to": {
+   "x": 514.6,
+   "y": 605.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 585.9,
+   "y": 386.5,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward about 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward about 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 262.56 1310.41 -31.97;setang -4.13 -118.04 0",
+  "purpose": "Closes Bridge from mid so T loses vision and time.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/445dafba-ac23-40b5-926c-ea22c4b82ff6.mp4?v=1795730466",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/445dafba-ac23-40b5-926c-ea22c4b82ff6.webp?v=5f1aaff4",
+   "aimImage": "https://media.smokes.fyi/povs/445dafba-ac23-40b5-926c-ea22c4b82ff6.webp?v=5f1aaff4"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_anubis&lineup=445dafba-ac23-40b5-926c-ea22c4b82ff6",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 43,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=445dafba-ac23-40b5-926c-ea22c4b82ff6",
+    "text": "43 throws in pro matches by 36 teams, including AURORA, FALCONS, FAZE, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-smoke-bridge-from-ct-spawn",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Bridge",
+  "from": "CT Spawn",
+  "to": {
+   "x": 512.7,
+   "y": 629.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 465.0,
+   "y": 185.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at tip",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.4,
+   "throw": 7.8,
+   "result": 16.5
+  },
+  "airTime": 8,
+  "setpos": "setpos -368.945068 2360.894531 88.031494;setang -31.763067 -82.266800 0.000000",
+  "purpose": "Slows T movement over Bridge.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-smoke-y4RgwsxY6Q/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-smoke-y4RgwsxY6Q/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-smoke-y4RgwsxY6Q/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-smoke-y4RgwsxY6Q/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-smoke-y4RgwsxY6Q/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/smokes/bridge-from-ct-spawn",
+   "published": "2023-11-18",
+   "updated": "2024-01-23",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
+  }
+ },
+ {
+  "id": "anubis-smoke-bridge-from-e-box-pro",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Bridge",
+  "from": "E-Box",
+  "to": {
+   "x": 458.6,
+   "y": 616.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 364.7,
+   "y": 565.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -892.41 378.66 -37.41;setang 12.43 -38.84 0",
+  "purpose": "Closes Bridge from the B side to slow a mid push.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/f29dc771-21ec-471d-a1c4-c7b385c929ed.mp4?v=1795730270",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/f29dc771-21ec-471d-a1c4-c7b385c929ed.webp?v=ba924477",
+   "aimImage": "https://media.smokes.fyi/povs/f29dc771-21ec-471d-a1c4-c7b385c929ed.webp?v=ba924477"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_anubis&lineup=f29dc771-21ec-471d-a1c4-c7b385c929ed",
+   "published": "2026-11-14",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 66,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=f29dc771-21ec-471d-a1c4-c7b385c929ed",
+    "text": "66 throws in pro matches by 42 teams, including AURORA, FALCONS, FAZE, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-smoke-canals-from-ct-spawn",
+  "map": "anubis",
+  "type": "smoke",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Canals",
+  "from": "CT Spawn",
+  "to": {
+   "x": 626.4,
+   "y": 609.8,
+   "level": "upper"
+  },
+  "start": {
+   "x": 465.0,
+   "y": 185.3,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Align to right of dark line and bottom border",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.8,
+   "throw": 12.8,
+   "result": 14.8
+  },
+  "airTime": 6.7,
+  "setpos": "setpos -368.945435 2360.895020 88.031494;setang -30.444418 -71.981941 0.000000",
+  "purpose": "Closes Canals and slows a move from mid to Water.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-smoke-yUbR92HOCs/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-smoke-yUbR92HOCs/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-smoke-yUbR92HOCs/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-smoke-yUbR92HOCs/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-smoke-yUbR92HOCs/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/smokes/canals-from-ct-spawn",
+   "published": "2024-04-16",
+   "updated": "2025-02-05",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
+  }
+ },
+ {
+  "id": "anubis-molotov-heaven-from-water",
+  "map": "anubis",
+  "type": "molotov",
+  "side": "t",
+  "area": "A",
+  "target": "Heaven",
+  "from": "Water",
+  "to": {
+   "x": 730.3,
+   "y": 220.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 777.0,
+   "y": 543.9,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Align to \"bath\" and bottom of sign",
+  "throwText": "Walk + Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Walk",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.7,
+   "throw": 10.8,
+   "result": 13.6
+  },
+  "airTime": 1.8,
+  "setpos": "setpos 1259.968750 489.031250 28.031250;setang 10.782498 99.440025 0.000000",
+  "purpose": "Clears Heaven for an A hit from Water.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-molotov-OoB1Zb4qZI/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-molotov-OoB1Zb4qZI/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-molotov-OoB1Zb4qZI/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-molotov-OoB1Zb4qZI/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-molotov-OoB1Zb4qZI/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/molotovs/heaven-from-water",
+   "published": "2023-11-18",
+   "updated": "2025-05-05",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
+  }
+ },
+ {
+  "id": "anubis-molotov-heaven-from-water-pro",
+  "map": "anubis",
+  "type": "molotov",
+  "side": "t",
+  "area": "A",
+  "target": "Heaven",
+  "from": "Water",
+  "to": {
+   "x": 731.0,
+   "y": 257.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 678.2,
+   "y": 515.7,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 744.07 635.86 -103.47;setang 7.57 78.44 0",
+  "purpose": "Clears the Heaven side of A before T climbs out of Water.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/66a19bee-24f1-48d4-b350-6b2f949e0bd8.mp4?v=1795486855",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/66a19bee-24f1-48d4-b350-6b2f949e0bd8.webp?v=f036a54d",
+   "aimImage": "https://media.smokes.fyi/povs/66a19bee-24f1-48d4-b350-6b2f949e0bd8.webp?v=f036a54d"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_anubis&lineup=66a19bee-24f1-48d4-b350-6b2f949e0bd8",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 59,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=66a19bee-24f1-48d4-b350-6b2f949e0bd8",
+    "text": "59 throws in pro matches by 21 teams, including AURORA, FALCONS, G2, NAVI (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-molotov-plat-from-a-main",
+  "map": "anubis",
+  "type": "molotov",
+  "side": "t",
+  "area": "A",
+  "target": "Plat",
+  "from": "A Main",
+  "to": {
+   "x": 693.7,
+   "y": 325.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 881.2,
+   "y": 338.7,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim between decorations",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.9,
+   "throw": 8.7,
+   "result": 11.4
+  },
+  "airTime": 2,
+  "setpos": "setpos 1803.968750 1560.015747 -87.303345;setang -25.493050 175.694473 0.000000",
+  "purpose": "Clears the Platform before T commits from A Main.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-molotov-CudtNYGZlx/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-molotov-CudtNYGZlx/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-molotov-CudtNYGZlx/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-molotov-CudtNYGZlx/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-molotov-CudtNYGZlx/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/molotovs/plat-from-a-main",
+   "published": "2023-11-18",
+   "updated": "2024-01-23",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
+  }
+ },
+ {
+  "id": "anubis-molotov-b-pillar-from-ruins",
+  "map": "anubis",
+  "type": "molotov",
+  "side": "t",
+  "area": "B",
+  "target": "B Pillar",
+  "from": "Ruins",
+  "to": {
+   "x": 331.6,
+   "y": 577.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 244.4,
+   "y": 649.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand aligned to brick lines",
+  "aimText": "Aim to bottom left of first line of hieroglyphs",
+  "throwText": "Walk + Left click throw",
+  "technique": "Left click",
+  "movement": "Walk",
+  "chapters": {
+   "start": 0.5,
+   "aim": 5.1,
+   "throw": 10.2,
+   "result": 13.1
+  },
+  "airTime": 1.7,
+  "setpos": "setpos -1520.245850 -63.970886 64.031250;setang -16.604620 104.009193 0.000000",
+  "purpose": "Clears the B Pillar before T leaves B Main.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-molotov-XoHHl3wDW8/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-molotov-XoHHl3wDW8/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-molotov-XoHHl3wDW8/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-molotov-XoHHl3wDW8/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-molotov-XoHHl3wDW8/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/molotovs/b-pillar-from-ruins",
+   "published": "2023-11-18",
+   "updated": "2024-01-23",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "The patch notes for the January 2026 rework do not list this area. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "anubis-molotov-backsite-from-ebox-b",
+  "map": "anubis",
+  "type": "molotov",
+  "side": "t",
+  "area": "B",
+  "target": "Backsite",
+  "from": "E-Box",
+  "to": {
+   "x": 406.8,
+   "y": 523.4,
+   "level": "upper"
+  },
+  "start": {
+   "x": 384.3,
+   "y": 627.6,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at notch on wire",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.8,
+   "throw": 7.0,
+   "result": 9.8
+  },
+  "airTime": 2,
+  "setpos": "setpos -789.970764 52.029472 -27.539139;setang -23.754007 72.047424 -0.000000",
+  "purpose": "Clears the back of B before T comes out of E-Box.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-molotov-cGhLlwmD3e/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-molotov-cGhLlwmD3e/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-molotov-cGhLlwmD3e/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-molotov-cGhLlwmD3e/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-molotov-cGhLlwmD3e/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/molotovs/backsite-from-ebox-b",
+   "published": "2026-04-19",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 5,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=50418d99-3b6c-4544-9e50-60b7c936e851",
+    "text": "5 throws in pro matches use this start and aim (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "The same start and aim appear in recent pro match demos. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-molotov-pillar-from-b-long-pro",
+  "map": "anubis",
+  "type": "molotov",
+  "side": "t",
+  "area": "B",
+  "target": "Pillar",
+  "from": "B Long",
+  "to": {
+   "x": 342.1,
+   "y": 568.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 292.7,
+   "y": 697.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -1267.96 -314.50 10.77;setang -26.66 89.54 0",
+  "purpose": "Clears the B Pillar from distance before T commits.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/293e7c53-e2bd-4618-8d41-58a9d74182c6.mp4?v=1795487861",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/293e7c53-e2bd-4618-8d41-58a9d74182c6.webp?v=7720826e",
+   "aimImage": "https://media.smokes.fyi/povs/293e7c53-e2bd-4618-8d41-58a9d74182c6.webp?v=7720826e"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_anubis&lineup=293e7c53-e2bd-4618-8d41-58a9d74182c6",
+   "published": "2026-08-29",
+   "updated": "2026-12-11",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 36,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=293e7c53-e2bd-4618-8d41-58a9d74182c6",
+    "text": "36 throws in pro matches by 15 teams, including AURORA, FAZE, G2, NAVI (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-molotov-e-box-from-bridge-pro",
+  "map": "anubis",
+  "type": "molotov",
+  "side": "t",
+  "area": "Mid",
+  "target": "E-Box",
+  "from": "Bridge",
+  "to": {
+   "x": 391.8,
+   "y": 573.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 472.8,
+   "y": 574.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward 1 to 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward 1 to 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -327.88 331.54 -119.97;setang -14.16 -125.84 0",
+  "purpose": "Clears E-Box before T moves from Bridge toward B.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/8ee7bff2-0163-420c-8a31-20e799eb93e1.mp4?v=1795730156",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/8ee7bff2-0163-420c-8a31-20e799eb93e1.webp?v=fc2e62bf",
+   "aimImage": "https://media.smokes.fyi/povs/8ee7bff2-0163-420c-8a31-20e799eb93e1.webp?v=fc2e62bf"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_anubis&lineup=8ee7bff2-0163-420c-8a31-20e799eb93e1",
+   "published": "2026-09-05",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 66,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=8ee7bff2-0163-420c-8a31-20e799eb93e1",
+    "text": "66 throws in pro matches by 30 teams, including AURORA, FALCONS, FAZE, G2 (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-molotov-mid-doors-from-ruins-pro",
+  "map": "anubis",
+  "type": "molotov",
+  "side": "t",
+  "area": "Mid",
+  "target": "Mid Doors",
+  "from": "Ruins",
+  "to": {
+   "x": 567.6,
+   "y": 542.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 363.4,
+   "y": 802.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward about 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward about 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -898.96 -862.45 106.03;setang -7.63 47.31 0",
+  "purpose": "Early fire at Mid Doors, so CTs cannot take the first mid fight there.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/4d08e552-1833-4fd2-88c0-4e9c542c70bc.mp4?v=1795486421",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/4d08e552-1833-4fd2-88c0-4e9c542c70bc.webp?v=35247e74",
+   "aimImage": "https://media.smokes.fyi/povs/4d08e552-1833-4fd2-88c0-4e9c542c70bc.webp?v=35247e74"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_anubis&lineup=4d08e552-1833-4fd2-88c0-4e9c542c70bc",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 185,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=4d08e552-1833-4fd2-88c0-4e9c542c70bc",
+    "text": "185 throws in pro matches by 31 teams, including AURORA, FALCONS, G2, NAVI (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-molotov-top-mid-from-bridge",
+  "map": "anubis",
+  "type": "molotov",
+  "side": "t",
+  "area": "Mid",
+  "target": "Top Mid",
+  "from": "Bridge",
+  "to": {
+   "x": 518.6,
+   "y": 491.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 434.0,
+   "y": 702.7,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at edge of wall, align with notch in bricks",
+  "aimText": "Aim at center of light bricks on building",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 6.8,
+   "throw": 10.2,
+   "result": 12.9
+  },
+  "airTime": 2,
+  "setpos": "setpos -530.423828 -340.031250 130.031250;setang -16.368109 63.634293 0.000000",
+  "purpose": "Stops CTs from peeking mid while T holds Bridge.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-molotov-W9w4iMnVJQ/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-molotov-W9w4iMnVJQ/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-molotov-W9w4iMnVJQ/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-molotov-W9w4iMnVJQ/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-molotov-W9w4iMnVJQ/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/molotovs/top-mid-from-bridge",
+   "published": "2023-11-18",
+   "updated": "2024-01-23",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
+  }
+ },
+ {
+  "id": "anubis-molotov-window-from-alley",
+  "map": "anubis",
+  "type": "molotov",
+  "side": "t",
+  "area": "Mid",
+  "target": "Window (Mid Doors)",
+  "from": "Alley",
+  "to": {
+   "x": 586.8,
+   "y": 536.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 739.5,
+   "y": 737.1,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Align at tip and top of arch",
+  "throwText": "Run + Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.9,
+   "throw": 8.8,
+   "result": 12.2
+  },
+  "airTime": 2.5,
+  "setpos": "setpos 1063.957031 -519.620422 37.883110;setang 3.795336 122.898972 0.000000",
+  "purpose": "Burns the area under the mid window, thrown from Alley.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-molotov-jgloionOWp/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-molotov-jgloionOWp/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-molotov-jgloionOWp/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-molotov-jgloionOWp/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-molotov-jgloionOWp/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/molotovs/window-from-alley",
+   "published": "2026-04-19",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Published after the last large change to this area that I found."
+  }
+ },
+ {
+  "id": "anubis-molotov-window-from-ruins",
+  "map": "anubis",
+  "type": "molotov",
+  "side": "t",
+  "area": "Mid",
+  "target": "Window (Mid Doors)",
+  "from": "Ruins",
+  "to": {
+   "x": 586.8,
+   "y": 536.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 315.0,
+   "y": 856.7,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim left of corner of stairs",
+  "throwText": "Run + Jump + Left click throw Release at 2nd stair",
+  "technique": "Jump throw, left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.4,
+   "throw": 7.0,
+   "result": 10.5
+  },
+  "airTime": 2.3,
+  "setpos": "setpos -1151.926025 -1143.983887 128.031250;setang 9.258119 47.988346 0.000000",
+  "purpose": "Burns the area under the mid window so CTs cannot hold it.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-molotov-0AQRja0EZK/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-molotov-0AQRja0EZK/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-molotov-0AQRja0EZK/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-molotov-0AQRja0EZK/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-molotov-0AQRja0EZK/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/molotovs/window-from-ruins",
+   "published": "2026-04-19",
+   "updated": "2026-07-12",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Published after the last large change to this area that I found."
+  }
+ },
+ {
+  "id": "anubis-molotov-a-main-from-fountain-pro",
+  "map": "anubis",
+  "type": "molotov",
+  "side": "ct",
+  "area": "A",
+  "target": "A Main",
+  "from": "Fountain",
+  "to": {
+   "x": 778.7,
+   "y": 471.6,
+   "level": "upper"
+  },
+  "start": {
+   "x": 840.0,
+   "y": 329.1,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward 1 to 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward 1 to 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 1588.87 1610.15 -151.97;setang -8.74 -85.79 0",
+  "purpose": "Holds the A Main door for a few seconds.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/6a469f88-caed-47b0-9cfd-af8fd7d3bc2a.mp4?v=1795730338",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/6a469f88-caed-47b0-9cfd-af8fd7d3bc2a.webp?v=c18ce0d1",
+   "aimImage": "https://media.smokes.fyi/povs/6a469f88-caed-47b0-9cfd-af8fd7d3bc2a.webp?v=c18ce0d1"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_anubis&lineup=6a469f88-caed-47b0-9cfd-af8fd7d3bc2a",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 65,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=6a469f88-caed-47b0-9cfd-af8fd7d3bc2a",
+    "text": "65 throws in pro matches by 35 teams, including AURORA, FALCONS, FAZE, G2 (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-molotov-pillar-from-back-heaven",
+  "map": "anubis",
+  "type": "molotov",
+  "side": "ct",
+  "area": "A",
+  "target": "Pillar",
+  "from": "Back Heaven",
+  "to": {
+   "x": 863.8,
+   "y": 275.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 641.6,
+   "y": 248.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand on third step from top, on tip of trangle",
+  "aimText": "Aim where border meets wall",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 6.8,
+   "throw": 12.4,
+   "result": 14.8
+  },
+  "airTime": 2,
+  "setpos": "setpos 553.322388 2029.174561 12.968491;setang -18.824253 -11.188998 0.000000",
+  "purpose": "Burns the A Pillar to stop a push or clear it in a retake.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-molotov-B6IZw1pAbb/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-molotov-B6IZw1pAbb/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-molotov-B6IZw1pAbb/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-molotov-B6IZw1pAbb/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-molotov-B6IZw1pAbb/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/molotovs/pillar-from-back-heaven",
+   "published": "2024-09-11",
+   "updated": "2025-02-25",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "A third-party practice map replayed this throw in the CS2 engine and it landed on target. Data published 9 December 2026."
+  }
+ },
+ {
+  "id": "anubis-molotov-water-from-a-connector-pro",
+  "map": "anubis",
+  "type": "molotov",
+  "side": "ct",
+  "area": "A",
+  "target": "Water",
+  "from": "A Connector",
+  "to": {
+   "x": 770.1,
+   "y": 492.1,
+   "level": "upper"
+  },
+  "start": {
+   "x": 663.6,
+   "y": 373.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then jump and left + right-click.",
+  "technique": "Jump throw, left + right click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 667.97 1379.96 -87.97;setang 6.38 -45.83 0",
+  "purpose": "Stops T from moving through Water.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/ab5d6294-768e-4784-9cae-864e2303dc54.mp4?v=1795730220",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/ab5d6294-768e-4784-9cae-864e2303dc54.webp?v=5dec4311",
+   "aimImage": "https://media.smokes.fyi/povs/ab5d6294-768e-4784-9cae-864e2303dc54.webp?v=5dec4311"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_anubis&lineup=ab5d6294-768e-4784-9cae-864e2303dc54",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 88,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=ab5d6294-768e-4784-9cae-864e2303dc54",
+    "text": "88 throws in pro matches by 22 teams, including AURORA, FALCONS, FAZE, SPIRIT (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-molotov-b-default-from-sniper",
+  "map": "anubis",
+  "type": "molotov",
+  "side": "ct",
+  "area": "B",
+  "target": "B Default",
+  "from": "Sniper",
+  "to": {
+   "x": 308.9,
+   "y": 525.4,
+   "level": "upper"
+  },
+  "start": {
+   "x": 316.1,
+   "y": 300.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at pillar/corner",
+  "aimText": "Aim at scaffolding between pillar and bricks",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.0,
+   "throw": 7.5,
+   "result": 9.8
+  },
+  "airTime": 1.7,
+  "setpos": "setpos -1146.139038 1759.905029 112.031250;setang -8.399689 -92.140213 0.000000",
+  "purpose": "Denies the default plant on B, useful for a retake.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-molotov-ut2lTA4iP7/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-molotov-ut2lTA4iP7/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-molotov-ut2lTA4iP7/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-molotov-ut2lTA4iP7/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-molotov-ut2lTA4iP7/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/molotovs/b-default-from-sniper",
+   "published": "2023-11-21",
+   "updated": "2024-01-23",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "The patch notes for the January 2026 rework do not list this area. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "anubis-molotov-backsite-from-temple",
+  "map": "anubis",
+  "type": "molotov",
+  "side": "ct",
+  "area": "B",
+  "target": "Backsite",
+  "from": "Temple",
+  "to": {
+   "x": 403.9,
+   "y": 478.8,
+   "level": "upper"
+  },
+  "start": {
+   "x": 414.3,
+   "y": 408.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand on brick line",
+  "aimText": "Aim at tip of brick",
+  "throwText": "Run + Left click throw",
+  "technique": "Left click",
+  "movement": "Run forward",
+  "chapters": {
+   "start": 0.5,
+   "aim": 5.5,
+   "throw": 9.7,
+   "result": 11.9
+  },
+  "airTime": 1.4,
+  "setpos": "setpos -633.484985 1193.968750 100.439987;setang -8.133836 -155.299332 0.000000",
+  "purpose": "Clears the back of B for a retake.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-molotov-CPtEsJWBVC/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-molotov-CPtEsJWBVC/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-molotov-CPtEsJWBVC/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-molotov-CPtEsJWBVC/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-molotov-CPtEsJWBVC/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/molotovs/backsite-from-temple",
+   "published": "2023-11-18",
+   "updated": "2024-01-23",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
+  }
+ },
+ {
+  "id": "anubis-molotov-bridge-from-a-connector-pro",
+  "map": "anubis",
+  "type": "molotov",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Bridge",
+  "from": "A Connector",
+  "to": {
+   "x": 513.2,
+   "y": 601.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 589.5,
+   "y": 382.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward about 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward about 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 281.01 1333.11 -31.97;setang -6.3 -117.8 0",
+  "purpose": "Stops a T cross over Bridge.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/056eee51-29b1-4790-b7b5-61477c59d840.mp4?v=1795730434",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/056eee51-29b1-4790-b7b5-61477c59d840.webp?v=6c1f8b16",
+   "aimImage": "https://media.smokes.fyi/povs/056eee51-29b1-4790-b7b5-61477c59d840.webp?v=6c1f8b16"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_anubis&lineup=056eee51-29b1-4790-b7b5-61477c59d840",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 54,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=056eee51-29b1-4790-b7b5-61477c59d840",
+    "text": "54 throws in pro matches by 40 teams, including AURORA, FALCONS, FAZE, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-flash-a-main-from-t-stairs-pro",
+  "map": "anubis",
+  "type": "flash",
+  "side": "t",
+  "area": "A",
+  "target": "A Main",
+  "from": "T Stairs",
+  "to": {
+   "x": 797.3,
+   "y": 476.1,
+   "level": "upper"
+  },
+  "start": {
+   "x": 675.4,
+   "y": 657.1,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward 1 to 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward 1 to 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 729.66 -101.83 -95.61;setang -5.58 60.64 0",
+  "purpose": "Blinds the A Main area for a T entry.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/ae100f30-7b72-49b8-894a-bd50012ed5a2.mp4?v=1795486572",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/ae100f30-7b72-49b8-894a-bd50012ed5a2.webp?v=dc677deb",
+   "aimImage": "https://media.smokes.fyi/povs/ae100f30-7b72-49b8-894a-bd50012ed5a2.webp?v=dc677deb"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_anubis&lineup=ae100f30-7b72-49b8-894a-bd50012ed5a2",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 94,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=ae100f30-7b72-49b8-894a-bd50012ed5a2",
+    "text": "94 throws in pro matches by 28 teams, including AURORA, FALCONS, FAZE, G2 (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-flash-a-main-from-water",
+  "map": "anubis",
+  "type": "flash",
+  "side": "t",
+  "area": "A",
+  "target": "A Main",
+  "from": "Water",
+  "to": {
+   "x": 844.0,
+   "y": 460.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 675.9,
+   "y": 537.9,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand in corner",
+  "aimText": "Aim at tip",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.1,
+   "throw": 7.5,
+   "result": null
+  },
+  "airTime": 1.6,
+  "setpos": "setpos 732.031250 520.031250 -87.968750;setang -6.751637 29.049162 0.000000",
+  "purpose": "Flash over A Main and the site for players coming up from Water.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-flashbang-TsN99mJyZ3/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-flashbang-TsN99mJyZ3/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-flashbang-TsN99mJyZ3/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-flashbang-TsN99mJyZ3/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-flashbang-TsN99mJyZ3/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/flashbangs/a-main-from-water",
+   "published": "2023-11-18",
+   "updated": "2023-11-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 49,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=11964ede-9af1-4760-8694-69da59d802c8",
+    "text": "49 throws in pro matches use this start and aim (Smokes.fyi count)."
+   },
+   {
+    "source": "VSEM PRAC / HLTV",
+    "url": "https://www.hltv.org/matches/2393226/spirit-vs-falcons-iem-rio-2026",
+    "text": "m0NESY threw it at IEM Rio 2026, round 7."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "third-party-replay",
+    "note": "Replayed in the CS2 engine by the VSEM PRAC practice map project. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Pro players used the same throw on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-flash-a-site-from-water",
+  "map": "anubis",
+  "type": "flash",
+  "side": "t",
+  "area": "A",
+  "target": "A Site",
+  "from": "Water",
+  "to": {
+   "x": 785.7,
+   "y": 325.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 701.8,
+   "y": 507.5,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand on lily pad flower",
+  "aimText": "Aim at intersection of brick lines",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.5,
+   "throw": 7.6,
+   "result": null
+  },
+  "airTime": 1.6,
+  "setpos": "setpos 867.635498 678.730530 -124.821838;setang -6.906279 61.995499 0.000000",
+  "purpose": "Blinds the A site for an entry from Water.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-flashbang-8KStAVU76C/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-flashbang-8KStAVU76C/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-flashbang-8KStAVU76C/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-flashbang-8KStAVU76C/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-flashbang-8KStAVU76C/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/flashbangs/a-site-from-water",
+   "published": "2023-11-18",
+   "updated": "2023-11-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
+  }
+ },
+ {
+  "id": "anubis-flash-b-site-from-ruins",
+  "map": "anubis",
+  "type": "flash",
+  "side": "t",
+  "area": "B",
+  "target": "B Site",
+  "from": "Ruins",
+  "to": {
+   "x": 284.2,
+   "y": 567.1,
+   "level": "upper"
+  },
+  "start": {
+   "x": 341.0,
+   "y": 676.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at middle of door",
+  "aimText": "Aim at edge/shadow",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.9,
+   "throw": 7.7,
+   "result": null
+  },
+  "airTime": 1.6,
+  "setpos": "setpos -1016.032288 -200.749329 64.031250;setang -48.450230 122.507690 0.000000",
+  "purpose": "Blinds the B anchor before leaving B Main.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-flashbang-7tUUJ7tcuY/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-flashbang-7tUUJ7tcuY/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-flashbang-7tUUJ7tcuY/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-flashbang-7tUUJ7tcuY/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-flashbang-7tUUJ7tcuY/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/flashbangs/b-site-from-ruins",
+   "published": "2023-11-18",
+   "updated": "2023-11-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "The patch notes for the January 2026 rework do not list this area. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "anubis-flash-bridge-from-top-mid-pro",
+  "map": "anubis",
+  "type": "flash",
+  "side": "t",
+  "area": "Mid",
+  "target": "Bridge",
+  "from": "Top Mid",
+  "to": {
+   "x": 533.1,
+   "y": 554.4,
+   "level": "upper"
+  },
+  "start": {
+   "x": 468.4,
+   "y": 719.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -350.76 -425.00 0.27;setang -27.0 68.61 0",
+  "purpose": "Blinds CTs in mid and around Bridge before T crosses.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/5d6a10bd-8b2b-4e0e-a7f0-de4df2bbb44c.mp4?v=1795486516",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/5d6a10bd-8b2b-4e0e-a7f0-de4df2bbb44c.webp?v=3c69ff84",
+   "aimImage": "https://media.smokes.fyi/povs/5d6a10bd-8b2b-4e0e-a7f0-de4df2bbb44c.webp?v=3c69ff84"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_anubis&lineup=5d6a10bd-8b2b-4e0e-a7f0-de4df2bbb44c",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 102,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=5d6a10bd-8b2b-4e0e-a7f0-de4df2bbb44c",
+    "text": "102 throws in pro matches by 27 teams, including AURORA, FALCONS, G2, NAVI (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-flash-canals-from-t-mid",
+  "map": "anubis",
+  "type": "flash",
+  "side": "t",
+  "area": "Mid",
+  "target": "Canals",
+  "from": "T Mid",
+  "to": {
+   "x": 555.2,
+   "y": 610.8,
+   "level": "upper"
+  },
+  "start": {
+   "x": 469.6,
+   "y": 691.0,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand roughly on shadow",
+  "aimText": "Aim in door way",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.0,
+   "throw": 7.3,
+   "result": null
+  },
+  "airTime": 1.6,
+  "setpos": "setpos -344.447754 -278.881470 64.263298;setang 0.613780 57.495152 -0.000000",
+  "purpose": "Blinds players in Canals before T drops or crosses.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-flashbang-Z4BvNaWprz/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-flashbang-Z4BvNaWprz/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-flashbang-Z4BvNaWprz/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-flashbang-Z4BvNaWprz/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-flashbang-Z4BvNaWprz/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/flashbangs/canals-from-t-mid",
+   "published": "2023-11-18",
+   "updated": "2023-11-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
+  }
+ },
+ {
+  "id": "anubis-flash-water-from-heaven",
+  "map": "anubis",
+  "type": "flash",
+  "side": "ct",
+  "area": "A",
+  "target": "Water",
+  "from": "Heaven",
+  "to": {
+   "x": 703.6,
+   "y": 460.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 679.3,
+   "y": 246.6,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at middle of pillar",
+  "aimText": "Aim at tip of rock",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.7,
+   "throw": 6.7,
+   "result": null
+  },
+  "airTime": 1.6,
+  "setpos": "setpos 750.031250 2040.542725 24.031250;setang -21.472740 -81.185501 0.000000",
+  "purpose": "Blinds T in Water while a CT holds from Heaven.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-flashbang-YH8UBgnccd/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-flashbang-YH8UBgnccd/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-flashbang-YH8UBgnccd/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-flashbang-YH8UBgnccd/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-flashbang-YH8UBgnccd/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/flashbangs/water-from-heaven",
+   "published": "2023-11-18",
+   "updated": "2023-11-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
+  }
+ },
+ {
+  "id": "anubis-flash-water-from-heaven-pro",
+  "map": "anubis",
+  "type": "flash",
+  "side": "ct",
+  "area": "A",
+  "target": "Water",
+  "from": "Heaven",
+  "to": {
+   "x": 766.7,
+   "y": 467.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 718.2,
+   "y": 250.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 952.96 2020.94 -151.97;setang -0.1 -77.51 0",
+  "purpose": "Blinds T in Water for a CT peek from Heaven.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/70d025d1-4268-4962-9ca5-1280635296da.mp4?v=1795730241",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/70d025d1-4268-4962-9ca5-1280635296da.webp?v=b601ecff",
+   "aimImage": "https://media.smokes.fyi/povs/70d025d1-4268-4962-9ca5-1280635296da.webp?v=b601ecff"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_anubis&lineup=70d025d1-4268-4962-9ca5-1280635296da",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 84,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=70d025d1-4268-4962-9ca5-1280635296da",
+    "text": "84 throws in pro matches by 21 teams, including AURORA, FAZE, FURIA, G2 (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-flash-b-main-from-ct-pro",
+  "map": "anubis",
+  "type": "flash",
+  "side": "ct",
+  "area": "B",
+  "target": "B Main",
+  "from": "CT",
+  "to": {
+   "x": 232.8,
+   "y": 594.4,
+   "level": "upper"
+  },
+  "start": {
+   "x": 319.7,
+   "y": 400.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -1127.31 1236.04 12.16;setang 5.92 -114.32 0",
+  "purpose": "Blinds the B Main exit for a CT peek or retake.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/b27d901a-acff-44ad-9ecb-c94642a3fc99.mp4?v=1795730542",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/b27d901a-acff-44ad-9ecb-c94642a3fc99.webp?v=3b3de399",
+   "aimImage": "https://media.smokes.fyi/povs/b27d901a-acff-44ad-9ecb-c94642a3fc99.webp?v=3b3de399"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_anubis&lineup=b27d901a-acff-44ad-9ecb-c94642a3fc99",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 38,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=b27d901a-acff-44ad-9ecb-c94642a3fc99",
+    "text": "38 throws in pro matches by 17 teams, including AURORA, FALCONS, FAZE, G2 (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-flash-bridge-from-b-site-pro",
+  "map": "anubis",
+  "type": "flash",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Bridge",
+  "from": "B Site",
+  "to": {
+   "x": 490.2,
+   "y": 588.9,
+   "level": "upper"
+  },
+  "start": {
+   "x": 345.6,
+   "y": 544.9,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward 1 to 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward 1 to 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -992.17 483.82 1.03;setang 11.57 -40.66 0",
+  "purpose": "Blinds T crossing Bridge while CT holds from B.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/86a9c228-b758-4ed8-b3c1-b825bdaec215.mp4?v=1795730315",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/86a9c228-b758-4ed8-b3c1-b825bdaec215.webp?v=2c819dc2",
+   "aimImage": "https://media.smokes.fyi/povs/86a9c228-b758-4ed8-b3c1-b825bdaec215.webp?v=2c819dc2"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_anubis&lineup=86a9c228-b758-4ed8-b3c1-b825bdaec215",
+   "published": "2026-11-02",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 55,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=86a9c228-b758-4ed8-b3c1-b825bdaec215",
+    "text": "55 throws in pro matches by 36 teams, including AURORA, FALCONS, FAZE, G2 (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-flash-bridge-from-connector",
+  "map": "anubis",
+  "type": "flash",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Bridge",
+  "from": "Connector",
+  "to": {
+   "x": 513.6,
+   "y": 570.1,
+   "level": "upper"
+  },
+  "start": {
+   "x": 608.4,
+   "y": 407.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at edge near door frame",
+  "aimText": "Align to tip and border",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.4,
+   "throw": 8.4,
+   "result": null
+  },
+  "airTime": 1.6,
+  "setpos": "setpos 379.972473 1199.472168 43.547852;setang -20.326710 -118.338989 0.000000",
+  "purpose": "Blinds T on Bridge for a CT fight from Connector.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-flashbang-BH8dveFz2t/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-flashbang-BH8dveFz2t/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-flashbang-BH8dveFz2t/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-flashbang-BH8dveFz2t/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-flashbang-BH8dveFz2t/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/flashbangs/bridge-from-connector",
+   "published": "2023-11-18",
+   "updated": "2023-11-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
+  }
+ },
+ {
+  "id": "anubis-flash-window-from-a-connector-pro",
+  "map": "anubis",
+  "type": "flash",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Window",
+  "from": "A Connector",
+  "to": {
+   "x": 529.5,
+   "y": 504.2,
+   "level": "upper"
+  },
+  "start": {
+   "x": 610.7,
+   "y": 326.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then left-click.",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 391.94 1623.97 -13.97;setang -13.0 -114.47 0",
+  "purpose": "Blinds T near the mid window for a CT fight.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/d44d8df6-776f-4443-bcc6-ac71f9cab5a6.mp4?v=1795730791",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/d44d8df6-776f-4443-bcc6-ac71f9cab5a6.webp?v=9651a3ac",
+   "aimImage": "https://media.smokes.fyi/povs/d44d8df6-776f-4443-bcc6-ac71f9cab5a6.webp?v=9651a3ac"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_anubis&lineup=d44d8df6-776f-4443-bcc6-ac71f9cab5a6",
+   "published": "2026-08-29",
+   "updated": "2026-12-03",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 27,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=d44d8df6-776f-4443-bcc6-ac71f9cab5a6",
+    "text": "27 throws in pro matches by 15 teams, including AURORA, FALCONS, FURIA, SPIRIT (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-he-a-connector-from-water-pro",
+  "map": "anubis",
+  "type": "he",
+  "side": "t",
+  "area": "A",
+  "target": "A Connector",
+  "from": "Water",
+  "to": {
+   "x": 651.0,
+   "y": 398.7,
+   "level": "upper"
+  },
+  "start": {
+   "x": 802.4,
+   "y": 557.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward 1 to 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward 1 to 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 1392.77 418.63 0.03;setang -8.68 125.63 0",
+  "purpose": "Damages a CT holding A Connector.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/ce18682b-13e6-47bf-8e3f-90cddc5890c0.mp4?v=1795489188",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/ce18682b-13e6-47bf-8e3f-90cddc5890c0.webp?v=2ff22d0b",
+   "aimImage": "https://media.smokes.fyi/povs/ce18682b-13e6-47bf-8e3f-90cddc5890c0.webp?v=2ff22d0b"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_anubis&lineup=ce18682b-13e6-47bf-8e3f-90cddc5890c0",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 21,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=ce18682b-13e6-47bf-8e3f-90cddc5890c0",
+    "text": "21 throws in pro matches by 20 teams, including AURORA, FALCONS, FAZE, G2 (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-he-b-pillar-from-ruins",
+  "map": "anubis",
+  "type": "he",
+  "side": "t",
+  "area": "B",
+  "target": "B Pillar",
+  "from": "Ruins",
+  "to": {
+   "x": 338.6,
+   "y": 572.1,
+   "level": "upper"
+  },
+  "start": {
+   "x": 341.0,
+   "y": 646.9,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at dark notch",
+  "aimText": "Aim at line below dark spot",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 4.2,
+   "throw": 9.2,
+   "result": null
+  },
+  "airTime": 1.7,
+  "setpos": "setpos -1016.028076 -48.590576 64.031250;setang -54.690052 103.106560 0.000000",
+  "purpose": "Damages a player behind the B Pillar.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-he-zZvdqSffyX/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-he-zZvdqSffyX/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-he-zZvdqSffyX/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-he-zZvdqSffyX/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-he-zZvdqSffyX/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/hegrenades/b-pillar-from-ruins",
+   "published": "2023-11-18",
+   "updated": "2025-02-22",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "no-change-found",
+   "note": "The patch notes for the January 2026 rework do not list this area. Nobody retested it for this site."
+  }
+ },
+ {
+  "id": "anubis-he-canals-from-ruins-pro",
+  "map": "anubis",
+  "type": "he",
+  "side": "t",
+  "area": "Mid",
+  "target": "Canals",
+  "from": "Ruins",
+  "to": {
+   "x": 584.3,
+   "y": 564.0,
+   "level": "upper"
+  },
+  "start": {
+   "x": 388.4,
+   "y": 777.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward 1 to 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward 1 to 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -768.70 -729.18 106.03;setang -5.8 47.96 0",
+  "purpose": "Early damage on CTs near Canals and Mid Doors.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/69bf3771-4595-40ec-b2f3-0ab2b80ba26a.mp4?v=1795486998",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/69bf3771-4595-40ec-b2f3-0ab2b80ba26a.webp?v=7e92f0e2",
+   "aimImage": "https://media.smokes.fyi/povs/69bf3771-4595-40ec-b2f3-0ab2b80ba26a.webp?v=7e92f0e2"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_anubis&lineup=69bf3771-4595-40ec-b2f3-0ab2b80ba26a",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 59,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=69bf3771-4595-40ec-b2f3-0ab2b80ba26a",
+    "text": "59 throws in pro matches by 36 teams, including AURORA, FALCONS, FAZE, G2 (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-he-a-main-from-fountain-pro",
+  "map": "anubis",
+  "type": "he",
+  "side": "ct",
+  "area": "A",
+  "target": "A Main",
+  "from": "Fountain",
+  "to": {
+   "x": 780.3,
+   "y": 469.3,
+   "level": "upper"
+  },
+  "start": {
+   "x": 838.0,
+   "y": 330.6,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward 1 to 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward 1 to 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 1578.19 1602.02 -151.97;setang -11.04 -84.69 0",
+  "purpose": "Damages T players waiting behind the A Main door.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/4aba9c76-cfe0-4c1d-b07c-1f9af40c8a18.mp4?v=1795730589",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/4aba9c76-cfe0-4c1d-b07c-1f9af40c8a18.webp?v=cc7e4af6",
+   "aimImage": "https://media.smokes.fyi/povs/4aba9c76-cfe0-4c1d-b07c-1f9af40c8a18.webp?v=cc7e4af6"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_anubis&lineup=4aba9c76-cfe0-4c1d-b07c-1f9af40c8a18",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 33,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=4aba9c76-cfe0-4c1d-b07c-1f9af40c8a18",
+    "text": "33 throws in pro matches by 28 teams, including AURORA, FALCONS, FAZE, FURIA (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-he-a-main-from-plat",
+  "map": "anubis",
+  "type": "he",
+  "side": "ct",
+  "area": "A",
+  "target": "A Main",
+  "from": "Plat",
+  "to": {
+   "x": 770.8,
+   "y": 471.8,
+   "level": "upper"
+  },
+  "start": {
+   "x": 714.8,
+   "y": 337.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand at middle of railing",
+  "aimText": "Aim at intersection of lines",
+  "throwText": "Jump + Left click throw",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 6.6,
+   "throw": 9.5,
+   "result": null
+  },
+  "airTime": 1.7,
+  "setpos": "setpos 935.189697 1566.768555 -23.968750;setang -1.493908 -63.741470 0.000000",
+  "purpose": "Damages a group in A Main.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-he-FnjVkoOTCC/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-he-FnjVkoOTCC/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-he-FnjVkoOTCC/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-he-FnjVkoOTCC/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-he-FnjVkoOTCC/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/hegrenades/a-main-from-plat",
+   "published": "2023-11-18",
+   "updated": "2023-11-18",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
+  }
+ },
+ {
+  "id": "anubis-he-water-from-plat-pro",
+  "map": "anubis",
+  "type": "he",
+  "side": "ct",
+  "area": "A",
+  "target": "Water",
+  "from": "Plat",
+  "to": {
+   "x": 791.8,
+   "y": 552.5,
+   "level": "upper"
+  },
+  "start": {
+   "x": 679.3,
+   "y": 373.4,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Stand still, then jump and left-click.",
+  "technique": "Jump throw, left click",
+  "movement": "Stand still",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos 750.09 1379.10 -82.08;setang 2.9 -58.49 0",
+  "purpose": "Damages T players grouped in Water.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/ef7d0e14-a293-4957-9213-d91cc5df1383.mp4?v=1795730134",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/ef7d0e14-a293-4957-9213-d91cc5df1383.webp?v=cd1f8ae1",
+   "aimImage": "https://media.smokes.fyi/povs/ef7d0e14-a293-4957-9213-d91cc5df1383.webp?v=cd1f8ae1"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_anubis&lineup=ef7d0e14-a293-4957-9213-d91cc5df1383",
+   "published": "2026-08-29",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 91,
+    "firstBuild": 14174,
+    "lastBuild": 14201,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=ef7d0e14-a293-4957-9213-d91cc5df1383",
+    "text": "91 throws in pro matches by 23 teams, including AURORA, FALCONS, FAZE, G2 (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14201 (August to December 2026)."
+  }
+ },
+ {
+  "id": "anubis-he-water-corner-from-plat",
+  "map": "anubis",
+  "type": "he",
+  "side": "ct",
+  "area": "A",
+  "target": "Water Corner",
+  "from": "Plat",
+  "to": {
+   "x": 696.6,
+   "y": 477.8,
+   "level": "upper"
+  },
+  "start": {
+   "x": 701.7,
+   "y": 390.2,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Stand roughly in front to wall",
+  "aimText": "Aim at any tooth on ceiling",
+  "throwText": "Left click throw",
+  "technique": "Left click",
+  "movement": "Stand still",
+  "chapters": {
+   "start": 0.5,
+   "aim": 3.9,
+   "throw": 8.9,
+   "result": null
+  },
+  "airTime": 1.7,
+  "setpos": "setpos 866.940796 1291.037720 -24.128746;setang -53.707478 -90.050941 0.000000",
+  "purpose": "Damages a player in the corner of Water.",
+  "kind": "tutorial",
+  "video": {
+   "webm": "https://assets.csnades.gg/nades/anubis-he-Au2Ql4G98Q/hq.webm",
+   "mp4": "https://assets.csnades.gg/nades/anubis-he-Au2Ql4G98Q/hq.mp4",
+   "mp4Low": "https://assets.csnades.gg/nades/anubis-he-Au2Ql4G98Q/lq.mp4",
+   "poster": "https://assets.csnades.gg/nades/anubis-he-Au2Ql4G98Q/thumbnail.webp",
+   "aimImage": "https://assets.csnades.gg/nades/anubis-he-Au2Ql4G98Q/lineup.webp"
+  },
+  "source": {
+   "name": "CSNADES.gg",
+   "url": "https://csnades.gg/anubis/hegrenades/water-corner-from-plat",
+   "published": "2025-01-15",
+   "updated": "2025-01-15",
+   "dateLabel": "Published"
+  },
+  "proUse": [],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "not-tested",
+    "note": "Not tested in the game for this site."
+   }
+  },
+  "currency": {
+   "status": "recheck",
+   "note": "The Anubis rework of 21 January 2026 changed this area after the video was published."
+  }
+ },
+ {
+  "id": "anubis-he-bridge-from-b-site-pro",
+  "map": "anubis",
+  "type": "he",
+  "side": "ct",
+  "area": "Mid",
+  "target": "Bridge",
+  "from": "B Site",
+  "to": {
+   "x": 481.2,
+   "y": 590.4,
+   "level": "upper"
+  },
+  "start": {
+   "x": 353.7,
+   "y": 551.8,
+   "level": "upper"
+  },
+  "prepare": null,
+  "startText": "Copy the setpos command or match the first seconds of the video.",
+  "aimText": "Put the crosshair where the close-up near the start of the video and the still image show it.",
+  "throwText": "Run forward 1 to 2 steps, then left-click.",
+  "technique": "Left click",
+  "movement": "Run forward 1 to 2 steps",
+  "chapters": null,
+  "airTime": null,
+  "setpos": "setpos -949.90 447.35 -9.29;setang 8.91 -42.53 0",
+  "purpose": "Damages T players crossing Bridge.",
+  "kind": "pro-reconstruction",
+  "video": {
+   "webm": null,
+   "mp4": "https://media.smokes.fyi/videos/2e207c7a-c88f-4865-857e-52a10ee88a83.mp4?v=1795730868",
+   "mp4Low": null,
+   "poster": "https://media.smokes.fyi/povs/2e207c7a-c88f-4865-857e-52a10ee88a83.webp?v=8d03e05a",
+   "aimImage": "https://media.smokes.fyi/povs/2e207c7a-c88f-4865-857e-52a10ee88a83.webp?v=8d03e05a"
+  },
+  "source": {
+   "name": "Smokes.fyi",
+   "url": "https://www.smokes.fyi/?map=de_anubis&lineup=2e207c7a-c88f-4865-857e-52a10ee88a83",
+   "published": "2026-10-26",
+   "updated": "2026-12-20",
+   "dateLabel": "Added to Smokes.fyi"
+  },
+  "proUse": [
+   {
+    "source": "Smokes.fyi",
+    "throws": 24,
+    "firstBuild": 14174,
+    "lastBuild": 14200,
+    "url": "https://www.smokes.fyi/?map=de_anubis&lineup=2e207c7a-c88f-4865-857e-52a10ee88a83",
+    "text": "24 throws in pro matches by 23 teams, including AURORA, FALCONS, G2, NAVI (Smokes.fyi count)."
+   }
+  ],
+  "verification": {
+   "source": {
+    "status": "verified",
+    "date": "2026-12-22"
+   },
+   "video": {
+    "status": "verified",
+    "date": "2026-12-22",
+    "method": "Frames of the start, aim, throw and result were compared with this description."
+   },
+   "inGame": {
+    "status": "seen-in-pro-matches",
+    "note": "Taken from pro match demos and recorded in CS2 by Smokes.fyi. Not tested again for this site."
+   }
+  },
+  "currency": {
+   "status": "current",
+   "note": "Seen in pro matches on game builds 14174 to 14200 (August to December 2026)."
+  }
+ }
+]

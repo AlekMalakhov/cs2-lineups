@@ -1,0 +1,386 @@
+[
+ {
+  "id": "headshot",
+  "name": "Headshot",
+  "aliases": [],
+  "area": "Ramp",
+  "level": "upper",
+  "x": 582,
+  "y": 289,
+  "major": false
+ },
+ {
+  "id": "ramp",
+  "name": "Ramp",
+  "aliases": [
+   "Ramp room"
+  ],
+  "area": "Ramp",
+  "level": "upper",
+  "x": 582,
+  "y": 348,
+  "major": true
+ },
+ {
+  "id": "big-box",
+  "name": "Big Box",
+  "aliases": [],
+  "area": "Ramp",
+  "level": "upper",
+  "x": 563,
+  "y": 379,
+  "major": false
+ },
+ {
+  "id": "heaven-hell",
+  "name": "Heaven / Hell",
+  "aliases": [
+   "Heaven",
+   "Hell"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 663,
+  "y": 467,
+  "major": true
+ },
+ {
+  "id": "rafters",
+  "name": "Rafters",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 584,
+  "y": 455,
+  "major": false
+ },
+ {
+  "id": "radio",
+  "name": "Radio",
+  "aliases": [],
+  "area": "Lobby",
+  "level": "upper",
+  "x": 472,
+  "y": 490,
+  "major": true
+ },
+ {
+  "id": "trophy",
+  "name": "Trophy",
+  "aliases": [],
+  "area": "Lobby",
+  "level": "upper",
+  "x": 509,
+  "y": 478,
+  "major": true
+ },
+ {
+  "id": "mustang",
+  "name": "Mustang",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 534,
+  "y": 490,
+  "major": false
+ },
+ {
+  "id": "lockers",
+  "name": "Lockers",
+  "aliases": [
+   "Locker room"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 663,
+  "y": 511,
+  "major": false
+ },
+ {
+  "id": "lobby",
+  "name": "Lobby",
+  "aliases": [
+   "T lobby"
+  ],
+  "area": "Lobby",
+  "level": "upper",
+  "x": 484,
+  "y": 534,
+  "major": true
+ },
+ {
+  "id": "t-roof",
+  "name": "T Roof",
+  "aliases": [
+   "Roof"
+  ],
+  "area": "Lobby",
+  "level": "upper",
+  "x": 499,
+  "y": 558,
+  "major": false
+ },
+ {
+  "id": "hut",
+  "name": "Hut",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 550,
+  "y": 560,
+  "major": true
+ },
+ {
+  "id": "squeaky",
+  "name": "Squeaky",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 528,
+  "y": 595,
+  "major": true
+ },
+ {
+  "id": "silo",
+  "name": "Silo",
+  "aliases": [],
+  "area": "Outside",
+  "level": "upper",
+  "x": 503,
+  "y": 648,
+  "major": true
+ },
+ {
+  "id": "main",
+  "name": "Main",
+  "aliases": [
+   "A main",
+   "Mini"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 588,
+  "y": 648,
+  "major": true
+ },
+ {
+  "id": "t-outside",
+  "name": "T Outside",
+  "aliases": [
+   "T yard"
+  ],
+  "area": "Outside",
+  "level": "upper",
+  "x": 445,
+  "y": 660,
+  "major": true
+ },
+ {
+  "id": "outside",
+  "name": "Outside",
+  "aliases": [
+   "Yard"
+  ],
+  "area": "Outside",
+  "level": "upper",
+  "x": 606,
+  "y": 686,
+  "major": true
+ },
+ {
+  "id": "t-red",
+  "name": "T Red",
+  "aliases": [
+   "Red box"
+  ],
+  "area": "Outside",
+  "level": "upper",
+  "x": 582,
+  "y": 728,
+  "major": false
+ },
+ {
+  "id": "ct-red",
+  "name": "CT Red",
+  "aliases": [],
+  "area": "Outside",
+  "level": "upper",
+  "x": 692,
+  "y": 654,
+  "major": false
+ },
+ {
+  "id": "garage",
+  "name": "Garage",
+  "aliases": [],
+  "area": "Outside",
+  "level": "upper",
+  "x": 743,
+  "y": 681,
+  "major": true
+ },
+ {
+  "id": "secret",
+  "name": "Secret",
+  "aliases": [],
+  "area": "Outside",
+  "level": "upper",
+  "x": 687,
+  "y": 755,
+  "major": true
+ },
+ {
+  "id": "headshot-lower",
+  "name": "Headshot",
+  "aliases": [],
+  "area": "Ramp",
+  "level": "lower",
+  "x": 584,
+  "y": 291,
+  "major": false
+ },
+ {
+  "id": "ramp-lower",
+  "name": "Ramp",
+  "aliases": [],
+  "area": "Ramp",
+  "level": "lower",
+  "x": 584,
+  "y": 339,
+  "major": true
+ },
+ {
+  "id": "bottom-ramp-lower",
+  "name": "Bottom Ramp",
+  "aliases": [
+   "B ramp",
+   "Lower ramp"
+  ],
+  "area": "Ramp",
+  "level": "lower",
+  "x": 584,
+  "y": 400,
+  "major": true
+ },
+ {
+  "id": "dark-lower",
+  "name": "Dark",
+  "aliases": [],
+  "area": "B",
+  "level": "lower",
+  "x": 613,
+  "y": 465,
+  "major": true
+ },
+ {
+  "id": "control-lower",
+  "name": "Control",
+  "aliases": [
+   "Control room",
+   "Command"
+  ],
+  "area": "Ramp",
+  "level": "lower",
+  "x": 671,
+  "y": 488,
+  "major": true
+ },
+ {
+  "id": "double-doors-lower",
+  "name": "Double Doors",
+  "aliases": [
+   "Doubles"
+  ],
+  "area": "B",
+  "level": "lower",
+  "x": 631,
+  "y": 553,
+  "major": true
+ },
+ {
+  "id": "single-door-lower",
+  "name": "Single Door",
+  "aliases": [
+   "Single"
+  ],
+  "area": "B",
+  "level": "lower",
+  "x": 526,
+  "y": 598,
+  "major": false
+ },
+ {
+  "id": "decon-lower",
+  "name": "Decon",
+  "aliases": [],
+  "area": "B",
+  "level": "lower",
+  "x": 521,
+  "y": 618,
+  "major": false
+ },
+ {
+  "id": "vents-lower",
+  "name": "Vents",
+  "aliases": [
+   "Vent"
+  ],
+  "area": "B",
+  "level": "lower",
+  "x": 584,
+  "y": 618,
+  "major": false
+ },
+ {
+  "id": "back-vents-lower",
+  "name": "Back Vents",
+  "aliases": [],
+  "area": "B",
+  "level": "lower",
+  "x": 584,
+  "y": 642,
+  "major": false
+ },
+ {
+  "id": "tunnels-lower",
+  "name": "Tunnels",
+  "aliases": [
+   "Tunnel"
+  ],
+  "area": "B",
+  "level": "lower",
+  "x": 685,
+  "y": 684,
+  "major": true
+ },
+ {
+  "id": "secret-lower",
+  "name": "Secret",
+  "aliases": [],
+  "area": "Outside",
+  "level": "lower",
+  "x": 698,
+  "y": 753,
+  "major": true
+ },
+ {
+  "id": "t-spawn",
+  "name": "T Spawn",
+  "aliases": [],
+  "area": "T",
+  "level": "upper",
+  "x": 206,
+  "y": 566,
+  "major": true
+ },
+ {
+  "id": "ct-spawn",
+  "name": "CT Spawn",
+  "aliases": [],
+  "area": "CT",
+  "level": "upper",
+  "x": 838,
+  "y": 474,
+  "major": true
+ }
+]

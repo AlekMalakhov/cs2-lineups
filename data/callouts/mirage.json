@@ -1,0 +1,534 @@
+[
+ {
+  "id": "van",
+  "name": "Van",
+  "aliases": [
+   "Truck"
+  ],
+  "area": "B",
+  "level": "upper",
+  "x": 207,
+  "y": 204,
+  "major": true
+ },
+ {
+  "id": "plat",
+  "name": "Plat",
+  "aliases": [
+   "Platform",
+   "Balcony"
+  ],
+  "area": "B",
+  "level": "upper",
+  "x": 258,
+  "y": 193,
+  "major": false
+ },
+ {
+  "id": "b-apartments",
+  "name": "B Apartments",
+  "aliases": [
+   "B Apps",
+   "Apps",
+   "Second floor"
+  ],
+  "area": "B",
+  "level": "upper",
+  "x": 367,
+  "y": 193,
+  "major": true
+ },
+ {
+  "id": "t-apartments",
+  "name": "T Apartments",
+  "aliases": [
+   "House",
+   "T Apps"
+  ],
+  "area": "T",
+  "level": "upper",
+  "x": 676,
+  "y": 179,
+  "major": true
+ },
+ {
+  "id": "back-alley",
+  "name": "Back Alley",
+  "aliases": [
+   "Alley"
+  ],
+  "area": "T",
+  "level": "upper",
+  "x": 513,
+  "y": 229,
+  "major": false
+ },
+ {
+  "id": "apps-ramp",
+  "name": "Apps Ramp",
+  "aliases": [
+   "Apps stairs"
+  ],
+  "area": "T",
+  "level": "upper",
+  "x": 811,
+  "y": 223,
+  "major": false
+ },
+ {
+  "id": "jail",
+  "name": "Jail",
+  "aliases": [],
+  "area": "B",
+  "level": "upper",
+  "x": 142,
+  "y": 238,
+  "major": false
+ },
+ {
+  "id": "bench-b",
+  "name": "Bench (B)",
+  "aliases": [],
+  "area": "B",
+  "level": "upper",
+  "x": 160,
+  "y": 279,
+  "major": false
+ },
+ {
+  "id": "b-default",
+  "name": "B Default",
+  "aliases": [
+   "Default"
+  ],
+  "area": "B",
+  "level": "upper",
+  "x": 253,
+  "y": 254,
+  "major": true
+ },
+ {
+  "id": "arches",
+  "name": "Arches",
+  "aliases": [
+   "Arch",
+   "Right arch"
+  ],
+  "area": "B",
+  "level": "upper",
+  "x": 347,
+  "y": 274,
+  "major": false
+ },
+ {
+  "id": "b-short",
+  "name": "B Short",
+  "aliases": [
+   "Short"
+  ],
+  "area": "B",
+  "level": "upper",
+  "x": 446,
+  "y": 298,
+  "major": true
+ },
+ {
+  "id": "side-alley",
+  "name": "Side Alley",
+  "aliases": [],
+  "area": "T",
+  "level": "upper",
+  "x": 718,
+  "y": 316,
+  "major": false
+ },
+ {
+  "id": "bins",
+  "name": "Bins",
+  "aliases": [
+   "Garbage",
+   "Trash"
+  ],
+  "area": "B",
+  "level": "upper",
+  "x": 182,
+  "y": 363,
+  "major": false
+ },
+ {
+  "id": "e-box",
+  "name": "E-Box",
+  "aliases": [
+   "Electric box"
+  ],
+  "area": "B",
+  "level": "upper",
+  "x": 338,
+  "y": 385,
+  "major": false
+ },
+ {
+  "id": "market-door",
+  "name": "Market Door",
+  "aliases": [
+   "Door"
+  ],
+  "area": "B",
+  "level": "upper",
+  "x": 197,
+  "y": 400,
+  "major": false
+ },
+ {
+  "id": "market-window",
+  "name": "Market Window",
+  "aliases": [
+   "Kitchen window"
+  ],
+  "area": "B",
+  "level": "upper",
+  "x": 275,
+  "y": 403,
+  "major": false
+ },
+ {
+  "id": "market",
+  "name": "Market",
+  "aliases": [
+   "Kitchen",
+   "Shop"
+  ],
+  "area": "B",
+  "level": "upper",
+  "x": 245,
+  "y": 450,
+  "major": true
+ },
+ {
+  "id": "ladder-room",
+  "name": "Ladder Room",
+  "aliases": [
+   "Ladder"
+  ],
+  "area": "Mid",
+  "level": "upper",
+  "x": 428,
+  "y": 370,
+  "major": false
+ },
+ {
+  "id": "underpass",
+  "name": "Underpass",
+  "aliases": [
+   "Under",
+   "Tunnel"
+  ],
+  "area": "Mid",
+  "level": "upper",
+  "x": 456,
+  "y": 370,
+  "major": true
+ },
+ {
+  "id": "window",
+  "name": "Window",
+  "aliases": [
+   "Sniper's nest",
+   "Nest",
+   "Mid window"
+  ],
+  "area": "Mid",
+  "level": "upper",
+  "x": 425,
+  "y": 468,
+  "major": true
+ },
+ {
+  "id": "catwalk",
+  "name": "Catwalk",
+  "aliases": [
+   "Cat",
+   "Short"
+  ],
+  "area": "Mid",
+  "level": "upper",
+  "x": 551,
+  "y": 423,
+  "major": true
+ },
+ {
+  "id": "top-mid",
+  "name": "Top Mid",
+  "aliases": [
+   "T mid"
+  ],
+  "area": "Mid",
+  "level": "upper",
+  "x": 710,
+  "y": 426,
+  "major": true
+ },
+ {
+  "id": "mid",
+  "name": "Mid",
+  "aliases": [],
+  "area": "Mid",
+  "level": "upper",
+  "x": 561,
+  "y": 473,
+  "major": true
+ },
+ {
+  "id": "mid-boxes",
+  "name": "Mid Boxes",
+  "aliases": [
+   "Cart"
+  ],
+  "area": "Mid",
+  "level": "upper",
+  "x": 708,
+  "y": 473,
+  "major": false
+ },
+ {
+  "id": "bench-mid",
+  "name": "Bench (Mid)",
+  "aliases": [],
+  "area": "Mid",
+  "level": "upper",
+  "x": 486,
+  "y": 493,
+  "major": false
+ },
+ {
+  "id": "chair",
+  "name": "Chair",
+  "aliases": [],
+  "area": "Mid",
+  "level": "upper",
+  "x": 593,
+  "y": 515,
+  "major": false
+ },
+ {
+  "id": "rat-hole",
+  "name": "Rat Hole",
+  "aliases": [],
+  "area": "Mid",
+  "level": "upper",
+  "x": 390,
+  "y": 532,
+  "major": false
+ },
+ {
+  "id": "connector",
+  "name": "Connector",
+  "aliases": [
+   "Con",
+   "Conn"
+  ],
+  "area": "Mid",
+  "level": "upper",
+  "x": 523,
+  "y": 547,
+  "major": true
+ },
+ {
+  "id": "jungle",
+  "name": "Jungle",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 433,
+  "y": 615,
+  "major": true
+ },
+ {
+  "id": "stairs",
+  "name": "Stairs",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 555,
+  "y": 637,
+  "major": true
+ },
+ {
+  "id": "sandwich",
+  "name": "Sandwich",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 591,
+  "y": 644,
+  "major": false
+ },
+ {
+  "id": "tetris",
+  "name": "Tetris",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 636,
+  "y": 625,
+  "major": false
+ },
+ {
+  "id": "a-ramp",
+  "name": "A Ramp",
+  "aliases": [
+   "Ramp",
+   "A main"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 739,
+  "y": 664,
+  "major": true
+ },
+ {
+  "id": "t-roof",
+  "name": "T Roof",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 811,
+  "y": 640,
+  "major": false
+ },
+ {
+  "id": "balcony",
+  "name": "Balcony",
+  "aliases": [
+   "Palace balcony",
+   "Scaffolding"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 665,
+  "y": 735,
+  "major": false
+ },
+ {
+  "id": "palace",
+  "name": "Palace",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 691,
+  "y": 797,
+  "major": true
+ },
+ {
+  "id": "palace-pillars",
+  "name": "Palace Pillars",
+  "aliases": [
+   "Pillars"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 771,
+  "y": 755,
+  "major": false
+ },
+ {
+  "id": "bench-a",
+  "name": "Bench (A)",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 496,
+  "y": 699,
+  "major": false
+ },
+ {
+  "id": "triple",
+  "name": "Triple",
+  "aliases": [
+   "Triple box"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 531,
+  "y": 749,
+  "major": true
+ },
+ {
+  "id": "a-default",
+  "name": "A Default",
+  "aliases": [
+   "Default"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 600,
+  "y": 752,
+  "major": true
+ },
+ {
+  "id": "ct",
+  "name": "CT",
+  "aliases": [
+   "CT spawn"
+  ],
+  "area": "CT",
+  "level": "upper",
+  "x": 390,
+  "y": 801,
+  "major": true
+ },
+ {
+  "id": "ninja",
+  "name": "Ninja",
+  "aliases": [],
+  "area": "A",
+  "level": "upper",
+  "x": 566,
+  "y": 799,
+  "major": false
+ },
+ {
+  "id": "firebox",
+  "name": "Firebox",
+  "aliases": [
+   "Fire box"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 610,
+  "y": 804,
+  "major": false
+ },
+ {
+  "id": "ticket-booth",
+  "name": "Ticket Booth",
+  "aliases": [
+   "Ticket"
+  ],
+  "area": "A",
+  "level": "upper",
+  "x": 466,
+  "y": 837,
+  "major": true
+ },
+ {
+  "id": "t-spawn",
+  "name": "T Spawn",
+  "aliases": [],
+  "area": "T",
+  "level": "upper",
+  "x": 903,
+  "y": 368,
+  "major": true
+ },
+ {
+  "id": "ct-spawn",
+  "name": "CT Spawn",
+  "aliases": [],
+  "area": "CT",
+  "level": "upper",
+  "x": 327,
+  "y": 714,
+  "major": true
+ }
+]
