@@ -55,6 +55,10 @@ A match needed nearly the same start, view angle and landing point. The limits w
 
 No AI-generated videos are used.
 
+## Languages
+
+The site works in English, Ukrainian and Russian. Claude translated the interface, descriptions, throw steps and executes from the English texts. No native speaker has reviewed them yet, so some terms may sound unusual. A check confirms that every text has a translation. Position names stay in English in every language. Ten kinds of page were opened in both languages at four screen widths, and no English sentence was left on them.
+
 ## Removed content
 
 - 1 obsolete lineup: Inferno, Front Graveyard from Arch.

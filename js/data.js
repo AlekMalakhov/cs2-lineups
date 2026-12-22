@@ -1,14 +1,17 @@
 const cache = new Map();
 
-async function json(path) {
+async function load(path, as) {
   if (!cache.has(path)) {
     cache.set(path, fetch(path).then(r => {
       if (!r.ok) throw new Error(`${path}: ${r.status}`);
-      return r.json();
+      return r[as]();
     }).catch(e => { cache.delete(path); throw e; }));
   }
   return cache.get(path);
 }
+
+const json = path => load(path, 'json');
+export const loadText = path => load(path, 'text');
 
 export const loadMaps = () => json('data/maps.json');
 export const loadExecutes = () => json('data/executes.json');
@@ -44,7 +47,7 @@ export function findCallouts(callouts, q) {
   return callouts.filter(c => allNames(c).some(t => starts(words(t), n)));
 }
 
-const TYPE_WORDS = { smoke: 'smoke', molotov: 'molotov molly incendiary fire', flash: 'flash flashbang', he: 'he grenade nade' };
+const TYPE_WORDS = { smoke: 'smoke смок дим дым', molotov: 'molotov molly incendiary fire молотов моло', flash: 'flash flashbang флешка флеш', he: 'he grenade nade хае граната' };
 
 /** Search by position name. A community name such as "Truck" finds lineups near that callout too. */
 export function searchLineups(lineups, callouts, q) {

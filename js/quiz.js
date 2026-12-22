@@ -1,4 +1,6 @@
 // Callout quiz: the radar hides every name, and the player finds or names a position.
+import { t } from './i18n.js';
+
 const ROUND = 10;
 let q = null;
 
@@ -57,33 +59,33 @@ export function quizView(ctx) {
   const { map, store, esc, paint, panel, place } = ctx;
   if (q && q.map !== map.id) q = null;
   const all = pool(map, store), known = all.filter(c => store.has('known', key(map, c))).length;
-  const head = `<div class="head"><h1>${esc(map.name)} quiz</h1><p>${known} of ${all.length} known</p></div><div class="meter"><b style="width:${known / all.length * 100}%"></b></div>`;
+  const head = `<div class="head"><h1>${esc(t('{map} quiz', { map: map.name }))}</h1><p>${t('{done} of {total} known', { done: known, total: all.length })}</p></div><div class="meter"><b style="width:${known / all.length * 100}%"></b></div>`;
 
   if (!q) {
-    panel.innerHTML = `${head}<div class="quiz"><p>Practice the callouts with the names hidden. A round has ${ROUND} questions and starts with the ones you don't know yet.</p>
-      <div class="big"><button class="btn go" data-quiz="start" data-v="find">Find the spot</button><button class="btn go" data-quiz="start" data-v="name">Name the spot</button></div>
-      <div class="row" role="group" aria-label="Which positions"><button class="chip" data-quiz="size" data-v="main" aria-pressed="${mainOnly(store)}">Main positions</button><button class="chip" data-quiz="size" data-v="all" aria-pressed="${!mainOnly(store)}">All positions</button></div></div>`;
+    panel.innerHTML = `${head}<div class="quiz"><p>${t('Practice the callouts with the names hidden. A round has 10 questions and starts with the ones you do not know yet.')}</p>
+      <div class="big"><button class="btn go" data-quiz="start" data-v="find">${t('Find the spot')}</button><button class="btn go" data-quiz="start" data-v="name">${t('Name the spot')}</button></div>
+      <div class="row" role="group" aria-label="${t('Which positions')}"><button class="chip" data-quiz="size" data-v="main" aria-pressed="${mainOnly(store)}">${t('Main positions')}</button><button class="chip" data-quiz="size" data-v="all" aria-pressed="${!mainOnly(store)}">${t('All positions')}</button></div></div>`;
     paint({ dots: all.filter(c => c.level === ctx.level()) });
     return;
   }
 
   const c = q.items[q.i];
   if (!c) {
-    panel.innerHTML = `${head}<div class="quiz" aria-live="polite"><h2>${q.right} of ${q.items.length} right</h2>
-      ${q.wrong.length ? `<p>Look at these again:</p><ul>${q.wrong.map(w => `<li><a href="#/${map.id}/callouts/${encodeURIComponent(w.id)}">${esc(w.name)}</a></li>`).join('')}</ul>` : '<p>No mistakes in this round.</p>'}
-      <div class="big"><button class="btn go" data-quiz="start" data-v="${q.type}">Next round</button><button class="btn" data-quiz="stop">Change the quiz</button></div></div>`;
+    panel.innerHTML = `${head}<div class="quiz" aria-live="polite"><h2>${t('{done} of {total} right', { done: q.right, total: q.items.length })}</h2>
+      ${q.wrong.length ? `<p>${t('Look at these again:')}</p><ul>${q.wrong.map(w => `<li><a href="#/${map.id}/callouts/${encodeURIComponent(w.id)}">${esc(w.name)}</a></li>`).join('')}</ul>` : `<p>${t('No mistakes in this round.')}</p>`}
+      <div class="big"><button class="btn go" data-quiz="start" data-v="${q.type}">${t('Next round')}</button><button class="btn" data-quiz="stop">${t('Change the quiz')}</button></div></div>`;
     paint({ dots: q.wrong.filter(w => w.level === ctx.level()).map(w => ({ ...w, state: 'bad', text: w.name })) });
     return;
   }
 
   const a = q.answer, floor = place(c) && !(q.type === 'name' && c.height) ? ` <span>${esc(place(c))}</span>` : '';
   const picked = a && map.callouts.find(o => o.id === a.id);
-  const verdict = a ? `<p class="verdict ${a.ok ? 'ok' : 'bad'}">${a.ok ? `Right. This is ${esc(c.name)}.` : q.type === 'find' ? `That was ${esc(picked.name)}. ${esc(c.name)} is marked in green.` : `This is ${esc(c.name)}.`}${c.aliases.length ? ` Also called ${esc(c.aliases.join(', '))}.` : ''}</p>` : '';
-  panel.innerHTML = `${head}<div class="quiz"><p>Question ${q.i + 1} of ${q.items.length}</p>
-    <h2>${q.type === 'find' ? `Where is ${esc(c.name)}?` : c.height ? `What is this spot called? <span>${esc(c.height)}</span>` : 'What is this spot called?'}${q.type === 'find' ? floor : ''}</h2>
-    ${q.type === 'find' ? (a ? '' : '<p>Select a dot on the map.</p>') : `<div class="choices">${q.choices.map(o => `<button class="btn ${a ? (o.id === c.id ? 'right' : o.id === a.id ? 'wrong' : '') : ''}" data-quiz="answer" data-v="${esc(o.id)}" ${a ? 'disabled' : ''}>${esc(o.name)}</button>`).join('')}</div>`}
+  const verdict = a ? `<p class="verdict ${a.ok ? 'ok' : 'bad'}">${a.ok ? esc(t('Right. This is {name}.', c)) : q.type === 'find' ? esc(t('That was {wrong}. {name} is marked in green.', { wrong: picked.name, name: c.name })) : esc(t('This is {name}.', c))}${c.aliases.length ? ` ${t('Also called')}: ${esc(c.aliases.join(', '))}.` : ''}</p>` : '';
+  panel.innerHTML = `${head}<div class="quiz"><p>${t('Question {i} of {total}', { i: q.i + 1, total: q.items.length })}</p>
+    <h2>${q.type === 'find' ? esc(t('Where is {name}?', c)) : c.height ? `${t('What is this spot called?')} <span>${esc(t(c.height))}</span>` : t('What is this spot called?')}${q.type === 'find' ? floor : ''}</h2>
+    ${q.type === 'find' ? (a ? '' : `<p>${t('Select a dot on the map.')}</p>`) : `<div class="choices">${q.choices.map(o => `<button class="btn ${a ? (o.id === c.id ? 'right' : o.id === a.id ? 'wrong' : '') : ''}" data-quiz="answer" data-v="${esc(o.id)}" ${a ? 'disabled' : ''}>${esc(o.name)}</button>`).join('')}</div>`}
     <div aria-live="polite">${verdict}</div>
-    <div class="big">${a ? `<button class="btn go" data-quiz="next">${q.i + 1 < q.items.length ? 'Next question' : 'See the result'}</button>` : ''}<button class="btn" data-quiz="stop">Stop</button></div></div>`;
+    <div class="big">${a ? `<button class="btn go" data-quiz="next">${t(q.i + 1 < q.items.length ? 'Next question' : 'See the result')}</button>` : ''}<button class="btn" data-quiz="stop">${t('Stop')}</button></div></div>`;
 
   const here = all.filter(o => o.level === ctx.level());
   if (q.type === 'find') {

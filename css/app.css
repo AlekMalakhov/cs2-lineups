@@ -4,6 +4,13 @@
 @font-face{font-family:"Barlow Condensed";font-weight:500;font-display:swap;src:url(../assets/fonts/barlow-condensed-latin-500-normal.woff2) format("woff2")}
 @font-face{font-family:"Barlow Condensed";font-weight:600;font-display:swap;src:url(../assets/fonts/barlow-condensed-latin-600-normal.woff2) format("woff2")}
 @font-face{font-family:"Barlow Condensed";font-weight:700;font-display:swap;src:url(../assets/fonts/barlow-condensed-latin-700-normal.woff2) format("woff2")}
+/* Barlow has no Cyrillic, so these two take its place for those letters only. */
+@font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(../assets/fonts/fira-sans-cyrillic-400-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Barlow;font-weight:500;font-display:swap;src:url(../assets/fonts/fira-sans-cyrillic-500-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Barlow;font-weight:600;font-display:swap;src:url(../assets/fonts/fira-sans-cyrillic-600-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Barlow Condensed";font-weight:500;font-display:swap;src:url(../assets/fonts/roboto-condensed-cyrillic-500-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Barlow Condensed";font-weight:600;font-display:swap;src:url(../assets/fonts/roboto-condensed-cyrillic-600-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Barlow Condensed";font-weight:700;font-display:swap;src:url(../assets/fonts/roboto-condensed-cyrillic-700-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
 :root{color-scheme:dark;--bg:#101312;--stage:#0b0d0c;--panel:#171b19;--raise:#202623;--line:#2d3531;--text:#e9ece6;--dim:#a3ada6;--accent:#d9a441;--t:#e0b04c;--ct:#7fb2e6;--smoke:#c9d4dc;--molotov:#ff8a50;--flash:#f7e06a;--he:#8fd07a;--ok:#8fd07a;--warn:#f0b04a;--cond:"Barlow Condensed",sans-serif;--body:Barlow,system-ui,sans-serif}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
@@ -32,6 +39,7 @@ h1,h2,h3{font-family:var(--cond);font-weight:600;line-height:1.1;text-wrap:balan
 .maps a:focus-visible{outline-offset:-3px}
 .about{align-self:center;padding:10px 0;color:var(--dim);font-size:14.5px;white-space:nowrap}
 .about:hover{color:var(--text)}
+.langs{align-self:center;flex:none}.seg.langs button{padding:5px 9px;font-size:15px;min-height:32px}
 main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(400px,38%)}
 main.wide{display:block;overflow:auto}
 .stage{position:relative;display:flex;flex-direction:column;background:var(--stage);min-width:0;min-height:0}
@@ -151,7 +159,7 @@ main.wide{display:block;overflow:auto}
 .btn.fav[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}.btn.fav[aria-pressed=true] svg{fill:currentColor}
 .detail h2{font-size:21px;margin:28px 0 10px}
 .steps{list-style:none;margin:0;padding:0;counter-reset:s}
-.steps li{counter-increment:s;display:grid;grid-template-columns:30px 68px 1fr;gap:4px;padding:9px 0;border-top:1px solid var(--line)}
+.steps li{counter-increment:s;display:grid;grid-template-columns:30px 76px 1fr;gap:4px;padding:9px 0;border-top:1px solid var(--line)}
 .steps li:last-child{border-bottom:1px solid var(--line)}
 .steps li::before{content:counter(s);font:700 19px/1.25 var(--cond);color:var(--accent)}
 .steps b{font-weight:600;color:var(--dim)}
@@ -244,11 +252,11 @@ main.wide{display:block;overflow:auto}
 @media (max-width:1180px){.maps a{padding:0 11px}.maps a i{left:11px;right:11px}}
 @media (max-width:860px){
  body{height:auto;overflow:auto;min-height:100dvh}
- .top{height:auto;padding:0;flex-direction:column;gap:0;border:0}
- .top{position:relative}
- .brand{padding:12px 16px 8px;font-size:20px;align-self:flex-start}
- .about{position:absolute;right:8px;top:2px;padding:12px 8px}
- .maps{border-bottom:1px solid var(--line);padding:0 6px;position:static}
+ .top{height:auto;padding:0;flex-flow:row wrap;align-items:center;gap:0;border:0}
+ .brand{padding:12px 8px 8px 16px;font-size:20px;margin-right:auto}
+ .about{padding:12px 12px 12px 10px}.about .full{display:none}
+ .seg.langs button{min-height:34px;min-width:36px;justify-content:center;padding:5px 7px}
+ .maps{order:1;flex:0 0 100%;border-bottom:1px solid var(--line);padding:0 6px;position:static}
  .maps a{padding:8px 12px 12px;min-height:52px}
  main{display:block}
  .stage{height:min(88vw,44dvh)}
@@ -277,4 +285,5 @@ main.wide{display:block;overflow:auto}
  main.open .panel{order:-1;border-top:0}
  .doc{padding:24px 16px 60px}.doc h1{font-size:32px}
 }
+@media (max-width:374px){.brand span{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

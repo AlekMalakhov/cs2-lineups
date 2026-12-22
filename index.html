@@ -12,25 +12,26 @@
 <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
-<a class="skip" href="#panel">Skip to the list</a>
+<a class="skip" href="#panel" data-t="Skip to the list">Skip to the list</a>
 <header class="top">
-  <a class="brand" href="#/mirage/lineups" aria-label="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1v6M12 17v6M1 12h6M17 12h6"/><circle cx="12" cy="12" r="2"/></svg><span>Lineup Room</span></a>
-  <nav class="maps" id="maps" aria-label="Maps"></nav>
-  <a class="about" href="#/about">How it was checked</a>
+  <a class="brand" href="#/mirage/lineups" aria-label="Home" data-t-label="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1v6M12 17v6M1 12h6M17 12h6"/><circle cx="12" cy="12" r="2"/></svg><span>Lineup Room</span></a>
+  <nav class="maps" id="maps" aria-label="Maps" data-t-label="Maps"></nav>
+  <div class="seg small langs" id="langs" role="group" aria-label="Language" data-t-label="Language"></div>
+  <a class="about" href="#/about"><span class="full" data-t="How it was checked">How it was checked</span><span class="phone-only" data-t="Checks">Checks</span></a>
 </header>
 <main id="app">
-  <section class="stage" id="stage" aria-label="Map">
+  <section class="stage" id="stage" aria-label="Map" data-t-label="Map">
     <div class="stagebar">
-      <div class="seg" id="modes" role="group" aria-label="Mode"></div>
-      <div class="seg small" id="levels" role="group" aria-label="Map level" hidden></div>
+      <div class="seg" id="modes" role="group" aria-label="Mode" data-t-label="Mode"></div>
+      <div class="seg small" id="levels" role="group" aria-label="Map level" data-t-label="Map level" hidden></div>
     </div>
     <div class="viewport" id="viewport">
-      <svg id="map" preserveAspectRatio="xMidYMid meet" role="group" aria-label="Interactive radar"></svg>
-      <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zfit" aria-label="Reset the view"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
+      <svg id="map" preserveAspectRatio="xMidYMid meet" role="group" aria-label="Interactive radar" data-t-label="Interactive radar"></svg>
+      <div class="zoom"><button id="zin" aria-label="Zoom in" data-t-label="Zoom in">+</button><button id="zout" aria-label="Zoom out" data-t-label="Zoom out">−</button><button id="zfit" aria-label="Reset the view" data-t-label="Reset the view"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
     </div>
     <p class="hint" id="hint" aria-live="polite"></p>
   </section>
-  <section class="panel" id="panel" tabindex="-1" aria-label="Content"><p class="loading">Loading the maps…</p></section>
+  <section class="panel" id="panel" tabindex="-1" aria-label="Content" data-t-label="Content"><p class="loading">Loading the maps…</p></section>
 </main>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <noscript>This site needs JavaScript.</noscript>

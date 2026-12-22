@@ -1,4 +1,5 @@
 import { GLYPH } from './icons.js';
+import { t } from './i18n.js';
 
 const NS = 'http://www.w3.org/2000/svg';
 const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
@@ -109,7 +110,7 @@ export class Radar {
       this.dx += mx; this.dy += my; this.clamp(); this.draw();
     });
     const up = e => { this.pointers.delete(e.pointerId); if (!this.pointers.size) b.classList.remove('drag'); };
-    ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(t => b.addEventListener(t, up));
+    ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(name => b.addEventListener(name, up));
     b.addEventListener('click', e => {
       if (this.moved >= 6) return;
       const m = e.target.closest('[data-pick]');
@@ -139,7 +140,7 @@ export class Radar {
     this.img.style.opacity = s.paths ? .75 : 1;
     const P = p => [g.ox + p.x * g.k, g.oy + p.y * g.k];
     this.spots = [];
-    const taken = [], free = r => taken.every(t => r[0] > t[2] || r[2] < t[0] || r[1] > t[3] || r[3] < t[1]);
+    const taken = [], free = r => taken.every(o => r[0] > o[2] || r[2] < o[0] || r[1] > o[3] || r[3] < o[1]);
     const focus = document.activeElement?.closest?.('.marks [data-pick]')?.dataset.pick;
     let out = '', pins = '';
 
@@ -158,13 +159,13 @@ export class Radar {
       // A straight line on purpose: it joins the two spots and does not claim to be the flight path.
       out += `<g class="pin ${type}"><path class="path" style="stroke:var(--k);opacity:${solo ? 1 : .6}" d="M${ax} ${ay}L${bx} ${by}"/>
         <circle class="start" style="stroke:var(--k);opacity:${fade(from)}" cx="${ax}" cy="${ay}" r="${solo ? 7 : 5}"/><circle cx="${ax}" cy="${ay}" r="${solo ? 2.5 : 1.5}" style="fill:var(--k)"/></g>`;
-      top += solo ? pin(bx, by, type, here.length + 1, 'on', here.length ? [id, ...here].join(' ') : '', here.length ? `${here.length + 1} lineups land here` : 'Landing spot')
+      top += solo ? pin(bx, by, type, here.length + 1, 'on', here.length ? [id, ...here].join(' ') : '', here.length ? t('{n} lineups at this spot', { n: here.length + 1 }) : t('Landing spot'))
         : pin(bx, by, type, step, '', id, label, true);
       taken.push([ax - 10, ay - 10, ax + 10, ay + 10], [bx - 15, by - 15, bx + 17, by + 15]);
       if (!solo) continue;
-      for (const [t, x, y, low] of [['Throw', ax, ay, ay > by], ['Lands', bx, by, by >= ay]]) {
+      for (const [name, x, y, low] of [['Throw', ax, ay, ay > by], ['Lands', bx, by, by >= ay]]) {
         const ty = y + (low ? 28 : -18);
-        top += `<g class="lab" style="pointer-events:none"><text x="${x}" y="${ty}" font-size="15" stroke-width="4">${t}</text></g>`;
+        top += `<g class="lab" style="pointer-events:none"><text x="${x}" y="${ty}" font-size="15" stroke-width="4">${t(name)}</text></g>`;
         taken.push([x - 20, ty - 13, x + 20, ty + 4]);
       }
     }
@@ -172,7 +173,7 @@ export class Radar {
     for (const d of s.dots || []) {
       const [x, y] = P(d);
       if (d.pick) this.spots.push({ id: d.id, x, y });
-      out += `<g class="qdot ${d.state || ''}" ${d.pick ? `data-pick="${esc(d.id)}" tabindex="0" role="button" aria-label="Unnamed position"` : ''}><circle class="hit" cx="${x}" cy="${y}" r="14"/><circle class="d" cx="${x}" cy="${y}" r="${d.state ? 8 : 6}"/>
+      out += `<g class="qdot ${d.state || ''}" ${d.pick ? `data-pick="${esc(d.id)}" tabindex="0" role="button" aria-label="${t('Unnamed position')}"` : ''}><circle class="hit" cx="${x}" cy="${y}" r="14"/><circle class="d" cx="${x}" cy="${y}" r="${d.state ? 8 : 6}"/>
         ${d.text ? `<g class="lab"><text x="${x}" y="${y - 13}" font-size="17" stroke-width="4">${esc(d.text)}</text></g>` : ''}</g>`;
     }
 
@@ -185,7 +186,7 @@ export class Radar {
       }
       for (const c of groups) {
         const n = c.items.length, types = new Set(c.items.map(l => l.type));
-        const label = n === 1 ? `${c.items[0].target} from ${c.items[0].from}` : `${n} lineups at ${[...new Set(c.items.map(l => l.target))].slice(0, 2).join(', ')}`;
+        const label = n === 1 ? t('{target} from {place}', { target: c.items[0].target, place: c.items[0].from }) : t('{n} lineups at {where}', { n, where: [...new Set(c.items.map(l => l.target))].slice(0, 2).join(', ') });
         const on = s.picked && c.items.some(l => s.picked.has(l.id));
         pins += pin(c.x, c.y, types.size === 1 ? c.items[0].type : 'mixed', n, on ? 'on' : solo ? 'faint' : s.picked ? 'dimmed' : '', c.items.map(l => l.id).join(' '), label);
         taken.push([c.x - 15, c.y - 15, c.x + 17, c.y + 15]);

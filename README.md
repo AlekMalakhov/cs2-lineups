@@ -6,7 +6,7 @@ Callouts and grenade lineups for the CS2 Active Duty maps, on an interactive rad
 
 ## Update the content
 
-The app reads four kinds of file. Change them without touching the code.
+The app reads these files. Change them without touching the code.
 
 | File | What it holds |
 | --- | --- |
@@ -14,6 +14,8 @@ The app reads four kinds of file. Change them without touching the code.
 | `data/callouts/<map>.json` | Position names, other common names, position on the radar |
 | `data/lineups/<map>.json` | Lineups |
 | `data/executes.json` | Combinations of lineups for a hit on a site |
+| `data/i18n/uk.json`, `ru.json` | Ukrainian and Russian texts |
+| `data/i18n/about.<lang>.html` | The page "How it was checked" in each language |
 
 Positions are pixels on a 1024 × 1024 radar. To convert in-game coordinates, use the `world` values in `maps.json`:
 
@@ -45,6 +47,10 @@ python3 -m http.server 8000
 - `verification.inGame.status`: `not-tested`, `third-party-replay` or `seen-in-pro-matches`. Say who saw it in `note`.
 - `currency.status`: `current`, `no-change-found` or `recheck`. The site hides `recheck` lineups by default. Use it when a map update changes the area.
 
+### Languages
+
+The data files stay in English. In `data/i18n/<lang>.json` the English text is the key and the translation is the value: `text` holds the content, `ui` holds the interface, and `patterns` holds texts that differ only in numbers or names. A text without a translation shows in English, and the check lists it. After you change an English text, change its key too. Position names are never translated.
+
 When the map pool changes, add or remove the map in `maps.json`, then add its two data files and its radar.
 
 ## Quality report
@@ -53,4 +59,4 @@ See [docs/QA-REPORT.md](docs/QA-REPORT.md).
 
 ## Credits
 
-Videos and still images belong to [CSNADES.gg](https://csnades.gg) and [Smokes.fyi](https://www.smokes.fyi). They play from their servers and are not copied here. Radar images are from Counter-Strike 2 by Valve. The Barlow fonts use the SIL Open Font License (`assets/fonts/OFL.txt`). This is a free fan project and is not connected to Valve.
+Videos and still images belong to [CSNADES.gg](https://csnades.gg) and [Smokes.fyi](https://www.smokes.fyi). They play from their servers and are not copied here. Radar images are from Counter-Strike 2 by Valve. The Barlow, Fira Sans and Roboto Condensed fonts use the SIL Open Font License (`assets/fonts/OFL.txt`). This is a free fan project and is not connected to Valve.

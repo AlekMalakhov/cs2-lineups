@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Checks the data files. Run from the project folder: node tools/validate.mjs
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
 
 const read = f => JSON.parse(readFileSync(f, 'utf8'));
 const errors = [], ids = new Set(), clips = new Set(), byId = new Map();
@@ -63,6 +63,24 @@ for (const e of executes) {
     if (!l || l.map !== e.map) bad(`unknown lineup ${s.lineup}`);
     else if (l.currency.status === 'recheck') bad(`${s.lineup} may be outdated`);
   }
+}
+// Every text of the content needs a translation. The site shows English where one is missing.
+const texts = new Set();
+for (const m of maps) {
+  for (const c of read(`data/callouts/${m.id}.json`)) if (c.height) texts.add(c.height);
+  for (const l of read(`data/lineups/${m.id}.json`)) {
+    [l.prepare, l.startText, l.aimText, l.throwText, l.technique, l.movement, l.purpose, l.currency.note, l.verification.inGame.note, l.verification.video.method, l.source.dateLabel, ...l.proUse.map(p => p.text)].forEach(x => x && texts.add(x));
+  }
+}
+for (const e of executes) [e.name, e.purpose, e.note].forEach(x => x && texts.add(x));
+const code = readdirSync('js').map(f => readFileSync(`js/${f}`, 'utf8')).join('\n') + readFileSync('index.html', 'utf8');
+const used = [...code.matchAll(/\bt\('([^']+)'/g), ...code.matchAll(/data-t(?:-label)?="([^"]+)"/g)].map(m => m[1]);
+for (const lang of ['uk', 'ru']) {
+  const d = read(`data/i18n/${lang}.json`), pats = d.patterns.map(p => new RegExp(p[0]));
+  for (const x of texts) if (!d.text[x] && !pats.some(p => p.test(x))) errors.push(`${lang}: no translation for "${x}"`);
+  for (const x of Object.keys(d.text)) if (!texts.has(x)) errors.push(`${lang}: translation of a text that is not used any more: "${x}"`);
+  for (const x of new Set(used)) if (!d.ui[x]) errors.push(`${lang}: no translation for the interface text "${x}"`);
+  if (!existsSync(`data/i18n/about.${lang}.html`)) errors.push(`${lang}: missing about page`);
 }
 console.log(`${maps.length} maps, ${nCallouts} callouts, ${nLineups} lineups, ${executes.length} executes`);
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
