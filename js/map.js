@@ -132,7 +132,7 @@ export class Radar {
 
   draw() {
     if (!this.scene || !this.bounds || !this.box.clientWidth) return;
-    const g = this.geometry(), s = this.scene, solo = s.paths?.length === 1;
+    const g = this.geometry(), s = this.scene, solo = s.paths?.length === 1 && !s.paths[0].step;
     // At full view one finger scrolls the page; once zoomed in it moves the map.
     this.box.classList.toggle('zoomed', this.zoom > 1.01);
     this.svg.setAttribute('viewBox', `0 0 ${g.W} ${g.H}`);

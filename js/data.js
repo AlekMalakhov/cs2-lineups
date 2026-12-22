@@ -15,6 +15,7 @@ export const loadText = path => load(path, 'text');
 
 export const loadMaps = () => json('data/maps.json');
 export const loadExecutes = () => json('data/executes.json');
+export const loadTeams = () => json('data/team-tactics.json');
 
 export async function loadMap(id) {
   const [lineups, callouts] = await Promise.all([json(`data/lineups/${id}.json`), json(`data/callouts/${id}.json`)]);

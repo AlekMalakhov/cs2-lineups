@@ -55,6 +55,13 @@ A match needed nearly the same start, view angle and landing point. The limits w
 
 No AI-generated videos are used.
 
+## Tactics of the top 5 teams
+
+- 41 tactics of FURIA, MOUZ, Spirit, Vitality and NAVI, with 91 throws. The teams are the HLTV top 5 of 21 December 2026.
+- Counts, win rates, players and techniques were read on nades.ai on 22 December 2026 and were not counted again. Tactics with fewer than 10 rounds are marked.
+- A similar lineup from this library is linked where one exists. The match used position names only, so it is not the exact throw of the team. Position names of the throws come from the page addresses on nades.ai.
+- nades.ai videos are linked, not embedded. Nothing was tested in the game.
+
 ## Languages
 
 The site works in English, Ukrainian and Russian. Claude translated the interface, descriptions, throw steps and executes from the English texts. No native speaker has reviewed them yet, so some terms may sound unusual. A check confirms that every text has a translation. Position names stay in English in every language. Ten kinds of page were opened in both languages at four screen widths, and no English sentence was left on them.

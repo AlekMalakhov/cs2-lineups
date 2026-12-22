@@ -1,4 +1,4 @@
-import { loadText, loadMaps, loadMap, loadExecutes, isStale, touches, findCallouts, searchLineups } from './data.js';
+import { loadText, loadMaps, loadMap, loadExecutes, loadTeams, isStale, touches, findCallouts, searchLineups } from './data.js';
 import * as store from './store.js';
 import { Radar } from './map.js';
 import { icon } from './icons.js';
@@ -16,7 +16,7 @@ const MODES = { callouts: 'Callouts', lineups: 'Lineups', executes: 'Executes', 
 const FILTERS = ['type', 'side', 'area', 'level', 'kind', 'show', 'q', 'at', 'old', 'exec'];
 
 let moreFilters = false;
-let site, executes = [], radar, S = {}, M = null, picked = null, level = 'upper', listScroll = 0, routeNo = 0;
+let site, executes = [], teams = { tactics: [] }, radar, S = {}, M = null, picked = null, level = 'upper', listScroll = 0, routeNo = 0;
 const all = {}; // map id -> { lineups, callouts }
 
 /* ---------- routing ---------- */
@@ -155,7 +155,7 @@ function updateList() {
   const pro = S.f.kind === 'pro';
   $('#results').innerHTML =
     (any ? `<div class="picked"><span aria-live="polite">${esc(count)}</span><button data-act="${picked ? 'unpick' : 'clear'}">${t(picked ? 'Show all spots' : 'Clear filters')}</button></div>` : '') +
-    (S.f.show === 'essential' ? `<p class="note top">${t('The smokes and molotovs behind the A and B executes, plus the throws pros use most on this map.')} <a href="#/about">${t('How they were chosen')}</a></p>` : '') +
+    (S.f.show === 'essential' ? `<p class="note top"><span>${t('The smokes and molotovs behind the A and B executes, plus the throws pros use most on this map.')} <a href="#/about">${t('How they were chosen')}</a></span></p>` : '') +
     (ls.length ? `<ul class="list">${ls.map(row).join('')}</ul>` : `<div class="empty"><p>${t(S.f.show === 'fav' && !S.f.q ? 'No favorites here yet. Use the star on a lineup to save it.' : S.f.show === 'learned' && !S.f.q ? 'Nothing marked as learned here yet.' : S.f.kind === 'all' || !other ? 'No checked lineup fits these filters.' : pro ? 'No pro throw fits these filters.' : 'No tutorial fits these filters.')}</p><button data-act="clear">${t('Clear filters')}</button></div>`) +
     (other && !picked ? `<p class="note">${t(pro ? '{n} tutorials also fit.' : '{n} recorded pro throws also fit.', { n: other })} ${pro ? '' : t('They have no aiming guide.')}<br><button data-act="both">${t('Show both kinds')}</button></p>` : '') +
     (stale ? `<p class="note">${t(S.f.old ? '{n} lineups that may be outdated are included and marked.' : '{n} more lineups are hidden because a map update may have changed the spot.', { n: stale })}<br><button data-act="old">${t(S.f.old ? 'Hide them' : 'Show them anyway')}</button></p>` : '');
@@ -186,14 +186,14 @@ function renderDetail() {
   document.title = `${t(TYPES[l.type])}: ${name}, ${M.name} | Lineup Room`;
   let list = filtered();
   if (!list.some(x => x.id === l.id)) list = filtered(true);
-  const ex = S.f.exec && executes.find(e => e.id === S.f.exec);
-  if (ex) list = ex.steps.map(s => M.lineups.find(x => x.id === s.lineup));
+  const ex = S.f.exec && [...executes, ...teams.tactics].find(e => e.id === S.f.exec);
+  if (ex) list = [...new Set(ex.steps.filter(s => s.lineup).map(s => M.lineups.find(x => x.id === s.lineup)))];
   const i = list.findIndex(x => x.id === l.id), prev = list[i - 1], next = i >= 0 ? list[i + 1] : list[0];
   const V = l.verification, g = V.inGame.status;
   const inGame = { 'not-tested': ['none', 'Not tested.', 'none'], 'third-party-replay': ['part', 'Replayed by others.', 'part'], 'seen-in-pro-matches': ['part', 'Seen in pro matches.', 'part'] }[g];
   const checkRow = (cls, ic, name, b, txt) => `<div class="${cls}">${icon(ic)}<dt>${t(name)}</dt><dd><b>${esc(t(b))}</b> ${esc(txt)}</dd></div>`;
   $('#panel').innerHTML = `
-  <div class="dbar"><a class="back" href="${ex ? href(M.id, 'executes', ex.id) : href(M.id, 'lineups', '', S.f)}">${icon('back')}${esc(ex ? t(ex.name) : t('{map} lineups', { map: M.name }))}</a><button class="btn" style="min-height:40px" data-act="share">${icon('link')}${t('Copy link')}</button></div>
+  <div class="dbar"><a class="back" href="${ex ? href(M.id, 'executes', ex.id) : href(M.id, 'lineups', '', S.f)}">${icon('back')}${esc(ex ? (ex.team ? `${ex.team}: ` : '') + t(ex.name) : t('{map} lineups', { map: M.name }))}</a><button class="btn" style="min-height:40px" data-act="share">${icon('link')}${t('Copy link')}</button></div>
   <div class="watch"><div class="player"><video id="vid" controls playsinline preload="metadata" poster="${esc(v.poster)}" aria-label="${esc(name)}">${v.mp4 ? `<source src="${esc(v.mp4)}" type="video/mp4">` : ''}${v.webm ? `<source src="${esc(v.webm)}" type="video/webm">` : ''}</video></div>
   <div class="vbar"><button class="chip main" data-act="replay">${icon('replay')}${t('Replay')}</button>${c ? [['start', 'Position'], ['aim', 'Aim'], ['throw', 'Throw'], ['result', 'Result']].filter(([k]) => c[k] != null).map(([k, n]) => `<button class="chip" data-seek="${c[k]}">${t(n)}</button>`).join('') : ''}<button class="chip" data-act="slow" aria-pressed="false">${t('Half speed')}</button><button class="chip wide-only" data-act="big" aria-pressed="${!!store.pref('big')}">${icon('big')}<span>${t(store.pref('big') ? 'Show the map' : 'Larger video')}</span></button></div></div>
   <div class="detail">
@@ -233,12 +233,16 @@ function showPath(l) {
 
 /* ---------- executes ---------- */
 function renderExecutes() {
-  const mine = executes.filter(e => e.map === M.id), e = mine.find(x => x.id === S.id);
+  const team = teams.tactics.find(x => x.map === M.id && x.id === S.id);
+  if (team) return renderTactic(team);
+  const mine = executes.filter(e => e.map === M.id), pros = teams.tactics.filter(x => x.map === M.id), e = mine.find(x => x.id === S.id);
   document.title = `${e ? `${t(e.name)}, ` : ''}${t('{map} executes', { map: M.name })} | Lineup Room`;
   if (!e) {
     $('#panel').innerHTML = `<div class="head"><h1>${esc(t('{map} executes', { map: M.name }))}</h1></div>
+      <h2 class="group">${t('From guides')}</h2>
       <p class="note top">${t('Grenades that work together for a hit on a site.')}</p>
-      <ul class="list">${mine.map(x => `<li class="exec"><a href="${href(M.id, 'executes', x.id)}"><h2>${esc(t(x.name))}</h2><p>${esc(t(x.purpose))}</p><p class="mix">${mix(x)}</p></a></li>`).join('')}</ul>`;
+      <ul class="list">${mine.map(x => `<li class="exec"><a href="${href(M.id, 'executes', x.id)}"><h3>${esc(t(x.name))}</h3><p>${esc(t(x.purpose))}</p><p class="mix">${mix(x)}</p></a></li>`).join('')}</ul>
+      ${pros.length ? teamList(pros) : ''}`;
     paint({ callouts: M.callouts, quiet: true });
     return;
   }
@@ -255,8 +259,36 @@ function renderExecutes() {
   const levels = new Set(steps.map(s => s.l.to.level)); if (!levels.has(level)) level = [...levels][0];
   paint({ paths: steps.map(({ l, n }) => ({ from: l.start, to: l.to, type: l.type, id: l.id, step: n, label: `${n}. ${fullName(l)}` })), callouts: M.callouts, quiet: true }, t('Lines only join the spots. They are not real flight paths.'), e.id);
 }
+
+/* Combinations of the top teams. A step names the throw of the team and links to it. `lineup` is only a similar one from this library. */
+const out = (url, text) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>`;
+const rounds = x => t('Rounds: {n}, won: {pct}%', { n: x.rounds, pct: x.winPct });
+const FEW = 10;
+function teamList(pros) {
+  const r = teams.ranking;
+  return `<h2 class="group">${t('Top 5 teams')}</h2>
+    <p class="note top"><span>${t('What these teams threw together most often in the last 3 months of pro matches.')} ${out(r.url, t('HLTV ranking of {date}', { date: day(r.date) }))}, ${esc(t('numbers from {site}', { site: 'nades.ai' }))}.</span></p>
+    <ul class="list">${pros.map(x => `<li class="exec"><a href="${href(M.id, 'executes', x.id)}"><h3>${esc(x.team)}: ${esc(t(x.name))}</h3><p>${t(SIDES[x.side])}. ${esc(rounds(x))}${x.rounds < FEW ? ` (${t('few rounds')})` : ''}</p><p class="mix">${mix(x)}</p></a></li>`).join('')}</ul>`;
+}
+function renderTactic(x) {
+  const steps = x.steps.map((s, i) => ({ ...s, n: i + 1, l: s.lineup && M.lineups.find(l => l.id === s.lineup) }));
+  document.title = `${x.team}: ${t(x.name)}, ${M.name} | Lineup Room`;
+  $('#panel').innerHTML = `<div class="dbar"><a class="back" href="${href(M.id, 'executes')}">${icon('back')}${esc(t('{map} executes', { map: M.name }))}</a><button class="btn" style="min-height:40px" data-act="share">${icon('link')}${t('Copy link')}</button></div>
+    <div class="detail"><p class="kind"><b>${esc(x.team)}</b>, ${t(SIDES[x.side])}</p><h1>${esc(t(x.name))}</h1>
+    <p class="why">${esc(rounds(x))}. ${esc(t('Last used: {date}.', { date: day(x.lastUsed) }))}${x.rounds < FEW ? ` ${t('With so few rounds the win rate says little.')}` : ''}</p></div>
+    <ol class="list">${steps.map(s => `<li class="tstep"><span class="${s.type}">${icon(s.type)}</span><div><h2>${s.n}. ${esc(s.target)} ${from(s)}</h2>
+      <p class="${s.type}"><b>${t(TYPES[s.type])}</b>${s.player ? `, ${esc(s.player)}` : ''}, ${esc(t(s.technique).replace(/^[A-Z](?=[a-z])/, c => c.toLowerCase()))}</p>
+      <p>${out(s.url, t('This throw on nades.ai'))}</p>
+      <p>${s.l ? `<a href="${href(M.id, 'lineups', s.l.id, { exec: x.id })}">${esc(t('Similar here: {name}', { name: fullName(s.l) }))}</a>${s.sameStart ? '' : ` (${t('thrown from another place')})`}` : t('No similar lineup in this library yet.')}</p></div></li>`).join('')}</ol>
+    <p class="note">${t('Players and techniques are the most common ones for this team. In other rounds it may have thrown differently. Similar lineups were matched by position names only. Nothing here was tested in the game.')}<br><br>${out(x.source.url, t('See the tactic on {site}', { site: x.source.name }))}</p>`;
+  // Two steps can point to one similar lineup, which is drawn once.
+  const drawn = steps.filter((s, i) => s.l && steps.findIndex(o => o.l === s.l) === i), levels = new Set(drawn.map(s => s.l.to.level));
+  if (drawn.length && !levels.has(level)) level = [...levels][0];
+  paint({ paths: drawn.length ? drawn.map(({ l, n }) => ({ from: l.start, to: l.to, type: l.type, id: l.id, step: n, label: `${n}. ${fullName(l)}` })) : null, callouts: M.callouts, quiet: true },
+    t(drawn.length ? 'The map shows similar lineups from this library, not the exact throws of the team.' : 'This library has no similar lineups for this tactic, so the map shows no throws.'), drawn.length ? x.id : '', true);
+}
 function mix(e) {
-  const n = {}; e.steps.forEach(s => { const t = all[e.map].lineups.find(l => l.id === s.lineup).type; n[t] = (n[t] || 0) + 1; });
+  const n = {}; e.steps.forEach(s => { const t = s.type || all[e.map].lineups.find(l => l.id === s.lineup).type; n[t] = (n[t] || 0) + 1; });
   return Object.entries(n).map(([t, k]) => `<span class="${t}">${icon(t)}${k}</span>`).join('');
 }
 
@@ -413,7 +445,7 @@ async function start() {
   $('#langs').addEventListener('click', e => { const b = e.target.closest('[data-lang]'); if (b) changeLang(b.dataset.lang); });
   await setLang(pick(store.pref('lang'))).catch(() => {});
   renderLangs();
-  try { [site, executes] = await Promise.all([loadMaps(), loadExecutes()]); } catch { $('#panel').innerHTML = `<p class="empty">${t('The data did not load.')} <button onclick="location.reload()">${t('Reload the page')}</button></p>`; return; }
+  try { [site, executes, teams] = await Promise.all([loadMaps(), loadExecutes(), loadTeams()]); } catch { $('#panel').innerHTML = `<p class="empty">${t('The data did not load.')} <button onclick="location.reload()">${t('Reload the page')}</button></p>`; return; }
   radar = new Radar($('#map'), $('#viewport'), onMapPick, closeOpen);
   addEventListener('keydown', onKey);
   $('#panel').addEventListener('click', onPanelClick);

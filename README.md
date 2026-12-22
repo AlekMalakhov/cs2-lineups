@@ -14,6 +14,7 @@ The app reads these files. Change them without touching the code.
 | `data/callouts/<map>.json` | Position names, other common names, position on the radar |
 | `data/lineups/<map>.json` | Lineups |
 | `data/executes.json` | Combinations of lineups for a hit on a site |
+| `data/team-tactics.json` | Combinations of the top 5 teams. `lineup` is a similar lineup from this library, never the exact throw of the team |
 | `data/i18n/uk.json`, `ru.json` | Ukrainian and Russian texts |
 | `data/i18n/about.<lang>.html` | The page "How it was checked" in each language |
 

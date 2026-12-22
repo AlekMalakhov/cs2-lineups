@@ -1,0 +1,1582 @@
+{
+ "checked": "2026-12-22",
+ "ranking": {
+  "url": "https://www.hltv.org/ranking/teams/2026/december/21",
+  "date": "2026-12-21",
+  "teams": [
+   "FURIA",
+   "MOUZ",
+   "Spirit",
+   "Vitality",
+   "NAVI"
+  ]
+ },
+ "tactics": [
+  {
+   "id": "furia-mirage-b-exec-market-window-b-plat-flash",
+   "map": "mirage",
+   "team": "FURIA",
+   "name": "B Exec: Market Window, B Plat + flash",
+   "side": "t",
+   "rounds": 6,
+   "winPct": 83,
+   "lastUsed": "2026-10-27",
+   "steps": [
+    {
+     "player": "molodoy",
+     "type": "smoke",
+     "technique": "Jumpthrow, left click",
+     "target": "Market Window",
+     "from": "B Apartments",
+     "url": "https://nades.ai/mirage/smoke/market-window-from-b-apartments-jump-throw",
+     "lineup": null,
+     "sameStart": null
+    },
+    {
+     "player": "FalleN",
+     "type": "molotov",
+     "technique": "Throw, left click",
+     "target": "B Plat",
+     "from": "B Apartments",
+     "url": "https://nades.ai/mirage/molotov/b-plat-from-b-apartments",
+     "lineup": null,
+     "sameStart": null
+    },
+    {
+     "player": "yuurih",
+     "type": "flash",
+     "technique": "Crouch throw, left click",
+     "target": "B Site",
+     "from": "B Apartments",
+     "url": "https://nades.ai/mirage/flash/b-site-from-b-apartments-crouch-throw",
+     "lineup": "mirage-flash-b-site-from-b-apartments-pro",
+     "sameStart": true
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/mirage/combos/b-exec-market-window-b-plat-flash#team=furia"
+   }
+  },
+  {
+   "id": "furia-mirage-mid-take-window-top-mid-smokes",
+   "map": "mirage",
+   "team": "FURIA",
+   "name": "Mid Take: Window + Top Mid smokes",
+   "side": "t",
+   "rounds": 81,
+   "winPct": 52,
+   "lastUsed": "2026-12-11",
+   "steps": [
+    {
+     "player": "yuurih",
+     "type": "smoke",
+     "technique": "W jumpthrow, left click",
+     "target": "Window",
+     "from": "T Spawn",
+     "url": "https://nades.ai/mirage/smoke/window-insta-from-t-spawn-10",
+     "lineup": null,
+     "sameStart": null
+    },
+    {
+     "player": "FalleN",
+     "type": "smoke",
+     "technique": "Jumpthrow, middle click",
+     "target": "Top Mid",
+     "from": "T Spawn",
+     "url": "https://nades.ai/mirage/smoke/top-mid-insta-from-t-spawn-5",
+     "lineup": "mirage-smoke-top-mid-from-t-spawn",
+     "sameStart": true
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/mirage/combos/mid-take-window-top-mid-smokes#team=furia"
+   }
+  },
+  {
+   "id": "furia-inferno-b-exec-ct-boost-coffins-smokes",
+   "map": "inferno",
+   "team": "FURIA",
+   "name": "B Exec: CT Boost + Coffins smokes",
+   "side": "t",
+   "rounds": 7,
+   "winPct": 71,
+   "lastUsed": "2026-12-02",
+   "steps": [
+    {
+     "player": "molodoy",
+     "type": "smoke",
+     "technique": "W jumpthrow, middle click",
+     "target": "CT Boost",
+     "from": "Banana",
+     "url": "https://nades.ai/inferno/smoke/ct-boost-from-banana-w-jump-throw",
+     "lineup": "inferno-smoke-ct-boost-from-logs",
+     "sameStart": false
+    },
+    {
+     "player": "FalleN",
+     "type": "smoke",
+     "technique": "Jumpthrow, middle click",
+     "target": "Coffins",
+     "from": "Car",
+     "url": "https://nades.ai/inferno/smoke/coffins-from-car-jump-throw-4",
+     "lineup": "inferno-smoke-coffins-from-car-pro",
+     "sameStart": true
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/inferno/combos/b-exec-ct-boost-coffins-smokes#team=furia"
+   }
+  },
+  {
+   "id": "furia-inferno-banana-hold-banana-smoke-car-flash",
+   "map": "inferno",
+   "team": "FURIA",
+   "name": "Banana Hold: Banana smoke + Car flash",
+   "side": "ct",
+   "rounds": 51,
+   "winPct": 73,
+   "lastUsed": "2026-12-13",
+   "steps": [
+    {
+     "player": "yuurih",
+     "type": "smoke",
+     "technique": "Jumpthrow, left click",
+     "target": "Bottom Banana",
+     "from": "CT Spawn",
+     "url": "https://nades.ai/inferno/smoke/bottom-banana-from-ct-spawn",
+     "lineup": "inferno-smoke-bottom-banana-from-ct-spawn-pro",
+     "sameStart": true
+    },
+    {
+     "player": "KSCERATO",
+     "type": "flash",
+     "technique": "W jumpthrow, middle click",
+     "target": "Car",
+     "from": "CT",
+     "url": "https://nades.ai/inferno/flash/car-from-ct-w-jump-throw",
+     "lineup": "inferno-flash-car-from-coffins-pro",
+     "sameStart": false
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/inferno/combos/banana-hold-banana-smoke-car-flash#team=furia"
+   }
+  },
+  {
+   "id": "furia-dust2-b-pop-b-doors-smoke-b-boost-flash",
+   "map": "dust2",
+   "team": "FURIA",
+   "name": "B Pop: B Doors smoke + B Boost flash",
+   "side": "t",
+   "rounds": 13,
+   "winPct": 69,
+   "lastUsed": "2026-12-13",
+   "steps": [
+    {
+     "player": "FalleN",
+     "type": "smoke",
+     "technique": "W jumpthrow, left click",
+     "target": "B Doors",
+     "from": "Outside Tunnels",
+     "url": "https://nades.ai/dust2/smoke/b-doors-from-outside-tunnels-w-jump-throw",
+     "lineup": "dust2-smoke-b-doors-from-outside-b-tunnels",
+     "sameStart": true
+    },
+    {
+     "player": "yuurih",
+     "type": "flash",
+     "technique": "Jumpthrow, left click",
+     "target": "B Site Boost",
+     "from": "Tunnels Exit",
+     "url": "https://nades.ai/dust2/flash/b-site-boost-from-tunnels-exit",
+     "lineup": null,
+     "sameStart": null
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/dust2/combos/b-pop-b-doors-smoke-b-boost-flash#team=furia"
+   }
+  },
+  {
+   "id": "furia-dust2-mid-util",
+   "map": "dust2",
+   "team": "FURIA",
+   "name": "Mid Util: Mid Doors smoke + A Short molly",
+   "side": "t",
+   "rounds": 68,
+   "winPct": 60,
+   "lastUsed": "2026-12-13",
+   "steps": [
+    {
+     "player": "molodoy",
+     "type": "smoke",
+     "technique": "Throw, left click",
+     "target": "Mid Doors",
+     "from": "Suicide",
+     "url": "https://nades.ai/dust2/smoke/mid-doors-from-suicide",
+     "lineup": "dust2-smoke-mid-doors-from-t-spawn",
+     "sameStart": false
+    },
+    {
+     "player": "molodoy",
+     "type": "molotov",
+     "technique": "Run throw, left click",
+     "target": "A Short",
+     "from": "Suicide",
+     "url": "https://nades.ai/dust2/molotov/a-short-from-suicide",
+     "lineup": "dust2-molotov-short-from-lower-tunnel",
+     "sameStart": false
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/dust2/combos/mid-util#team=furia"
+   }
+  },
+  {
+   "id": "furia-ancient-b-take-b-long-b-short-smokes",
+   "map": "ancient",
+   "team": "FURIA",
+   "name": "B Take: B Long + B Short smokes",
+   "side": "t",
+   "rounds": 21,
+   "winPct": 67,
+   "lastUsed": "2026-12-13",
+   "steps": [
+    {
+     "player": "molodoy",
+     "type": "smoke",
+     "technique": "Jumpthrow, left click",
+     "target": "B Long",
+     "from": "Outside B",
+     "url": "https://nades.ai/ancient/smoke/b-long-from-outside-b",
+     "lineup": null,
+     "sameStart": null
+    },
+    {
+     "player": "molodoy",
+     "type": "smoke",
+     "technique": "Jumpthrow, left click",
+     "target": "B Short",
+     "from": "Outside B Corner",
+     "url": "https://nades.ai/ancient/smoke/b-short-from-outside-b-corner",
+     "lineup": "ancient-smoke-b-short-from-b-doors-pro",
+     "sameStart": false
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/ancient/combos/b-take-b-long-b-short-smokes#team=furia"
+   }
+  },
+  {
+   "id": "furia-cache-b-pop-tree-smoke-b-default-molly",
+   "map": "cache",
+   "team": "FURIA",
+   "name": "B Pop: Tree smoke + B Default molly",
+   "side": "t",
+   "rounds": 9,
+   "winPct": 67,
+   "lastUsed": "2026-12-13",
+   "steps": [
+    {
+     "player": "molodoy",
+     "type": "smoke",
+     "technique": "Jumpthrow, left click",
+     "target": "Tree",
+     "from": "Sun Room",
+     "url": "https://nades.ai/cache/smoke/tree-from-sun-room",
+     "lineup": null,
+     "sameStart": null
+    },
+    {
+     "player": "molodoy",
+     "type": "molotov",
+     "technique": "Throw, left click",
+     "target": "B Default Headshot",
+     "from": "Sun Room",
+     "url": "https://nades.ai/cache/molotov/b-default-headshot-from-sun-room-t-3",
+     "lineup": "cache-molotov-headshot-from-sun-room",
+     "sameStart": true
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/cache/combos/b-pop-tree-smoke-b-default-molly#team=furia"
+   }
+  },
+  {
+   "id": "furia-cache-garage-smoke-mid-boost-molotov",
+   "map": "cache",
+   "team": "FURIA",
+   "name": "Mid hold: Garage smoke + Mid Boost molly",
+   "side": "ct",
+   "rounds": 82,
+   "winPct": 73,
+   "lastUsed": "2026-12-13",
+   "steps": [
+    {
+     "player": "YEKINDAR",
+     "type": "smoke",
+     "technique": "Run throw, left click",
+     "target": "Garage",
+     "from": "CT Spawn",
+     "url": "https://nades.ai/cache/smoke/garage-insta-from-ct-spawn-2-2",
+     "lineup": "cache-smoke-garage-from-ct-spawn-1",
+     "sameStart": true
+    },
+    {
+     "player": "YEKINDAR",
+     "type": "molotov",
+     "technique": "Jumpthrow, left click",
+     "target": "Mid Boost",
+     "from": "Z",
+     "url": "https://nades.ai/cache/molotov/mid-boost-from-z-jump-throw-2",
+     "lineup": "cache-molotov-boost-from-connector-pro",
+     "sameStart": false
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/cache/combos/garage-smoke-mid-boost-molotov#team=furia"
+   }
+  },
+  {
+   "id": "mouz-mirage-a-exec-jungle-smoke-2-flashes",
+   "map": "mirage",
+   "team": "MOUZ",
+   "name": "A Exec: Jungle smoke + 2 flashes",
+   "side": "t",
+   "rounds": 6,
+   "winPct": 67,
+   "lastUsed": "2026-11-12",
+   "steps": [
+    {
+     "player": "PR",
+     "type": "smoke",
+     "technique": "Throw, left click",
+     "target": "Jungle",
+     "from": "T Roof",
+     "url": "https://nades.ai/mirage/smoke/jungle-from-t-roof-t-2",
+     "lineup": "mirage-smoke-jungle-from-a-ramp",
+     "sameStart": false
+    },
+    {
+     "player": "torzsi",
+     "type": "flash",
+     "technique": "Run jumpthrow, left click",
+     "target": "A Site",
+     "from": "T Roof",
+     "url": "https://nades.ai/mirage/flash/a-site-from-t-roof-run-jump-throw",
+     "lineup": null,
+     "sameStart": null
+    },
+    {
+     "player": "PR",
+     "type": "flash",
+     "technique": "Run jumpthrow, left click",
+     "target": "Jungle",
+     "from": "T Roof",
+     "url": "https://nades.ai/mirage/flash/jungle-from-t-roof",
+     "lineup": null,
+     "sameStart": null
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/mirage/combos/a-exec-jungle-smoke-2-flashes#team=mouz"
+   }
+  },
+  {
+   "id": "mouz-mirage-mid-take-window-connector-smokes",
+   "map": "mirage",
+   "team": "MOUZ",
+   "name": "Mid Take: Window + Connector smokes",
+   "side": "t",
+   "rounds": 52,
+   "winPct": 62,
+   "lastUsed": "2026-12-06",
+   "steps": [
+    {
+     "player": "xelex",
+     "type": "smoke",
+     "technique": "Throw, left click",
+     "target": "Window",
+     "from": "Top Mid",
+     "url": "https://nades.ai/mirage/smoke/window-from-top-mid-standing-throw",
+     "lineup": null,
+     "sameStart": null
+    },
+    {
+     "player": "torzsi",
+     "type": "smoke",
+     "technique": "Crouch W jumpthrow, left click",
+     "target": "Connector",
+     "from": "T Spawn",
+     "url": "https://nades.ai/mirage/smoke/connector-from-t-spawn-w-jump-throw",
+     "lineup": "mirage-smoke-connector-from-t-spawn",
+     "sameStart": true
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/mirage/combos/mid-take-window-connector-smokes#team=mouz"
+   }
+  },
+  {
+   "id": "mouz-inferno-early-util-light-room-car-mollies",
+   "map": "inferno",
+   "team": "MOUZ",
+   "name": "Early Util: Light Room + Car mollies",
+   "side": "t",
+   "rounds": 25,
+   "winPct": 60,
+   "lastUsed": "2026-12-05",
+   "steps": [
+    {
+     "player": "Spinx",
+     "type": "molotov",
+     "technique": "Run jumpthrow, left click",
+     "target": "Light Room",
+     "from": "Alt Mid",
+     "url": "https://nades.ai/inferno/molotov/light-room-from-alt-mid",
+     "lineup": null,
+     "sameStart": null
+    },
+    {
+     "player": "xertioN",
+     "type": "molotov",
+     "technique": "Run throw, left click",
+     "target": "Car",
+     "from": "T Stairs",
+     "url": "https://nades.ai/inferno/molotov/car-from-t-stairs",
+     "lineup": "inferno-molotov-car-from-t-ramp-pro",
+     "sameStart": false
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/inferno/combos/early-util-light-room-car-mollies#team=mouz"
+   }
+  },
+  {
+   "id": "mouz-dust2-short-a-exec-a-boost-smoke-flash",
+   "map": "dust2",
+   "team": "MOUZ",
+   "name": "Short A Exec: A Boost smoke + flash",
+   "side": "t",
+   "rounds": 10,
+   "winPct": 70,
+   "lastUsed": "2026-12-06",
+   "steps": [
+    {
+     "player": "xertioN",
+     "type": "smoke",
+     "technique": "Throw, middle click",
+     "target": "A Boost Cross",
+     "from": "A Short",
+     "url": "https://nades.ai/dust2/smoke/a-boost-cross-from-a-short-t-4",
+     "lineup": null,
+     "sameStart": null
+    },
+    {
+     "player": "torzsi",
+     "type": "flash",
+     "technique": "Jumpthrow, left click",
+     "target": "A Site",
+     "from": "Stairs",
+     "url": "https://nades.ai/dust2/flash/a-site-from-stairs-2",
+     "lineup": "dust2-flash-a-site-from-a-short",
+     "sameStart": false
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/dust2/combos/short-a-exec-a-boost-smoke-flash#team=mouz"
+   }
+  },
+  {
+   "id": "mouz-nuke-outside-wall-close-main-close-garage",
+   "map": "nuke",
+   "team": "MOUZ",
+   "name": "Outside Wall: Close Main + Close Garage",
+   "side": "t",
+   "rounds": 58,
+   "winPct": 57,
+   "lastUsed": "2026-12-04",
+   "steps": [
+    {
+     "player": "xertioN",
+     "type": "smoke",
+     "technique": "Jumpthrow, left click",
+     "target": "Outside Close Main",
+     "from": "T Outside",
+     "url": "https://nades.ai/nuke/smoke/outside-close-main-from-t-outside-jump-throw",
+     "lineup": null,
+     "sameStart": null
+    },
+    {
+     "player": "xertioN",
+     "type": "smoke",
+     "technique": "Jumpthrow, left click",
+     "target": "Outside Close Garage",
+     "from": "T Outside",
+     "url": "https://nades.ai/nuke/smoke/outside-close-garage-from-t-outside",
+     "lineup": "nuke-smoke-garage-from-t-outside-pro",
+     "sameStart": true
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/nuke/combos/outside-wall-close-main-close-garage#team=mouz"
+   }
+  },
+  {
+   "id": "mouz-nuke-a-pop-rafters-molly-astralis-flash",
+   "map": "nuke",
+   "team": "MOUZ",
+   "name": "A Pop: Rafters molly + Astralis flash",
+   "side": "t",
+   "rounds": 9,
+   "winPct": 67,
+   "lastUsed": "2026-12-04",
+   "steps": [
+    {
+     "player": "torzsi",
+     "type": "molotov",
+     "technique": "Jumpthrow, left click",
+     "target": "Rafters",
+     "from": "T Roof",
+     "url": "https://nades.ai/nuke/molotov/rafters-from-t-roof",
+     "lineup": null,
+     "sameStart": null
+    },
+    {
+     "player": "torzsi",
+     "type": "flash",
+     "technique": "Jumpthrow, left click",
+     "target": "A Site Left Window",
+     "from": "T Roof",
+     "url": "https://nades.ai/nuke/flash/a-site-left-window-from-t-roof",
+     "lineup": "nuke-flash-a-site-from-t-roof-a",
+     "sameStart": true
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/nuke/combos/a-pop-rafters-molly-astralis-flash#team=mouz"
+   }
+  },
+  {
+   "id": "mouz-cache-mid-take-white-box-highway-smoke",
+   "map": "cache",
+   "team": "MOUZ",
+   "name": "Mid Take: White Box molly + Highway smoke",
+   "side": "t",
+   "rounds": 15,
+   "winPct": 67,
+   "lastUsed": "2026-12-05",
+   "steps": [
+    {
+     "player": "PR",
+     "type": "molotov",
+     "technique": "Run jumpthrow, left click",
+     "target": "White Box",
+     "from": "A Long",
+     "url": "https://nades.ai/cache/molotov/white-box-from-a-long-run-jump-throw",
+     "lineup": "cache-molotov-white-box-from-outside-a-pro",
+     "sameStart": false
+    },
+    {
+     "player": "PR",
+     "type": "smoke",
+     "technique": "Jumpthrow, left click",
+     "target": "Highway",
+     "from": "Garage",
+     "url": "https://nades.ai/cache/smoke/highway-from-garage",
+     "lineup": "cache-smoke-highway-from-outside-a-pro",
+     "sameStart": false
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/cache/combos/mid-take-white-box-highway-smoke#team=mouz"
+   }
+  },
+  {
+   "id": "mouz-cache-b-pop-tree-smoke-b-default-flash",
+   "map": "cache",
+   "team": "MOUZ",
+   "name": "B Pop: Tree smoke + B Default flash",
+   "side": "t",
+   "rounds": 10,
+   "winPct": 60,
+   "lastUsed": "2026-11-13",
+   "steps": [
+    {
+     "player": "PR",
+     "type": "smoke",
+     "technique": "Walk jumpthrow, left click",
+     "target": "Tree",
+     "from": "A Long",
+     "url": "https://nades.ai/cache/smoke/tree-from-a-long-2",
+     "lineup": null,
+     "sameStart": null
+    },
+    {
+     "player": "torzsi",
+     "type": "flash",
+     "technique": "Throw, left click",
+     "target": "B Site",
+     "from": "Toxic",
+     "url": "https://nades.ai/cache/flash/b-site-from-toxic-t",
+     "lineup": null,
+     "sameStart": null
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/cache/combos/b-pop-tree-smoke-b-default-flash#team=mouz"
+   }
+  },
+  {
+   "id": "spirit-mirage-mid-take-window-connector-smokes",
+   "map": "mirage",
+   "team": "Spirit",
+   "name": "Mid Take: Window + Connector smokes",
+   "side": "t",
+   "rounds": 41,
+   "winPct": 66,
+   "lastUsed": "2026-12-11",
+   "steps": [
+    {
+     "player": "donk",
+     "type": "smoke",
+     "technique": "Run throw, left click",
+     "target": "Window",
+     "from": "Top Mid",
+     "url": "https://nades.ai/mirage/smoke/window-from-top-mid",
+     "lineup": null,
+     "sameStart": null
+    },
+    {
+     "player": "magixx",
+     "type": "smoke",
+     "technique": "Jumpthrow, left click",
+     "target": "Connector",
+     "from": "T Spawn",
+     "url": "https://nades.ai/mirage/smoke/connector-from-t-spawn-jump-throw",
+     "lineup": "mirage-smoke-connector-from-t-spawn",
+     "sameStart": true
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/mirage/combos/mid-take-window-connector-smokes#team=spirit"
+   }
+  },
+  {
+   "id": "spirit-mirage-a-exec-stairs-jungle-balcony-flash",
+   "map": "mirage",
+   "team": "Spirit",
+   "name": "A Exec: Stairs, Jungle, Balcony, flash",
+   "side": "t",
+   "rounds": 7,
+   "winPct": 29,
+   "lastUsed": "2026-12-11",
+   "steps": [
+    {
+     "player": "magixx",
+     "type": "smoke",
+     "technique": "Jumpthrow, left click",
+     "target": "Stairs",
+     "from": "T Spawn",
+     "url": "https://nades.ai/mirage/smoke/stairs-from-t-spawn",
+     "lineup": "mirage-smoke-stairs-from-a-ramp-b",
+     "sameStart": false
+    },
+    {
+     "player": "sh1ro",
+     "type": "smoke",
+     "technique": "Throw, left click",
+     "target": "Jungle",
+     "from": "T Roof",
+     "url": "https://nades.ai/mirage/smoke/jungle-from-t-roof-t",
+     "lineup": "mirage-smoke-jungle-from-a-ramp",
+     "sameStart": false
+    },
+    {
+     "player": "zont1x",
+     "type": "molotov",
+     "technique": "Run throw, left click",
+     "target": "Under Palace",
+     "from": "Palace",
+     "url": "https://nades.ai/mirage/molotov/under-palace-from-palace-run-throw",
+     "lineup": "mirage-molotov-dark-from-tetris",
+     "sameStart": false
+    },
+    {
+     "player": "tN1R",
+     "type": "flash",
+     "technique": "Run jumpthrow, left click",
+     "target": "A Site",
+     "from": "T Roof",
+     "url": "https://nades.ai/mirage/flash/a-site-from-t-roof-run-jump-throw",
+     "lineup": null,
+     "sameStart": null
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/mirage/combos/a-exec-stairs-jungle-balcony-flash#team=spirit"
+   }
+  },
+  {
+   "id": "spirit-dust2-mid-to-b-mid-doors-molly-mid-b-smoke",
+   "map": "dust2",
+   "team": "Spirit",
+   "name": "Mid to B: Mid Doors molly + Mid B smoke",
+   "side": "t",
+   "rounds": 10,
+   "winPct": 80,
+   "lastUsed": "2026-12-11",
+   "steps": [
+    {
+     "player": "donk",
+     "type": "molotov",
+     "technique": "Throw, left click",
+     "target": "Close Mid Doors",
+     "from": "Xbox",
+     "url": "https://nades.ai/dust2/molotov/close-mid-doors-from-xbox-t-2",
+     "lineup": null,
+     "sameStart": null
+    },
+    {
+     "player": "donk",
+     "type": "smoke",
+     "technique": "Crouch jumpthrow, left click",
+     "target": "Mid B",
+     "from": "Xbox",
+     "url": "https://nades.ai/dust2/smoke/mid-b-from-xbox",
+     "lineup": null,
+     "sameStart": null
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/dust2/combos/mid-to-b-mid-doors-molly-mid-b-smoke#team=spirit"
+   }
+  },
+  {
+   "id": "spirit-dust2-long-take-long-corner-smoke-flash",
+   "map": "dust2",
+   "team": "Spirit",
+   "name": "Long Take: Long Corner smoke + flash",
+   "side": "t",
+   "rounds": 19,
+   "winPct": 58,
+   "lastUsed": "2026-12-11",
+   "steps": [
+    {
+     "player": "tN1R",
+     "type": "smoke",
+     "technique": "Jumpthrow, left click",
+     "target": "Long Corner",
+     "from": "T Spawn",
+     "url": "https://nades.ai/dust2/smoke/long-corner-insta-from-t-spawn-12-jump-throw-3",
+     "lineup": "dust2-smoke-long-corner-from-outside-a-long",
+     "sameStart": false
+    },
+    {
+     "player": "magixx",
+     "type": "flash",
+     "technique": "Jumpthrow, left click",
+     "target": "A Long",
+     "from": "Outside Long",
+     "url": "https://nades.ai/dust2/flash/a-long-from-outside-long",
+     "lineup": "dust2-flash-a-long-from-outside-long",
+     "sameStart": true
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/dust2/combos/long-take-long-corner-smoke-flash#team=spirit"
+   }
+  },
+  {
+   "id": "spirit-nuke-main-take-waterfall-credit-card",
+   "map": "nuke",
+   "team": "Spirit",
+   "name": "Main Take: Waterfall smoke + Credit Card molly",
+   "side": "t",
+   "rounds": 6,
+   "winPct": 67,
+   "lastUsed": "2026-12-05",
+   "steps": [
+    {
+     "player": "magixx",
+     "type": "smoke",
+     "technique": "Run throw, left click",
+     "target": "Deep Main",
+     "from": "T Outside",
+     "url": "https://nades.ai/nuke/smoke/deep-main-from-t-outside",
+     "lineup": null,
+     "sameStart": null
+    },
+    {
+     "player": "magixx",
+     "type": "molotov",
+     "technique": "Jumpthrow, left click",
+     "target": "Credit Card",
+     "from": "T Outside",
+     "url": "https://nades.ai/nuke/molotov/credit-card-from-t-outside-jump-throw-2",
+     "lineup": null,
+     "sameStart": null
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/nuke/combos/main-take-waterfall-credit-card#team=spirit"
+   }
+  },
+  {
+   "id": "spirit-ancient-insta-mid-take-3-smokes-he-jungle",
+   "map": "ancient",
+   "team": "Spirit",
+   "name": "Insta Mid Take: Red Room, Jaguar, Donut smokes",
+   "side": "t",
+   "rounds": 12,
+   "winPct": 50,
+   "lastUsed": "2026-12-11",
+   "steps": [
+    {
+     "player": "sh1ro",
+     "type": "smoke",
+     "technique": "W jumpthrow, left click",
+     "target": "Red Room",
+     "from": "T Spawn",
+     "url": "https://nades.ai/ancient/smoke/red-room-insta-from-t-spawn-5",
+     "lineup": null,
+     "sameStart": null
+    },
+    {
+     "player": "magixx",
+     "type": "smoke",
+     "technique": "Jumpthrow, left click",
+     "target": "Jaguar Cave Close Catwalk",
+     "from": "T Spawn",
+     "url": "https://nades.ai/ancient/smoke/jaguar-cave-close-catwalk-from-t-spawn-jump-throw-2",
+     "lineup": "ancient-smoke-jaguar-from-t-spawn-pro",
+     "sameStart": true
+    },
+    {
+     "player": "magixx",
+     "type": "smoke",
+     "technique": "Jumpthrow, left click",
+     "target": "Donut Mid",
+     "from": "T Spawn",
+     "url": "https://nades.ai/ancient/smoke/donut-mid-from-t-spawn-jump-throw-3",
+     "lineup": "ancient-smoke-donut-from-t-mid",
+     "sameStart": false
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/ancient/combos/insta-mid-take-3-smokes-he-jungle#team=spirit"
+   }
+  },
+  {
+   "id": "spirit-ancient-ct-insta-elbow-b-doors-ramp-molly",
+   "map": "ancient",
+   "team": "Spirit",
+   "name": "CT Insta: Elbow, B Doors + Ramp molly",
+   "side": "ct",
+   "rounds": 24,
+   "winPct": 71,
+   "lastUsed": "2026-12-11",
+   "steps": [
+    {
+     "player": "sh1ro",
+     "type": "smoke",
+     "technique": "Walk jumpthrow, left click",
+     "target": "Elbow",
+     "from": "CT Spawn",
+     "url": "https://nades.ai/ancient/smoke/elbow-insta-from-ct-spawn-5",
+     "lineup": "ancient-smoke-elbow-from-ct-spawn-pro",
+     "sameStart": true
+    },
+    {
+     "player": "tN1R",
+     "type": "smoke",
+     "technique": "Run jumpthrow, left click",
+     "target": "B Doors",
+     "from": "CT Spawn",
+     "url": "https://nades.ai/ancient/smoke/b-doors-insta-from-ct-spawn-2",
+     "lineup": "ancient-smoke-b-doors-from-ct-spawn-5",
+     "sameStart": true
+    },
+    {
+     "player": "tN1R",
+     "type": "molotov",
+     "technique": "Jumpthrow, left click",
+     "target": "Ramp",
+     "from": "B Short",
+     "url": "https://nades.ai/ancient/molotov/ramp-from-b-short",
+     "lineup": "ancient-molotov-b-ramp-from-b-short-pro",
+     "sameStart": true
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/ancient/combos/ct-insta-elbow-b-doors-ramp-molly#team=spirit"
+   }
+  },
+  {
+   "id": "spirit-anubis-a-take-camera-heaven-smokes",
+   "map": "anubis",
+   "team": "Spirit",
+   "name": "A Take: Camera + Heaven smokes",
+   "side": "t",
+   "rounds": 7,
+   "winPct": 71,
+   "lastUsed": "2026-12-04",
+   "steps": [
+    {
+     "player": "sh1ro",
+     "type": "smoke",
+     "technique": "Throw, left click",
+     "target": "Camera",
+     "from": "Drop",
+     "url": "https://nades.ai/anubis/smoke/camera-from-drop-drop",
+     "lineup": null,
+     "sameStart": null
+    },
+    {
+     "player": "magixx",
+     "type": "smoke",
+     "technique": "Jumpthrow, left click",
+     "target": "Heaven",
+     "from": "Boat",
+     "url": "https://nades.ai/anubis/smoke/heaven-from-boat",
+     "lineup": "anubis-smoke-heaven-from-water-b",
+     "sameStart": false
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/anubis/combos/a-take-camera-heaven-smokes#team=spirit"
+   }
+  },
+  {
+   "id": "spirit-anubis-a-pop-camera-smoke-broken-molly",
+   "map": "anubis",
+   "team": "Spirit",
+   "name": "A Pop: Camera smoke + Broken molly",
+   "side": "t",
+   "rounds": 6,
+   "winPct": 100,
+   "lastUsed": "2026-12-04",
+   "steps": [
+    {
+     "player": "sh1ro",
+     "type": "smoke",
+     "technique": "Throw, left click",
+     "target": "Camera",
+     "from": "Drop",
+     "url": "https://nades.ai/anubis/smoke/camera-from-drop-drop",
+     "lineup": null,
+     "sameStart": null
+    },
+    {
+     "player": "sh1ro",
+     "type": "molotov",
+     "technique": "W throw, left click",
+     "target": "Broken",
+     "from": "Drop",
+     "url": "https://nades.ai/anubis/molotov/broken-from-drop-w-throw",
+     "lineup": null,
+     "sameStart": null
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/anubis/combos/a-pop-camera-smoke-broken-molly#team=spirit"
+   }
+  },
+  {
+   "id": "vitality-mirage-b-pop-arches-b-default-flashes",
+   "map": "mirage",
+   "team": "Vitality",
+   "name": "B Pop: Arches + B Default flashes",
+   "side": "t",
+   "rounds": 7,
+   "winPct": 71,
+   "lastUsed": "2026-11-13",
+   "steps": [
+    {
+     "player": "flameZ",
+     "type": "flash",
+     "technique": "Throw, left click",
+     "target": "B Site",
+     "from": "B Apartments",
+     "url": "https://nades.ai/mirage/flash/b-site-from-b-apartments-standing-throw",
+     "lineup": "mirage-flash-b-site-from-b-apartments-pro",
+     "sameStart": true
+    },
+    {
+     "player": "ropz",
+     "type": "flash",
+     "technique": "Crouch throw, left click",
+     "target": "B Site",
+     "from": "B Apartments",
+     "url": "https://nades.ai/mirage/flash/b-site-from-b-apartments-crouch-throw",
+     "lineup": "mirage-flash-b-site-from-b-apartments-pro",
+     "sameStart": true
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/mirage/combos/b-pop-arches-b-default-flashes#team=vitality"
+   }
+  },
+  {
+   "id": "vitality-inferno-b-exec-ct-boost-coffins-smokes",
+   "map": "inferno",
+   "team": "Vitality",
+   "name": "B Exec: CT Boost + Coffins smokes",
+   "side": "t",
+   "rounds": 10,
+   "winPct": 90,
+   "lastUsed": "2026-12-04",
+   "steps": [
+    {
+     "player": "apEX",
+     "type": "smoke",
+     "technique": "Crouch W jumpthrow, middle click",
+     "target": "CT Boost",
+     "from": "Banana",
+     "url": "https://nades.ai/inferno/smoke/ct-boost-from-banana-w-jump-throw-crouching",
+     "lineup": "inferno-smoke-ct-boost-from-logs",
+     "sameStart": false
+    },
+    {
+     "player": "mezii",
+     "type": "smoke",
+     "technique": "Throw, left click",
+     "target": "Coffins",
+     "from": "Car",
+     "url": "https://nades.ai/inferno/smoke/coffins-from-car-t",
+     "lineup": "inferno-smoke-coffins-from-car-pro",
+     "sameStart": true
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/inferno/combos/b-exec-ct-boost-coffins-smokes#team=vitality"
+   }
+  },
+  {
+   "id": "vitality-inferno-b-exec-coffins-1st-orange-molly",
+   "map": "inferno",
+   "team": "Vitality",
+   "name": "B Exec: Coffins + 1st Orange molly",
+   "side": "t",
+   "rounds": 8,
+   "winPct": 88,
+   "lastUsed": "2026-12-02",
+   "steps": [
+    {
+     "player": "ZywOo",
+     "type": "smoke",
+     "technique": "Throw, left click",
+     "target": "Coffins",
+     "from": "Car",
+     "url": "https://nades.ai/inferno/smoke/coffins-from-car-t",
+     "lineup": "inferno-smoke-coffins-from-car-pro",
+     "sameStart": true
+    },
+    {
+     "player": "apEX",
+     "type": "molotov",
+     "technique": "Throw, left click",
+     "target": "1st 2nd Orange",
+     "from": "Car",
+     "url": "https://nades.ai/inferno/molotov/1st-2nd-orange-from-car-t",
+     "lineup": null,
+     "sameStart": null
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/inferno/combos/b-exec-coffins-1st-orange-molly#team=vitality"
+   }
+  },
+  {
+   "id": "vitality-dust2-long-take-long-corner-smoke-flash",
+   "map": "dust2",
+   "team": "Vitality",
+   "name": "Long Take: Long Corner smoke + flash",
+   "side": "t",
+   "rounds": 23,
+   "winPct": 65,
+   "lastUsed": "2026-12-05",
+   "steps": [
+    {
+     "player": "mezii",
+     "type": "smoke",
+     "technique": "Jumpthrow, left click",
+     "target": "Long Corner",
+     "from": "T Spawn",
+     "url": "https://nades.ai/dust2/smoke/long-corner-from-t-spawn-jump-throw",
+     "lineup": "dust2-smoke-long-corner-from-outside-a-long",
+     "sameStart": false
+    },
+    {
+     "player": "mezii",
+     "type": "flash",
+     "technique": "Jumpthrow, left click",
+     "target": "A Long",
+     "from": "Outside Long",
+     "url": "https://nades.ai/dust2/flash/a-long-from-outside-long-2",
+     "lineup": "dust2-flash-a-long-from-outside-long",
+     "sameStart": true
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/dust2/combos/long-take-long-corner-smoke-flash#team=vitality"
+   }
+  },
+  {
+   "id": "vitality-dust2-short-pop-a-short-molly-flash",
+   "map": "dust2",
+   "team": "Vitality",
+   "name": "Short Pop: A Short molly + flash",
+   "side": "t",
+   "rounds": 24,
+   "winPct": 63,
+   "lastUsed": "2026-12-05",
+   "steps": [
+    {
+     "player": "apEX",
+     "type": "molotov",
+     "technique": "Run throw, left click",
+     "target": "A Short",
+     "from": "Suicide",
+     "url": "https://nades.ai/dust2/molotov/a-short-from-suicide",
+     "lineup": "dust2-molotov-short-from-lower-tunnel",
+     "sameStart": false
+    },
+    {
+     "player": "flameZ",
+     "type": "flash",
+     "technique": "Throw, middle click",
+     "target": "Short Boost",
+     "from": "Lower Tunnels",
+     "url": "https://nades.ai/dust2/flash/short-boost-from-lower-tunnels",
+     "lineup": null,
+     "sameStart": null
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/dust2/combos/short-pop-a-short-molly-flash#team=vitality"
+   }
+  },
+  {
+   "id": "vitality-cache-b-exec-tree-headshot-molly-flash",
+   "map": "cache",
+   "team": "Vitality",
+   "name": "B Exec: Tree, Headshot molly + flash",
+   "side": "t",
+   "rounds": 20,
+   "winPct": 55,
+   "lastUsed": "2026-12-11",
+   "steps": [
+    {
+     "player": "ZywOo",
+     "type": "smoke",
+     "technique": "W jumpthrow, middle click",
+     "target": "Tree",
+     "from": "Sun Room",
+     "url": "https://nades.ai/cache/smoke/tree-from-sun-room-w-jump-throw-2",
+     "lineup": null,
+     "sameStart": null
+    },
+    {
+     "player": "ZywOo",
+     "type": "molotov",
+     "technique": "Throw, left click",
+     "target": "B Default Headshot",
+     "from": "Sun Room",
+     "url": "https://nades.ai/cache/molotov/b-default-headshot-from-sun-room-standing-throw",
+     "lineup": "cache-molotov-headshot-from-sun-room",
+     "sameStart": true
+    },
+    {
+     "player": "ZywOo",
+     "type": "flash",
+     "technique": "Jumpthrow, left click",
+     "target": "B Site Headshot",
+     "from": "Sun Room",
+     "url": "https://nades.ai/cache/flash/b-site-headshot-from-sun-room",
+     "lineup": "cache-flash-headshot-from-sun-room-pro",
+     "sameStart": true
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/cache/combos/b-exec-tree-headshot-molly-flash#team=vitality"
+   }
+  },
+  {
+   "id": "vitality-cache-garage-smoke-mid-boost-molotov",
+   "map": "cache",
+   "team": "Vitality",
+   "name": "Mid hold: Garage smoke + Mid Boost molly",
+   "side": "ct",
+   "rounds": 35,
+   "winPct": 80,
+   "lastUsed": "2026-12-11",
+   "steps": [
+    {
+     "player": "flameZ",
+     "type": "smoke",
+     "technique": "Run throw, left click",
+     "target": "Garage",
+     "from": "CT Spawn",
+     "url": "https://nades.ai/cache/smoke/garage-insta-from-ct-spawn-5",
+     "lineup": "cache-smoke-garage-from-ct-spawn-1",
+     "sameStart": true
+    },
+    {
+     "player": "mezii",
+     "type": "molotov",
+     "technique": "Walk throw, left click",
+     "target": "Mid Boost",
+     "from": "Z",
+     "url": "https://nades.ai/cache/molotov/mid-boost-from-z-walk-throw",
+     "lineup": "cache-molotov-boost-from-connector-pro",
+     "sameStart": false
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/cache/combos/garage-smoke-mid-boost-molotov#team=vitality"
+   }
+  },
+  {
+   "id": "natus-vincere-mirage-mid-take-window-top-mid-smokes",
+   "map": "mirage",
+   "team": "NAVI",
+   "name": "Mid Take: Window + Top Mid smokes",
+   "side": "t",
+   "rounds": 93,
+   "winPct": 52,
+   "lastUsed": "2026-12-12",
+   "steps": [
+    {
+     "player": "w0nderful",
+     "type": "smoke",
+     "technique": "W jumpthrow, left click",
+     "target": "Window",
+     "from": "T Spawn",
+     "url": "https://nades.ai/mirage/smoke/window-insta-from-t-spawn-10",
+     "lineup": null,
+     "sameStart": null
+    },
+    {
+     "player": "b1t",
+     "type": "smoke",
+     "technique": "Throw, left click",
+     "target": "Top Mid",
+     "from": "T Spawn",
+     "url": "https://nades.ai/mirage/smoke/top-mid-from-t-spawn-t-6",
+     "lineup": "mirage-smoke-top-mid-from-t-spawn",
+     "sameStart": true
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/mirage/combos/mid-take-window-top-mid-smokes#team=natus-vincere"
+   }
+  },
+  {
+   "id": "natus-vincere-inferno-early-util-light-room-car-mollies",
+   "map": "inferno",
+   "team": "NAVI",
+   "name": "Early Util: Light Room + Car mollies",
+   "side": "t",
+   "rounds": 23,
+   "winPct": 61,
+   "lastUsed": "2026-12-13",
+   "steps": [
+    {
+     "player": "b1t",
+     "type": "molotov",
+     "technique": "Run jumpthrow, left click",
+     "target": "Light Room",
+     "from": "Bridge",
+     "url": "https://nades.ai/inferno/molotov/light-room-from-bridge-run-jump-throw",
+     "lineup": null,
+     "sameStart": null
+    },
+    {
+     "player": "makazze",
+     "type": "molotov",
+     "technique": "Run throw, left click",
+     "target": "Car",
+     "from": "T Stairs",
+     "url": "https://nades.ai/inferno/molotov/car-from-t-stairs",
+     "lineup": "inferno-molotov-car-from-t-ramp-pro",
+     "sameStart": false
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/inferno/combos/early-util-light-room-car-mollies#team=natus-vincere"
+   }
+  },
+  {
+   "id": "natus-vincere-inferno-banana-hold-half-wall-flash-he",
+   "map": "inferno",
+   "team": "NAVI",
+   "name": "Banana Hold: Half Wall flash + HE",
+   "side": "ct",
+   "rounds": 11,
+   "winPct": 73,
+   "lastUsed": "2026-12-13",
+   "steps": [
+    {
+     "player": "Aleksib",
+     "type": "flash",
+     "technique": "Throw, left click",
+     "target": "Half Wall",
+     "from": "Banana CT",
+     "url": "https://nades.ai/inferno/flash/half-wall-from-banana-ct",
+     "lineup": "inferno-flash-half-wall-from-ct-pro",
+     "sameStart": false
+    },
+    {
+     "player": "Aleksib",
+     "type": "he",
+     "technique": "Throw, left click",
+     "target": "Half Wall",
+     "from": "Top Banana",
+     "url": "https://nades.ai/inferno/he/half-wall-from-top-banana",
+     "lineup": "inferno-he-half-wall-from-ct-pro",
+     "sameStart": false
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/inferno/combos/banana-hold-half-wall-flash-he#team=natus-vincere"
+   }
+  },
+  {
+   "id": "natus-vincere-dust2-b-pop-b-doors-smoke-b-close-flash",
+   "map": "dust2",
+   "team": "NAVI",
+   "name": "B Pop: B Doors smoke + B Close flash",
+   "side": "t",
+   "rounds": 13,
+   "winPct": 69,
+   "lastUsed": "2026-12-10",
+   "steps": [
+    {
+     "player": "w0nderful",
+     "type": "smoke",
+     "technique": "Throw, left click",
+     "target": "B Doors",
+     "from": "Upper Tunnels",
+     "url": "https://nades.ai/dust2/smoke/b-doors-from-upper-tunnels-standing-throw-3",
+     "lineup": "dust2-smoke-b-doors-from-upper-tunnels-a",
+     "sameStart": true
+    },
+    {
+     "player": "w0nderful",
+     "type": "flash",
+     "technique": "W jumpthrow, left click",
+     "target": "B Site",
+     "from": "Upper Tunnels",
+     "url": "https://nades.ai/dust2/flash/b-site-from-upper-tunnels-w-jump-throw",
+     "lineup": "dust2-flash-b-site-from-upper-tunnels-b",
+     "sameStart": true
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/dust2/combos/b-pop-b-doors-smoke-b-close-flash#team=natus-vincere"
+   }
+  },
+  {
+   "id": "natus-vincere-dust2-short-pop-a-short-molly-flash",
+   "map": "dust2",
+   "team": "NAVI",
+   "name": "Short Pop: A Short molly + flash",
+   "side": "t",
+   "rounds": 9,
+   "winPct": 89,
+   "lastUsed": "2026-12-10",
+   "steps": [
+    {
+     "player": null,
+     "type": "molotov",
+     "technique": "Run throw, left click",
+     "target": "A Short",
+     "from": "Suicide",
+     "url": "https://nades.ai/dust2/molotov/a-short-from-suicide",
+     "lineup": "dust2-molotov-short-from-lower-tunnel",
+     "sameStart": false
+    },
+    {
+     "player": null,
+     "type": "flash",
+     "technique": "Throw, middle click",
+     "target": "Short Boost",
+     "from": "Lower Tunnels",
+     "url": "https://nades.ai/dust2/flash/short-boost-from-lower-tunnels",
+     "lineup": null,
+     "sameStart": null
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/dust2/combos/short-pop-a-short-molly-flash#team=natus-vincere"
+   }
+  },
+  {
+   "id": "natus-vincere-nuke-outside-wall-main-garage-lurk",
+   "map": "nuke",
+   "team": "NAVI",
+   "name": "Outside Wall: Main, Garage + Lurk",
+   "side": "t",
+   "rounds": 21,
+   "winPct": 62,
+   "lastUsed": "2026-12-01",
+   "steps": [
+    {
+     "player": "Aleksib",
+     "type": "smoke",
+     "technique": "Jumpthrow, left click",
+     "target": "Outside Close Main",
+     "from": "T Outside",
+     "url": "https://nades.ai/nuke/smoke/outside-close-main-from-t-outside-jump-throw",
+     "lineup": null,
+     "sameStart": null
+    },
+    {
+     "player": "Aleksib",
+     "type": "smoke",
+     "technique": "Jumpthrow, left click",
+     "target": "Outside Close Garage",
+     "from": "T Outside",
+     "url": "https://nades.ai/nuke/smoke/outside-close-garage-from-t-outside",
+     "lineup": "nuke-smoke-garage-from-t-outside-pro",
+     "sameStart": true
+    },
+    {
+     "player": "Aleksib",
+     "type": "smoke",
+     "technique": "W jumpthrow, left click",
+     "target": "Outside Lurk",
+     "from": "T Outside",
+     "url": "https://nades.ai/nuke/smoke/outside-lurk-from-t-outside",
+     "lineup": null,
+     "sameStart": null
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/nuke/combos/outside-wall-main-garage-lurk#team=natus-vincere"
+   }
+  },
+  {
+   "id": "natus-vincere-ancient-insta-mid-take-3-smokes-he-jungle",
+   "map": "ancient",
+   "team": "NAVI",
+   "name": "Insta Mid Take: Red Room, Jaguar, Donut smokes",
+   "side": "t",
+   "rounds": 79,
+   "winPct": 61,
+   "lastUsed": "2026-12-13",
+   "steps": [
+    {
+     "player": "w0nderful",
+     "type": "smoke",
+     "technique": "W jumpthrow, left click",
+     "target": "Red Room",
+     "from": "T Spawn",
+     "url": "https://nades.ai/ancient/smoke/red-room-insta-from-t-spawn-3",
+     "lineup": null,
+     "sameStart": null
+    },
+    {
+     "player": "w0nderful",
+     "type": "smoke",
+     "technique": "Jumpthrow, left click",
+     "target": "Jaguar Cave",
+     "from": "T Spawn",
+     "url": "https://nades.ai/ancient/smoke/jaguar-cave-from-t-spawn-jump-throw-2",
+     "lineup": "ancient-smoke-jaguar-from-t-spawn-pro",
+     "sameStart": true
+    },
+    {
+     "player": "b1t",
+     "type": "smoke",
+     "technique": "Walk jumpthrow, left click",
+     "target": "Donut Mid",
+     "from": "T Spawn",
+     "url": "https://nades.ai/ancient/smoke/donut-mid-from-t-spawn-walk-jump-throw",
+     "lineup": "ancient-smoke-donut-from-t-mid",
+     "sameStart": false
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/ancient/combos/insta-mid-take-3-smokes-he-jungle#team=natus-vincere"
+   }
+  },
+  {
+   "id": "natus-vincere-cache-mid-take-white-box-highway-smoke",
+   "map": "cache",
+   "team": "NAVI",
+   "name": "Mid Take: White Box molly + Highway smoke",
+   "side": "t",
+   "rounds": 10,
+   "winPct": 70,
+   "lastUsed": "2026-12-13",
+   "steps": [
+    {
+     "player": "b1t",
+     "type": "molotov",
+     "technique": "Run jumpthrow, left click",
+     "target": "White Box",
+     "from": "A Long",
+     "url": "https://nades.ai/cache/molotov/white-box-from-a-long-run-jump-throw",
+     "lineup": "cache-molotov-white-box-from-outside-a-pro",
+     "sameStart": false
+    },
+    {
+     "player": "Aleksib",
+     "type": "smoke",
+     "technique": "Jumpthrow, left click",
+     "target": "Highway",
+     "from": "Garage",
+     "url": "https://nades.ai/cache/smoke/highway-from-garage",
+     "lineup": "cache-smoke-highway-from-outside-a-pro",
+     "sameStart": false
+    }
+   ],
+   "source": {
+    "name": "nades.ai",
+    "url": "https://nades.ai/cache/combos/mid-take-white-box-highway-smoke#team=natus-vincere"
+   }
+  }
+ ]
+}
