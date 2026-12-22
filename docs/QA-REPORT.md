@@ -100,7 +100,7 @@ An automated accessibility check (axe-core, WCAG 2.2 AA rules) found a heading o
 
 ## App tests
 
-247 automated tests passed in Chrome, plus 28 checks of opening and closing lineups on a computer and a phone-sized screen. They cover:
+247 automated tests passed in Chrome, plus separate checks of opening and closing lineups on a computer and a phone-sized screen. They cover:
 
 - each type, side, area, difficulty and source filter, and Essential, on every map, compared with the data
 - search by position and by community name
